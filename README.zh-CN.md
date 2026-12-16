@@ -8,29 +8,29 @@
 
 [🌐 访问网站](https://tgbox.cc) · [📮 提交收录](https://t.me/tgboxccbot?start=submit) · [🤝 交换友链](https://t.me/tgboxccbot?start=links) · [English](README.md) · **简体中文** · [繁體中文](README.zh-Hant.md)
 
-[![Entries](https://img.shields.io/badge/%E9%A2%91%E9%81%93%20%2B%20%E7%BE%A4%E7%BB%84%20%2B%20%E6%9C%BA%E5%99%A8%E4%BA%BA-1323-2AABEE?logo=telegram&logoColor=white)](https://tgbox.cc/)
-[![Updated](https://img.shields.io/badge/updated-2026--12--15-brightgreen)](https://github.com/TGrpg/awesome-telegram/actions/workflows/update.yml)
+[![Entries](https://img.shields.io/badge/%E9%A2%91%E9%81%93%20%2B%20%E7%BE%A4%E7%BB%84%20%2B%20%E6%9C%BA%E5%99%A8%E4%BA%BA-1324-2AABEE?logo=telegram&logoColor=white)](https://tgbox.cc/)
+[![Updated](https://img.shields.io/badge/updated-2026--12--16-brightgreen)](https://github.com/TGrpg/awesome-telegram/actions/workflows/update.yml)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
 
 </div>
 
 > 下面每个名称都链接到 **TGbox** 上的详情页——一个免费的 Telegram 导航站：订阅人数与增长、最近消息、创建时间、活跃度和相似频道，简繁英三语。这里展示每个分类里最大的条目，每天自动重新生成，失效或被封的条目会自动消失；完整目录请到 [TGbox](https://tgbox.cc) 查看。
 
-**445** 个频道 · **248** 个群组 · **630** 个机器人 · 更新于 2026-12-15
+**444** 个频道 · **248** 个群组 · **632** 个机器人 · 更新于 2026-12-16
 
 ## 目录
 
 - [🔥 最受欢迎](#popular)
 - [🆕 最新收录](#newest)
-- [频道](#channel) (239)
+- [频道](#channel) (238)
   - [商品优惠](#channel-deals) (16)
-  - [软件综合](#channel-software) (16)
   - [AI](#channel-ai) (15)
   - [博客杂谈](#channel-blog) (15)
   - [加密货币](#channel-crypto) (15)
   - [搞笑趣味](#channel-fun) (15)
   - [资讯新闻](#channel-news) (15)
   - [资源分享](#channel-resources) (15)
+  - [软件综合](#channel-software) (15)
   - [开发编程](#channel-tech) (15)
   - [科学上网](#channel-vpn) (15)
   - [壁纸图片](#channel-wallpaper) (15)
@@ -60,19 +60,19 @@
   - [影音资源](#group-video) (5)
   - [招聘求职](#group-jobs) (4)
   - [其他](#group-other) (2)
-- [机器人](#bot) (244)
-  - [游戏娱乐](#bot-games) (18)
+- [机器人](#bot) (245)
+  - [游戏娱乐](#bot-games) (17)
   - [加密钱包](#bot-crypto) (16)
   - [影音下载](#bot-media) (16)
+  - [效率提醒](#bot-productivity) (16)
+  - [实用工具](#bot-tools) (16)
   - [AI助手](#bot-ai) (15)
   - [频道运营](#bot-channel-tools) (15)
   - [文件网盘](#bot-files) (15)
   - [群组管理](#bot-group-admin) (15)
-  - [效率提醒](#bot-productivity) (15)
   - [订阅推送](#bot-rss) (15)
   - [搜索](#bot-search) (15)
   - [表情贴纸](#bot-stickers) (15)
-  - [实用工具](#bot-tools) (15)
   - [抽奖机器人](#bot-giveaway) (14)
   - [消息收发](#bot-messaging) (14)
   - [数据分析](#bot-analytics) (11)
@@ -95,8 +95,8 @@
 | [BotFather](https://tgbox.cc/detail/botfather/) ✔️ | 机器人 · 实用工具 | 773万 | BotFather是管理所有机器人的一个机器人,使用它来创建新的机器人帐户并管理现有机器人。 |
 | [Notcoin Community](https://tgbox.cc/detail/notcoin/) ✔️ | 频道 · 加密货币 | 741万 | 无人机.org |
 | [Premium Bot](https://tgbox.cc/detail/premiumbot/) ✔️ | 机器人 · 实用工具 | 655万 | 这个机器人可以让你订阅Telegram Premium或为亲人购买订阅礼物 - 折扣高达40%。 |
+| [快搜🔍资源搜索@kuai](https://tgbox.cc/detail/kuai/) | 机器人 · 搜索 | 624万 | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 \| Find cool stuff all in one bot!… |
 | [Telegram Premium](https://tgbox.cc/detail/premium/) ✔️ | 频道 · 软件综合 | 620万 | Telegram Premium – 一个订阅,释放了数十个独家功能。 |
-| [快搜🔍资源搜索@kuai](https://tgbox.cc/detail/kuai/) | 机器人 · 搜索 | 614万 | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 \| Find cool stuff all in one bot!… |
 | [Yandex Image Search](https://tgbox.cc/detail/pic/) | 机器人 · 搜索 | 456万 |  |
 
 <a id="newest"></a>
@@ -105,6 +105,8 @@
 
 | 名称 | 分类 | 收录 | 简介 |
 | --- | --- | ---: | --- |
+| [VoxDone — Voice Note to Reply](https://tgbox.cc/detail/voxdonebot/) | 机器人 · 效率提醒 | 2026-12-15 | 向前发声 → 点,请求,截止日期和准备答复。 |
+| [OTP Store · виртуальные номера](https://tgbox.cc/detail/digitstorehq_bot/) | 机器人 · 实用工具 | 2026-12-15 | 虚拟号码为注册. 805 服务, 13 309 方向,价格从 0,06 €. 电报从 0,19 €. |
 | [Kabal \| Solana Wallet Tracker](https://tgbox.cc/detail/kabalmarketsbot/) | 机器人 · 加密钱包 | 2026-12-13 | 跟踪20个Solana钱包免费。当创建市场的钱包购买大时,实时警报。 |
 | [TokRush ⚡️ \| Video Downloader](https://tgbox.cc/detail/tokrush_bot/) | 机器人 · 影音下载 | 2026-12-13 | 管理员: @wicknox 发送链接并获得没有水印的视频 |
 | [FARM CLICKER](https://tgbox.cc/detail/clicker_farm_bot/) | 机器人 · 游戏娱乐 | 2026-12-12 | 无聊的农场游戏你在电报内玩 动物,田野,农场船员和每周联赛. 免费玩! |
@@ -113,8 +115,6 @@
 | [Penalty KO ⚽](https://tgbox.cc/detail/penalty_with_friend_bot/) | 机器人 · 游戏娱乐 | 2026-12-12 | 挑战一个朋友到处罚,每枚5枪,在一个级别的得分,守门人战斗到一个KO |
 | [VPS 补货情报](https://tgbox.cc/detail/vpsdealscn/) | 频道 · 商品优惠 | 2026-12-12 | 搬瓦工补货 · DMIT · ByteVirt · VMISS 库存监控｜CN2 GIA / CMIN2 /… |
 | [Pussycoin Investor Collective](https://tgbox.cc/detail/pussycoincollective/) | 群组 · 加密货币 | 2026-12-10 | Pussycoin 投資者集團 索拉納 擁有 $PUSSY 的家 跟隨 PUSSY/NVDA… |
-| [CLASHLAND](https://tgbox.cc/detail/clashlandgame/) | 机器人 · 游戏娱乐 | 2026-12-10 | Clashland - охота за Telegram подарками! Запускай клешню,… |
-| [Free SMS Numbers \| Receive SMS Online \|…](https://tgbox.cc/detail/dogesmsfree/) | 频道 · 软件综合 | 2026-12-10 | 免费电话号码为SMS验证 ☎️官方网站:dogesms.com 公共号码:每个SMS都是可见的。 |
 
 <a id="channel"></a>
 
@@ -129,7 +129,7 @@
 | [\[合租通知\] Netflix\|YouTube\|Spotify\|office365…](https://tgbox.cc/detail/hezu2/) | 10万 | 好物、街拍、软件、Apple、EXE、小说、搞笑、资源、视频、中文、Google、返利、二次元、自拍、机场、鉴、羊王、光棍协会、weibo、合租、软路由 <sub>`羊毛福利`</sub> |
 | [🎏「 彼岸情报🔎！」🎏薅羊毛情报（网站/资源/软件/限免APP）见闻社](https://tgbox.cc/detail/baccanosoul/) | 2.8万 | 互联网优质羊毛资源共享集社！期待各位加入！！ 广告/互推/合作联系: @BunnyJump\_Bot 全平台app限免/内测推送！限免游戏喜加一、资源网站分享，免费领，kn95口罩！… <sub>`羊毛福利`</sub> |
 | [你有一个打折需要了解](https://tgbox.cc/detail/steamny/) | 1.6万 | 可知： + 24 小时制（GMT/UTC+8）（0:00 - 23:59） + 含义 ᵀ 频道内跳转 ᙆ 副频道跳转 + 遵循格式 + 链接（尽量源头） + 浏览以 PC 端为佳… <sub>`羊毛福利`</sub> |
-| [搬瓦工补货推送](https://tgbox.cc/detail/bandwagonhostnews/) | 1.5万 | 搬瓦工（BandwagonHost）补货信息、重要信息推送。 欢迎关注搬瓦工：https://bwg.net TG 交流群：https://t.me/BandwagonHostGr… <sub>`主机VPS`</sub> |
+| [搬瓦工补货推送](https://tgbox.cc/detail/bandwagonhostnews/) | 1.6万 | 搬瓦工（BandwagonHost）补货信息、重要信息推送。 欢迎关注搬瓦工：https://bwg.net TG 交流群：https://t.me/BandwagonHostGr… <sub>`主机VPS`</sub> |
 | [ App Store 限免应用 & ...](https://tgbox.cc/detail/ooapps/) | 1.4万 |  限时免费 https://oodata.net <sub>`免费` `iOS`</sub> |
 | [频道🥇福利资源 \| 薅羊毛·省钱中心🅥](https://tgbox.cc/detail/pojieapp/) | 1.3万 | 🚀共享ID 独享ID 兑换码 @yangwangshop 🐷频道主 好棒的羊王 @haobangdada 机场推荐 私聊羊王 @haobangdada <sub>`羊毛福利`</sub> |
 | [NewMobileLife](https://tgbox.cc/detail/newmobilelife/) | 1.3万 | 限時免費情報、Apple 消息、科技新知、實用秘技 <sub>`iOS`</sub> |
@@ -147,44 +147,11 @@
 
 | 名称 | 订阅 | 简介 |
 | --- | ---: | --- |
-| [VPS 补货情报](https://tgbox.cc/detail/vpsdealscn/) | 56 | 搬瓦工补货 · DMIT · ByteVirt · VMISS 库存监控｜CN2 GIA / CMIN2 / 日本软银线路套餐优惠与补货第一时间推送。选机私信… <sub>`编程`</sub> |
+| [VPS 补货情报](https://tgbox.cc/detail/vpsdealscn/) | 63 | 搬瓦工补货 · DMIT · ByteVirt · VMISS 库存监控｜CN2 GIA / CMIN2 / 日本软银线路套餐优惠与补货第一时间推送。选机私信… <sub>`编程`</sub> |
 
 </details>
 
 [在 TGbox 查看全部商品优惠 →](https://tgbox.cc/channel/deals/)
-
-<a id="channel-software"></a>
-
-### 软件综合
-
-| 名称 | 订阅 | 简介 |
-| --- | ---: | --- |
-| [Telegram Tips](https://tgbox.cc/detail/telegramtips/) ✔️ | 1047万 | Telegram 代表自由和隐私,拥有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
-| [Telegram Premium](https://tgbox.cc/detail/premium/) ✔️ | 620万 | Telegram Premium – 一个订阅,释放了数十个独家功能。 <sub>`官方`</sub> |
-| [نصائح تيليجرام](https://tgbox.cc/detail/telegramtipsar/) ✔️ | 155万 | 广播电台 广播电台 广播电台 广播电台 广播电台 广播电台 <sub>`免费` `官方`</sub> |
-| [Tips de Telegram](https://tgbox.cc/detail/telegramtipses/) ✔️ | 143万 | 电报是自由和隐私的同义词,具有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
-| [Dicas do Telegram](https://tgbox.cc/detail/telegramtipsbr/) ✔️ | 66万 | 电报是自由和隐私的同义词,有各种易于使用的功能。 <sub>`免费` `官方`</sub> |
-| [Astuces Telegram](https://tgbox.cc/detail/telegramtipsfr/) ✔️ | 65万 | Telegram是自由,尊重私人生活的同义词,并提供众多功能便利。 <sub>`免费` `官方`</sub> |
-| [قابلیت‌های تلگرام](https://tgbox.cc/detail/telegramtipsfa/) ✔️ | 62万 | 广播电台是自由、私人、有趣、有趣、有趣的电台。 <sub>`免费` `官方`</sub> |
-| [AyuGram Releases](https://tgbox.cc/detail/ayugramreleases/) | 43万 | 官方AyuGram为所有平台构建频道。 @ayugram, @ayugramchat, @ayugramfaq <sub>`开源`</sub> |
-| [Tips Telegram](https://tgbox.cc/detail/telegramtipsid/) ✔️ | 41万 | 电报是一个关于私人生活的想法,有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
-| [Telegram APKs for Android](https://tgbox.cc/detail/tandroidapk/) ✔️ | 26万 | 官方频道 电报 Android APKs. 你也可以在这里下载它们: https://telegram.org/dl/android/apk <sub>`安卓` `免费` `官方`</sub> |
-| [Telegram İpuçları](https://tgbox.cc/detail/telegramtipstr/) ✔️ | 22万 | Telegram; özgürlük ve gizlilik anlamına gelir ve kullanımı kolay birçok özelliğe sahiptir. <sub>`免费` `官方`</sub> |
-| [Suggerimenti di Telegram](https://tgbox.cc/detail/telegramtipsit/) ✔️ | 18万 | Telegram 是自由和隐私的同义词,并且有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
-| [exteraGram](https://tgbox.cc/detail/exteragram/) | 12万 | 网站: exteraGram.app APKs: @exteraReleases Beta: @exteraGramCI FAQ: @exteraFAQ 论坛:… <sub>`安卓`</sub> |
-| [ReVanced](https://tgbox.cc/detail/app_revanced/) | 11万 | 继续在 https://revanced.app ReVanced 话题: https://t.me/revanced\_topics <sub>`安卓` `免费` `开源`</sub> |
-| [Widget🏂软件工具资源分享](https://tgbox.cc/detail/widgetchannel/) | 11万 | 联系/广告合作 @WidgetPlusBot 近期有人冒充，以 Bot 沟通为准。 每日推送有用有趣的内容，包括但不限于：软件 工具 网站 科技新闻。 <sub>`免费`</sub> |
-
-<details>
-<summary>展开其余 1 个</summary>
-
-| 名称 | 订阅 | 简介 |
-| --- | ---: | --- |
-| [Free SMS Numbers \| Receive SMS Online \|…](https://tgbox.cc/detail/dogesmsfree/) | 415 | 免费电话号码为SMS验证 ☎️官方网站:dogesms.com 公共号码:每个SMS都是可见的。 |
-
-</details>
-
-[在 TGbox 查看全部软件综合 →](https://tgbox.cc/channel/software/)
 
 <a id="channel-ai"></a>
 
@@ -204,7 +171,7 @@
 | [ChatGPT 精选](https://tgbox.cc/detail/awesomechatgpt/) | 1.6万 | ChatGPT 精选资源 <sub>`ChatGPT`</sub> |
 | [Roller \| Agent Swarms 中文社区](https://tgbox.cc/detail/rollerrolling/) | 8906 | 有趣的 AI 科技日记 💬 群组: t.me/+XThkfMjY1bRiYTVh 🪄 由@bnl5110和@endingwalker一同撰写 \#DeepSeek \#GenAI… <sub>`ChatGPT`</sub> |
 | [Personal Agent & Harness](https://tgbox.cc/detail/openclaw1024/) | 7337 | 分享Personal Agent & Harness🦞最新玩法、技巧、经验、观点等。2027最新自主智能体（Agent）框架，你的24小时在线的“数字管家”。 <sub>`AI智能体`</sub> |
-| [动察Beating AI News](https://tgbox.cc/detail/onemillion_ai/) | 4863 | AI新闻信息流 |
+| [动察Beating AI News](https://tgbox.cc/detail/onemillion_ai/) | 4943 | AI新闻信息流 |
 | [هوش مصنوعی - پرامپت آماده - Kj Ai Studio](https://tgbox.cc/detail/kabir_prompt/) | 855 | 此分類上一篇: <sub>`AI绘画`</sub> |
 | [PriceAI 通知频道](https://tgbox.cc/detail/priceaicc2/) | 777 | 本频道主要发布： 1、平台功能更新。 2、新增渠道、新增分类、新增指南。 3、采集异常、价格异常、渠道处理说明。 4、重要风险提示与产品规划进展。 官网：… <sub>`API中转`</sub> |
 
@@ -228,9 +195,9 @@
 | [Find Blog👁发现博客](https://tgbox.cc/detail/findblog/) | 1.4万 | 👀发现优秀的博客与创作者 发现博客，文章筛选，和博客有关的一切 一个收录优秀博客的地方 \#Blog \#Life \#Code \#Tech \#Write \#Design \#Theme… |
 | [404 KIDS SEE GHOSTS (生产力之王版](https://tgbox.cc/detail/isaiahsystem/) | 1.4万 | 科技丨社科哲丨泛文化与艺术 Group: @ghosttown666 Contact: @madebyblackstack |
 | [caoz的梦呓](https://tgbox.cc/detail/caozsay/) | 1.3万 | caoz的梦呓 电报频道 |
-| [《一天世界》博客](https://tgbox.cc/detail/yitianshijie/) | 6057 | 新文章上线提醒及其它。博客地址：https://blog.yitianshijie.net |
+| [《一天世界》博客](https://tgbox.cc/detail/yitianshijie/) | 6048 | 新文章上线提醒及其它。博客地址：https://blog.yitianshijie.net |
 | [为也行](https://tgbox.cc/detail/weiyexing/) | 5587 | 为所欲为也可行，人文与科技反复横跳 据不完全统计，频道内容主要为： 40%：书籍 \| 电影 \| 数码 \| 产品 30%：热点事件 \| 文章存档 20%：摸鱼图 \| 沙雕图… |
-| [bupt.moe](https://tgbox.cc/detail/bupt_moe/) | 5420 | 为了全人类的发展和解放而奋斗！ hrx@bupt.moe 原创内容保留所有权利，允许直接Telegram内部转发，允许带链接转载。消息内容可能会有更新，如有必要请定期查看。… |
+| [bupt.moe](https://tgbox.cc/detail/bupt_moe/) | 5462 | 为了全人类的发展和解放而奋斗！ hrx@bupt.moe 原创内容保留所有权利，允许直接Telegram内部转发，允许带链接转载。消息内容可能会有更新，如有必要请定期查看。… |
 
 [在 TGbox 查看全部博客杂谈 →](https://tgbox.cc/channel/blog/)
 
@@ -275,7 +242,7 @@
 | [上班划水之无聊图](https://tgbox.cc/detail/goworkbitch/) | 2.5万 | 活干完了吗？还在玩手机！ 注意：本频道讨论群仅用作评论区，不接受任何人加群，尝试加群会立刻被踢。若误点加入被踢且无法访问评论区，需稍等一会儿即自动解封。… <sub>`表情包`</sub> |
 | [每日无数猫](https://tgbox.cc/detail/miaowu/) | 2万 | 投稿请发至投稿机器人 @miaowu\_submission\_bot 有问题请戳管理 @pikameow @HCT\_Nekobot 让我们打造一个全是猫的世界！ฅ^•ﻌ•^ฅ… |
 | [Foolish TraceWind](https://tgbox.cc/detail/foolishtracewind/) | 1.7万 | 本频道创立于2018年8月12日\~ 致力于更新优质有趣的沙雕图，偶尔会发点别的杂七杂八，包含极微量 NSFW 内容。 大多有水印，部分会单独标注来源。 投稿请… <sub>`表情包`</sub> |
-| [Moviebox premium free](https://tgbox.cc/detail/movieboxpro00/) | 4472 | Moviebox 更新及更多... <sub>`动漫` `电影` `体育`</sub> |
+| [Moviebox premium free](https://tgbox.cc/detail/movieboxpro00/) | 4519 | Moviebox 更新及更多... <sub>`动漫` `电影` `体育`</sub> |
 | [♾✨✨LIGHT IN THE DARKNESS ✨✨♾](https://tgbox.cc/detail/lighthouserefuge/) | 2765 | 爱情, 光和笑 https://www.paypal.me/RebeccaWillocks831, https://cash.app/$Rebecca5173,… <sub>`安卓` `表情包`</sub> |
 | [每日無數汪](https://tgbox.cc/detail/wushuwang/) | 2145 | 全是汪星人的世界 投稿请聯繫 @pikameow @marogatari @SaltedFishSH @HCT\_Nekobot 每日無數喵 @miaowu 不接广告 |
 | [热心小宅男](https://tgbox.cc/detail/oyn4uj6viui8pni/) | 1287 | 一个有趣的人，一个实用的频道。 <sub>`每日早报`</sub> |
@@ -302,7 +269,7 @@
 | [قناة تيليجرام](https://tgbox.cc/detail/telegramarabia/) ✔️ | 7.7万 | 您好! 您好! 您好! 您好! 您好! 您好! 您好! 您好! <sub>`官方`</sub> |
 | [LoopDNS资讯播报](https://tgbox.cc/detail/dnspodt/) | 7.4万 | LoopDNS 综合资讯---简洁，及时，快速，准确 频道: @DNSPODT 电报讨论组: @LoopDNS 撤稿流程: https://t.me/loopdns/107752 <sub>`每日早报`</sub> |
 | [Yummy 😋](https://tgbox.cc/detail/godlynews1/) | 7.3万 | 📰 本频道不定期推送科技数码类新资讯，欢迎关注！ ©️ 发布的内容不代表本频道立场，和你意见不一样的话欢迎在评论区留言表达，但请注意言辞，面斥不雅。 ‼️… <sub>`数码硬件`</sub> |
-| [【华尔街见闻】- 财经时讯 \| AI 实时互动](https://tgbox.cc/detail/financenewsdaily/) | 6万 | 中国领先的金融信息平台，7×24 覆盖全球股市、外汇、债券、商品动态。 ✨ 频道特色 • 📊 AI 自动解读：每条新闻实时生成投资参考 • ❓ 智能问答：使用 /ask… <sub>`财经`</sub> |
+| [【华尔街见闻】- 财经时讯 \| AI 实时互动](https://tgbox.cc/detail/financenewsdaily/) | 6.1万 | 中国领先的金融信息平台，7×24 覆盖全球股市、外汇、债券、商品动态。 ✨ 频道特色 • 📊 AI 自动解读：每条新闻实时生成投资参考 • ❓ 智能问答：使用 /ask… <sub>`财经`</sub> |
 
 [在 TGbox 查看全部资讯新闻 →](https://tgbox.cc/channel/news/)
 
@@ -324,11 +291,35 @@
 | [优质信息收藏夹](https://tgbox.cc/detail/chunse1024/) | 2.9万 | 优质内容/信息/软件/插件/网站等分享。好玩的、好用的数字产品分享，提高你的信息获取质量。 |
 | [Zapro Notice](https://tgbox.cc/detail/zaproshare/) | 2.9万 | 每日精选：实用软件 \| 4K影视 \| 效率工具 \| 海外VPS与网络实测 防失联总导航：https://api.zps.im 官方交流群：https://t.me/zaprobes… <sub>`免费`</sub> |
 | [Odyssey+](https://tgbox.cc/detail/odysseyplus/) | 2.5万 | 食用指南：https://odysseyplus.notion.site 资源推送：t.me/odysseyfeed 频道助力：t.me/odysseyplus?boost |
-| [好软分享·资源频道](https://tgbox.cc/detail/haoruanfenxiangresources/) | 2.4万 | 好软分享·主频道： @haoruanfenxiang 好软分享·列表频道： @haoruanfenxianglist 好软分享·资源频道：… <sub>`免费`</sub> |
 | [书墨资源](https://tgbox.cc/detail/shumozy/) | 2.2万 | 书墨资源丨学习资料、各类软件、生活百科、世间风味，享你所想 频道指南 t.me/shumozy/7 频道索引 @shumoindex 安卓 @shumoandroid1 音乐… |
 | [优质「资源」收藏夹](https://tgbox.cc/detail/meiriyishu/) | 1.6万 | 收藏高质量资料，帮助你获取优质资源。 |
+| [那些好看的Tg主题](https://tgbox.cc/detail/beautifultgtheme/) | 1.3万 | 分享一些好看的Telegram主题 大部分是Android,官方 如果你需要TgX、IOS、或PC桌面版的主题,请联系我,我尽量做… <sub>`设计`</sub> |
 
 [在 TGbox 查看全部资源分享 →](https://tgbox.cc/channel/resources/)
+
+<a id="channel-software"></a>
+
+### 软件综合
+
+| 名称 | 订阅 | 简介 |
+| --- | ---: | --- |
+| [Telegram Tips](https://tgbox.cc/detail/telegramtips/) ✔️ | 1047万 | Telegram 代表自由和隐私,拥有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
+| [Telegram Premium](https://tgbox.cc/detail/premium/) ✔️ | 620万 | Telegram Premium – 一个订阅,释放了数十个独家功能。 <sub>`官方`</sub> |
+| [نصائح تيليجرام](https://tgbox.cc/detail/telegramtipsar/) ✔️ | 155万 | 广播电台 广播电台 广播电台 广播电台 广播电台 广播电台 <sub>`免费` `官方`</sub> |
+| [Tips de Telegram](https://tgbox.cc/detail/telegramtipses/) ✔️ | 143万 | 电报是自由和隐私的同义词,具有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
+| [Dicas do Telegram](https://tgbox.cc/detail/telegramtipsbr/) ✔️ | 66万 | 电报是自由和隐私的同义词,有各种易于使用的功能。 <sub>`免费` `官方`</sub> |
+| [Astuces Telegram](https://tgbox.cc/detail/telegramtipsfr/) ✔️ | 64万 | Telegram是自由,尊重私人生活的同义词,并提供众多功能便利。 <sub>`免费` `官方`</sub> |
+| [قابلیت‌های تلگرام](https://tgbox.cc/detail/telegramtipsfa/) ✔️ | 62万 | 广播电台是自由、私人、有趣、有趣、有趣的电台。 <sub>`免费` `官方`</sub> |
+| [AyuGram Releases](https://tgbox.cc/detail/ayugramreleases/) | 43万 | 官方AyuGram为所有平台构建频道。 @ayugram, @ayugramchat, @ayugramfaq <sub>`开源`</sub> |
+| [Tips Telegram](https://tgbox.cc/detail/telegramtipsid/) ✔️ | 41万 | 电报是一个关于私人生活的想法,有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
+| [Telegram APKs for Android](https://tgbox.cc/detail/tandroidapk/) ✔️ | 26万 | 官方频道 电报 Android APKs. 你也可以在这里下载它们: https://telegram.org/dl/android/apk <sub>`安卓` `免费` `官方`</sub> |
+| [Telegram İpuçları](https://tgbox.cc/detail/telegramtipstr/) ✔️ | 22万 | Telegram; özgürlük ve gizlilik anlamına gelir ve kullanımı kolay birçok özelliğe sahiptir. <sub>`免费` `官方`</sub> |
+| [Suggerimenti di Telegram](https://tgbox.cc/detail/telegramtipsit/) ✔️ | 18万 | Telegram 是自由和隐私的同义词,并且有许多易于使用的功能。 <sub>`免费` `官方`</sub> |
+| [exteraGram](https://tgbox.cc/detail/exteragram/) | 13万 | 网站: exteraGram.app APKs: @exteraReleases Beta: @exteraGramCI FAQ: @exteraFAQ 论坛:… <sub>`安卓`</sub> |
+| [ReVanced](https://tgbox.cc/detail/app_revanced/) | 11万 | 继续在 https://revanced.app ReVanced 话题: https://t.me/revanced\_topics <sub>`安卓` `免费` `开源`</sub> |
+| [Widget🏂软件工具资源分享](https://tgbox.cc/detail/widgetchannel/) | 11万 | 联系/广告合作 @WidgetPlusBot 近期有人冒充，以 Bot 沟通为准。 每日推送有用有趣的内容，包括但不限于：软件 工具 网站 科技新闻。 <sub>`免费`</sub> |
+
+[在 TGbox 查看全部软件综合 →](https://tgbox.cc/channel/software/)
 
 <a id="channel-tech"></a>
 
@@ -387,7 +378,7 @@
 | [Android Themes Channel](https://tgbox.cc/detail/androidthemes/) ✔️ | 27万 | 如果你想在这里看到你的Android主题或学习如何创建自己的,加入我们的Android主题组(t.me/AndroidThemesGroup)。想要其他酷主题? -… <sub>`安卓` `设计` `官方`</sub> |
 | [Desktop Themes Channel](https://tgbox.cc/detail/themes/) ✔️ | 12万 | 桌面主题为所有人! 如果你想在这里看到你的桌面主题或学习如何创建自己的,加入我们的桌面主题组(t.me/TelegramThemes)。 想要其他酷主题? -… <sub>`设计` `官方` `Windows`</sub> |
 | [PIXIV站每日 Top50搬运\|动漫\|ACG\|二次元\|每日精选图片\|動漫\|P站](https://tgbox.cc/detail/pixiv_top50/) | 9.2万 | 搬運PIXIV每天綜合排行榜前50圖片資源，不定時更新。 圖片順序為圖片第一次上榜時當天的排名順序。 圖片經過去重，昨日已上榜圖片不再上傳，所以每天實際發佈圖片在30張左右。… <sub>`动漫`</sub> |
-| [🧸心情文案吧｜素材｜壁纸｜头像](https://tgbox.cc/detail/wenanba/) | 6.3万 | 🌸心心念念是旧人🌸 🌸笔笔写下是旧情🌸 每日更新，你的关注，是我最大的动力！ 💎商务合作： @goodjiajia （顾佳佳） 多一个字少一个字都是骗子哦～频道只接3个广告！ |
+| [🧸心情文案吧｜素材｜壁纸｜头像](https://tgbox.cc/detail/wenanba/) | 6.5万 | 🌸心心念念是旧人🌸 🌸笔笔写下是旧情🌸 每日更新，你的关注，是我最大的动力！ 💎商务合作： @goodjiajia （顾佳佳） 多一个字少一个字都是骗子哦～频道只接3个广告！ |
 | [🧸心情文案吧｜素材｜壁纸｜头像](https://tgbox.cc/detail/sucai939/) | 6.3万 | 🌸心心念念是旧人🌸 🌸笔笔写下是旧情🌸 每日更新，你的关注，是我最大的动力！ 💎商务合作： @goodjiajia （顾佳佳） 多一个字少一个字都是骗子哦～频道只接3个广告！ |
 | [公诸同好 \| 二次元美图分享 🅥](https://tgbox.cc/detail/gongzhutonghao/) | 4万 | 高质量动漫&二刺螈（二次元）&插画作品分享 讨论群组 @hengjiazhihui 广告合作： @qfblbot 萌哩主站： https://www.moely.link… <sub>`动漫`</sub> |
 | [SomeACG \| 每日少女壁纸 🎄](https://tgbox.cc/detail/someacg/) | 3.8万 | 请问今天要来一张壁纸吗？这里是全TG质量最高的ACG壁纸频道！欢迎订阅！ 平时会发一些自己精心挑选的壁纸，大多数来自Pixiv，主要以PC壁纸为主，每天(佛系)更新，偶尔会鸽\~… <sub>`动漫`</sub> |
@@ -413,13 +404,13 @@
 | [瞎玩菌 \#SFW](https://tgbox.cc/detail/blindgamer/) | 1.1万 | 🕹 聚焦 PC / 主机游戏，分享游戏见闻，晒趣图，赏视频。 🗣 加入玩家群组，一起聊天、组队、吐槽皆可，这里欢迎萌新。 📲投稿 / 私聊请联系 @BG\_pm\_bot… |
 | [Genshin PaiHub](https://tgbox.cc/detail/paihub/) | 9453 | 黄金网 一个原神全自动化的推送图床 该频道仅限用于图床存档 友链/Link @Daily0721 @PureWaterSpirit2nd <sub>`动漫`</sub> |
 | [FARM CLICKER CHANNEL](https://tgbox.cc/detail/clickerfarm/) | 9299 | 卡通游戏: https://t.me/clicker\_farm\_bot 组: https://t.me/clicker\_farm 链接:… |
-| [原神 \| Genshin Impact CN](https://tgbox.cc/detail/yuanshen/) | 9184 | 踏入充满冒险的神奇世界 \| Step into a vast magical world of adventure 本频道半自动推送《原神》官方活动信息、公告和宣传视频等。… <sub>`官方`</sub> |
+| [原神 \| Genshin Impact CN](https://tgbox.cc/detail/yuanshen/) | 9188 | 踏入充满冒险的神奇世界 \| Step into a vast magical world of adventure 本频道半自动推送《原神》官方活动信息、公告和宣传视频等。… <sub>`官方`</sub> |
 | [NS新闻转报](https://tgbox.cc/detail/switchnewcn/) | 7474 | 官方信息请看 【港】http://www.nintendo.com.hk/ 【网络维护状况】https://www.nintendo.com.hk/switch/support/n… |
 | [VNKC Public Channel](https://tgbox.cc/detail/visualgalgame/) | 6969 | VisualNovel 研究社 (Visual Novel Kenkyu Club) 群组: https://t.me/+vIoZMjanZfYzNTc9 资源频道：… <sub>`动漫`</sub> |
+| [Ingress 中文](https://tgbox.cc/detail/ingresschinese/) | 4364 | 世界並非如你所見 |
 | [追尾游戏热点](https://tgbox.cc/detail/vwyxrd/) | 4293 | 能聊与玩游戏真是太好了！ 发一发喜欢得消息，游戏为主，其余分享！ 也要有时间发空，远望宇宙。 发与分享喜欢，知与游玩游戏。 聊与分享折扣，追尾游戏热点。 + 群组… |
-| [Ingress 中文](https://tgbox.cc/detail/ingresschinese/) | 4238 | 世界並非如你所見 |
 | [PlayStation 新闻转发](https://tgbox.cc/detail/playstationnewssss/) | 3312 | 群聊：@PlayStationXXXX https://playstation.hwaet.workers.dev |
-| [单机游戏合集 · 免联网APK](https://tgbox.cc/detail/danji_game/) | 47 | 每日上新安卓单机 / 手游 APK，另有 PC 端游｜330+ 款在库，免联网、离线可玩、中文汉化打包｜原包直发不改包、无提取码，点开即下 📦 按体积找 → \#01档 小体积… <sub>`安卓` `免费` `Windows`</sub> |
+| [单机游戏合集 · 免联网APK](https://tgbox.cc/detail/danji_game/) | 46 | 每日上新安卓单机 / 手游 APK，另有 PC 端游｜330+ 款在库，免联网、离线可玩、中文汉化打包｜原包直发不改包、无提取码，点开即下 📦 按体积找 → \#01档 小体积… <sub>`安卓` `免费` `Windows`</sub> |
 
 [在 TGbox 查看全部游戏 →](https://tgbox.cc/channel/games/)
 
@@ -431,7 +422,7 @@
 | --- | ---: | --- |
 | [阿里、夸克、百度网盘4K影视资源](https://tgbox.cc/detail/aliyun_4k_movies/) | 22万 | 欢迎你来到4K影视频道，频道管理都是影视爱好者，主要分享以4K画质为主的电影、电视剧、纪录片、动画等影视资源。当然也有其他画质资源：如1080P、720P的稀缺资源。 <sub>`网盘` `电影` `剧集`</sub> |
 | [4K影视屋(分屋）-蓝光无损电影](https://tgbox.cc/detail/dianying4k/) | 8.9万 | 广告建议 @pinuo\_bot <sub>`电影`</sub> |
-| [懒狗集中营-115/阿里/百度/迅雷/夸克 影视分享 阿里云盘百度网盘115网盘…](https://tgbox.cc/detail/vip115hot/) | 5.4万 | ✨建议\|投稿\|广告\|合作 @pinuo\_bot <sub>`网盘` `电影`</sub> |
+| [懒狗集中营-115/阿里/百度/迅雷/夸克 影视分享 阿里云盘百度网盘115网盘…](https://tgbox.cc/detail/vip115hot/) | 5.5万 | ✨建议\|投稿\|广告\|合作 @pinuo\_bot <sub>`网盘` `电影`</sub> |
 | [115影视资源分享频道](https://tgbox.cc/detail/qukanmovie/) | 3.4万 | <sub>`网盘` `电影`</sub> |
 | [爷青回动画分享频道](https://tgbox.cc/detail/yeqingjie_gjg666/) | 2.2万 | 小时候的回忆，永远会存留在脑海里的一小片土地，而我想做的，就是带大家去寻找这块儿熟悉又陌生的福邸 🌟爷青回动画分享频道： https://t.me/yeqingjie\_GJG666… <sub>`动漫`</sub> |
 | [高画质动漫分享 Anime share \[超级牛马版\]](https://tgbox.cc/detail/yxhmd/) | 2.1万 | 收的高质量的BDrip \#动漫 \#动漫频道 \#anime \#二次元 漫画频道： t.me/comicsacg <sub>`动漫`</sub> |
@@ -471,12 +462,12 @@
 | [小红书一瞥](https://tgbox.cc/detail/xhsyp/) | 3.1万 | 按：版权归原作者所有，多于 50 赞的内容会提供“原文”链接。 |
 | [中年人生存报告](https://tgbox.cc/detail/dogdairy/) | 1.4万 | 关于职场、生活、创业、30+、失业、中年生活、夫妻关系等。投稿/合作： @inside1024\_bot |
 | [rvalue的生草日常](https://tgbox.cc/detail/rvalue_daily/) | 8988 | (可能位于火星的)大 草 原(? @rvalue\_official 的个人channel 你以为是草图channel, 其实是日常channel哒!(… |
-| [笔记本：Lin's 文字世界 : 个人见闻/B站视频/网络见闻](https://tgbox.cc/detail/linsbooka/) | 8112 | 频道始于2019年6月，长期保持不太稳定的持续更新，内容主要以纯文字为主。伴有频道主的个人生活。 附属群聊：查看置顶 个人频道：https://t.me/LinYunChannel… |
+| [笔记本：Lin's 文字世界 : 个人见闻/B站视频/网络见闻](https://tgbox.cc/detail/linsbooka/) | 8125 | 频道始于2019年6月，长期保持不太稳定的持续更新，内容主要以纯文字为主。伴有频道主的个人生活。 附属群聊：查看置顶 个人频道：https://t.me/LinYunChannel… |
 | [浮生东京](https://tgbox.cc/detail/lifejapan/) | 7484 | 讨论组 @JapanChats 商务合作 @appdo\_bot 时不时唠叨点东京的事儿。不公正、不客观、不理性。分享有关 城市/美食/潮流/风景/人文 的东西。 推特… |
 | [每日摄影观察](https://tgbox.cc/detail/cnphotog_collect/) | 6776 | 一个不严肃的摄影频道 群组： @cnphotog <sub>`摄影`</sub> |
-| [树洞](https://tgbox.cc/detail/atreehole/) | 5071 | 树洞是一个匿名分享秘密和诉说心事的地方。可以将自己的秘密匿名分享在树洞里，获得其他网友的建议与关注。 树洞入口 @TheTreeHoleBot 输入的消息将显示在这里，完全匿名。… |
+| [树洞](https://tgbox.cc/detail/atreehole/) | 5071 |  |
 | [日常吃个瓜](https://tgbox.cc/detail/dvw4twss9ggnbh/) | 1949 | 分享日常大小事，时事更新～ <sub>`每日早报`</sub> |
-| [Women's Clothes Shops and Showrooms](https://tgbox.cc/detail/womensshowrooms/) | 245 | 欧洲各地的女性服装 ✅ 订单 @magazinodegdy ✅ RU: @rasprodagi\_com ✅ instagram.com/WomensShowrooms ✅… |
+| [Women's Clothes Shops and Showrooms](https://tgbox.cc/detail/womensshowrooms/) | 242 | 欧洲各地的女性服装 ✅ 订单 @magazinodegdy ✅ RU: @rasprodagi\_com ✅ instagram.com/WomensShowrooms ✅… |
 
 [在 TGbox 查看全部生活日常 →](https://tgbox.cc/channel/life/)
 
@@ -521,8 +512,8 @@
 | [DeJob—Web3招聘求职频道📮](https://tgbox.cc/detail/dejob_official/) | 4.9万 | DeJob｜Web3 & AI 专业服务平台 64K+用户 · 1,970+ Web3企业 🌐 dejob.ai 📢 中文 @DeJob\_official… |
 | [远程工作者](https://tgbox.cc/detail/remote_cn/) | 2.6万 | --- 分享国内远程工作相关的文章、讨论和工作机会等。 https://remote-china.com/ <sub>`编程`</sub> |
 | [DeJob Global—Web3 Jobs📮](https://tgbox.cc/detail/dejob_global/) | 1.7万 | DeJob ÁthaWeb3 & AI 专业服务 64K+ 用户 · 1,970+ Web3 公司 dejob.ai CN @DeJob\_official · EN… |
-| [The Hire](https://tgbox.cc/detail/thehire/) | 8656 | 工作板在电报上. 提交工作: https://goo.gl/forms/YylidnpzpvxdHaOa2 该 Devs 社区的一部分:… <sub>`编程`</sub> |
-| [Remote Jobs👨‍💻](https://tgbox.cc/detail/remotejobs/) | 8452 | 手工挑选的远程工作,每日轮换和实用的职业技巧. 找到你的下一个高薪远程角色支持: @hvhelp |
+| [The Hire](https://tgbox.cc/detail/thehire/) | 8632 | 工作板在电报上. 提交工作: https://goo.gl/forms/YylidnpzpvxdHaOa2 该 Devs 社区的一部分:… <sub>`编程`</sub> |
+| [Remote Jobs👨‍💻](https://tgbox.cc/detail/remotejobs/) | 8478 | 手工挑选的远程工作,每日轮换和实用的职业技巧. 找到你的下一个高薪远程角色支持: @hvhelp |
 | [DeJob｜求职频道 Job Seekers🔍](https://tgbox.cc/detail/dejob_talent/) | 2849 | 🌐 DeJob \| Web3 × AI 62K+ Users · 1,890+ Web3 Companies Jobs · Talent · Professional… |
 
 [在 TGbox 查看全部招聘求职 →](https://tgbox.cc/channel/jobs/)
@@ -575,7 +566,7 @@
 | 名称 | 成员 | 简介 |
 | --- | ---: | --- |
 | [Binance English](https://tgbox.cc/detail/binanceexchange/) ✔️ | 31万 | Binance 公告: @binance\_announcements 其他语言: 请在聊天中键入 /communities 以找到我们的其他社区。 <sub>`交易所`</sub> |
-| [币安官方中文群](https://tgbox.cc/detail/binancechinese/) ✔️ | 29万 | 币安官方中文TG群 @BinanceChinese 谨防假冒！ 私聊您的都是骗子⚠️ 所有涉及黄、黑、赌、灰、政治的话题都将被踢出 群内禁止发布不实谣言及其他交易所截图… <sub>`交易所`</sub> |
+| [币安官方中文群](https://tgbox.cc/detail/binancechinese/) ✔️ | 28万 | 币安官方中文TG群 @BinanceChinese 谨防假冒！ 私聊您的都是骗子⚠️ 所有涉及黄、黑、赌、灰、政治的话题都将被踢出 群内禁止发布不实谣言及其他交易所截图… <sub>`交易所`</sub> |
 | [Bitget海外华语社区](https://tgbox.cc/detail/bitget_cnofficial/) | 6.7万 | Bitget 成立于2018年，是世界领先的加密货币交易平台和 Web 3 公司。Bitget为全球100多个国家和地区提供服务，通过领先的跟单服务等多种交易解决方案，帮助超250… <sub>`交易所` `官方`</sub> |
 | [CoinMarketCap English](https://tgbox.cc/detail/coinmarketcap/) ✔️ | 6.6万 | 官方CMC电报频道:更新,新闻和事件 - Ann/新闻频道: @CoinMarketCap公告 - 新列表: @CoinMarketCap\_列表 \[官方社交频道\]… |
 | [Toncoin Chat](https://tgbox.cc/detail/toncoin_chat/) | 4.1万 | TON = $1.65 @Toncoin频道聊天. 致力于TON讨论的社区. 官方网站 - ton.org聊天规则 - t.me/toncoin\_chat/1387586… <sub>`TON生态`</sub> |
@@ -588,14 +579,14 @@
 | [Gate.io的小伙伴們](https://tgbox.cc/detail/gate_io/) | 1.1万 | 歡迎！這裡是Gate芝麻開門的華語官方社群。Gate生態相關的一切我們都可以在這裡討論哦！ 新用戶請點擊鏈接領取專屬於您的$5合約體驗金 👉… <sub>`交易所`</sub> |
 | [CoinGlass.com](https://tgbox.cc/detail/coinglass/) | 1.1万 | CoinGlass是一个专业的加密货币衍生品数据分析平台。 <sub>`链上数据` `量化交易`</sub> |
 | [區塊先生 Mrblock (DeFi Asia)](https://tgbox.cc/detail/mrblocktw/) | 1.1万 | 图书馆:https://t.me/mrblock\_info YouTube: 区块先生或 mrblocktw Discord:… |
-| [PANews 加密货币冲锋队](https://tgbox.cc/detail/panewslab/) | 9608 | 提供加密货币和区块链领域有价值的资讯和深度洞察。 加入讨论: t.me/PANewsLab 订阅新闻: t.me/ChannelPANews… <sub>`财经`</sub> |
+| [PANews 加密货币冲锋队](https://tgbox.cc/detail/panewslab/) | 9610 | 提供加密货币和区块链领域有价值的资讯和深度洞察。 加入讨论: t.me/PANewsLab 订阅新闻: t.me/ChannelPANews… <sub>`财经`</sub> |
 
 <details>
 <summary>展开其余 1 个</summary>
 
 | 名称 | 成员 | 简介 |
 | --- | ---: | --- |
-| [Pussycoin Investor Collective](https://tgbox.cc/detail/pussycoincollective/) | 340 | Pussycoin 投資者集團 索拉納 擁有 $PUSSY 的家 跟隨 PUSSY/NVDA 市場,捕捉社群更新,並與團隊聊天。 CA:… <sub>`Solana`</sub> |
+| [Pussycoin Investor Collective](https://tgbox.cc/detail/pussycoincollective/) | 420 | Pussycoin 投資者集團 索拉納 擁有 $PUSSY 的家 跟隨 PUSSY/NVDA 市場,捕捉社群更新,並與團隊聊天。 CA:… <sub>`Solana`</sub> |
 
 </details>
 
@@ -609,11 +600,11 @@
 | --- | ---: | --- |
 | [ChatGPT AI](https://tgbox.cc/detail/gpt_user/) | 9594 | ChatGPT AI机器人使用交流讨论 <sub>`ChatGPT`</sub> |
 | [AI星球中文资源群](https://tgbox.cc/detail/chatgpt003/) | 8694 | Ai星球🪐中文频道🇨🇳人工智能旅行指南 ChatGPT Gmini Claude Grok Deepseek Qwen <sub>`大模型`</sub> |
-| [CLIProxyAPI交流群](https://tgbox.cc/detail/cliproxyapi/) | 7130 | <sub>`AI编程` `API中转` `开源`</sub> |
-| [OpenClaw 中文社区](https://tgbox.cc/detail/openclaw_group/) | 7038 | 本群为 OpenClaw 中文免费社区，用于技术学习交流； 禁止一切邀请、推广、拉人头链接，禁止向国内平台引流！ 置顶消息: https://t.me/OpenClaw\_Group… <sub>`AI智能体`</sub> |
+| [CLIProxyAPI交流群](https://tgbox.cc/detail/cliproxyapi/) | 7142 | <sub>`AI编程` `API中转` `开源`</sub> |
+| [OpenClaw 中文社区](https://tgbox.cc/detail/openclaw_group/) | 7011 | 本群为 OpenClaw 中文免费社区，用于技术学习交流； 禁止一切邀请、推广、拉人头链接，禁止向国内平台引流！ 置顶消息: https://t.me/OpenClaw\_Group… <sub>`AI智能体`</sub> |
 | [Claude Code中文社区](https://tgbox.cc/detail/claudecode_cn/) | 6999 | <sub>`AI编程` `大模型`</sub> |
 | [Packycode Chat](https://tgbox.cc/detail/packycode/) | 5787 | PackyCode官网：www.packycode.com 状态监控：check.linux.do/group/Packy 使用文档：docs.packyapi.com <sub>`AI编程` `API中转`</sub> |
-| [Cherry Studio 官方频道](https://tgbox.cc/detail/cherrystudioai/) | 5696 | 支持多模型服务的桌面 GPT 客户端 <sub>`大模型` `开源`</sub> |
+| [Cherry Studio 官方频道](https://tgbox.cc/detail/cherrystudioai/) | 5697 | 支持多模型服务的桌面 GPT 客户端 <sub>`大模型` `开源`</sub> |
 | [Kaggle](https://tgbox.cc/detail/kaggle/) | 5074 | 这个群体是为喜欢Kaggle的人们! 我们可以讨论比赛,分享想法,并与人们见面,组成群组。您不需要统计学博士学位 - 您所需要的只是对数据科学的热情! |
 | [ChatGPT中文研究所](https://tgbox.cc/detail/gpt345/) | 4562 | 频道:t.me/ai\_news\_cn <sub>`ChatGPT`</sub> |
 | [Machine Learning CN](https://tgbox.cc/detail/ml_cn/) | 2302 | 机器学习中文讨论群组,共同学习,一起炼丹. 没有 NSFW的东西在这里 如果你没有点击一个按钮,再试试12小时。 |
@@ -688,7 +679,7 @@
 | [Telegram iOS Talk](https://tgbox.cc/detail/telegramiostalk/) | 4268 | 欢迎所有人询问和回答 请善待 让我们使用英语,让每个人都能参与 😳 尽量减少 GIF 和贴纸等媒体帖子 不要在聊天中添加机器人 更多信息 -… <sub>`iOS`</sub> |
 | [台灣蘋果同好交流群](https://tgbox.cc/detail/taiwanapplefans/) | 3572 | ⭕️ 新聞＆心得 ⭕️ 硬體＆軟體 ⭕️ 周邊＆配件 ⭕️ 團購＆促銷 ⭕️ 敗家＆推坑 ⭕️ 二手＆轉讓 各種蘋果相關的資訊都非常歡迎❗️ （工商請先找管理員😈）… |
 | [Swiftgram Chat](https://tgbox.cc/detail/swiftgramchat/) | 3566 | 讨论Swiftgram在英语新闻 - @swiftgram Beta - @SGBetaSlots源代码和更多 - @SwiftgramLinks |
-| [Pharos Pro For Apple](https://tgbox.cc/detail/shadow_x_user_support/) | 3420 | 软件通知频道 https://t.me/Pharos\_x\_公告 \* https://itunes.apple.com/app/pharos-pro/id1456610173?ls=… <sub>`iOS`</sub> |
+| [Pharos Pro For Apple](https://tgbox.cc/detail/shadow_x_user_support/) | 3418 | 软件通知频道 https://t.me/Pharos\_x\_公告 \* https://itunes.apple.com/app/pharos-pro/id1456610173?ls=… <sub>`iOS`</sub> |
 | [Price Tag Friends](https://tgbox.cc/detail/pricetagapp/) | 3329 | 这是一个买买买群 官方公众号「PriceTag发现好应用」 官方频道 t.me/AppFans twitter.com/GetPriceTag 微博：PriceTag应用推荐 |
 | [Pin apps](https://tgbox.cc/detail/pintg/) | 2859 | 在这里讨论 Pin 和 JSBox 等应用 📌提问前最好先看一下已发布的一些教程 📌平等而友好地交谈，撕逼请不要在这里撕 📌不要讨论黄赌毒或者其他违法内容… |
 | [iOS](https://tgbox.cc/detail/iosdevotee/) | 2425 | 1不是不能聊政治，关键这里不是Twitter 结构松散，发的消息别人都被动接受，所以考虑这是一个群，考虑信息过载问题，否则都把人聊跑了This is a China iOS… |
@@ -709,7 +700,7 @@
 | [\[ZH/EN\] HyperCeiler \| Chat](https://tgbox.cc/detail/cemiuiler/) | 1.4万 | 进群务必先看本群置顶！！ - 建议使用 简体中文/繁體中文/English； - 请勿随意私聊管理（必要反馈除外）； - 严禁真人、过度 R18 、NSFW… <sub>`安卓` `开源`</sub> |
 | [好软分享·交流群](https://tgbox.cc/detail/haoruanfenxianggroup/) | 1.3万 | 好软分享·主频道： @haoruanfenxiang 好软分享·列表频道： @haoruanfenxianglist 好软分享·资源频道：… <sub>`安卓` `Windows`</sub> |
 | [Notion 中文社区](https://tgbox.cc/detail/notionso/) | 1.2万 | 💡 以 Notion 为主，围绕 Notion 效率工具、经验为辅。核心围绕提升个人生活、工作效率来进行讨论。 - 申请加入：https://linmi.cc/n ❤️… |
-| [exteraGram Forum 🌐](https://tgbox.cc/detail/exteraforum/) | 8890 | 频道: @exteraGram 网站: exteraGram.app 常见问题: @exteraFAQ APKs: @exteraReleases Beta:… <sub>`安卓` `开源`</sub> |
+| [exteraGram Forum 🌐](https://tgbox.cc/detail/exteraforum/) | 8891 | 频道: @exteraGram 网站: exteraGram.app 常见问题: @exteraFAQ APKs: @exteraReleases Beta:… <sub>`安卓` `开源`</sub> |
 | [Appinn Talk 💧 小众软件](https://tgbox.cc/detail/appinn/) | 8289 | 小众软件 appinn.com 本群链接： https://t.me/appinn 新消息频道： https://t.me/appinnfeed 本群采用自动 bot… <sub>`免费`</sub> |
 | [Adblock🎃 群组 🅥 🌟🌈🌝🐳🍗🏳️‍🌈](https://tgbox.cc/detail/adblock4limbo/) | 7479 | ✅ 去网页广告教程参考 https://t.me/Adblock4limbo/21 新人必看 https://t.me/limboprossr/1389 春潮频道… |
 | [Zapro · 2026](https://tgbox.cc/detail/zaprobest/) | 7247 | 影视 \| 软件 \| 福利 频道: https://t.me/zaproshare 主站: https://tmioe.com |
@@ -738,7 +729,7 @@
 | [Telegram Contests](https://tgbox.cc/detail/contests/) ✔️ | 1.2万 | 此组旨在讨论电报举办的编码和设计比赛,请使用英语. 请参见 @contest 以获取信息. 对于俄语的讨论,请使用 @contests\_ru… <sub>`官方` `编程`</sub> |
 | [Synology/黑群晖用户群](https://tgbox.cc/detail/nasfan/) | 1.1万 | 更多教程请访问论坛 https://www.openos.org <sub>`Linux`</sub> |
 | [Docker](https://tgbox.cc/detail/dockertutorial/) | 8909 | Docker 学习\|交流\|分享 Docker \| Moby \| Docker Compose \| Docker Swarm \| Kubernetes (k8s)\| Go… <sub>`Linux`</sub> |
-| [Java 编程语言](https://tgbox.cc/detail/javaer/) | 8541 | Java 一种物件导向程式设计编程语言 ，不是 JAV 群（SFW） pin：https://t.me/Javaer/470283… <sub>`编程`</sub> |
+| [Java 编程语言](https://tgbox.cc/detail/javaer/) | 8538 | Java 一种物件导向程式设计编程语言 ，不是 JAV 群（SFW） pin：https://t.me/Javaer/470283… <sub>`编程`</sub> |
 | [NewlearnerのIT社群](https://tgbox.cc/detail/newlearnergroup/) | 8390 | 【注意】加群须知：https://t.me/NewlearnerChannel/16099 Main Topics：以 IT 话题为主，包括但不局限于开源分享、硬件 &… <sub>`开源`</sub> |
 | [TDLib chat](https://tgbox.cc/detail/tdlibchat/) | 8283 | <sub>`官方` `编程`</sub> |
 | [python 自学交流](https://tgbox.cc/detail/p_y_t_h_o_n/) | 8143 | 学习、分享、成长 <sub>`编程`</sub> |
@@ -764,8 +755,8 @@
 | [Hiddify Discussion](https://tgbox.cc/detail/hiddify_board/) | 1.3万 | Hiddify,互联网自由解决方案支持: Mieru 天真 xHTTP HTTPUpgrade Shadowsocks 2022 Wireguard 现实 TUIC 5… <sub>`开源`</sub> |
 | [Clash Party讨论群(原 Mihomo Party)](https://tgbox.cc/detail/mihomo_party_group/) | 1.2万 | 群内Ai反广告，被封请联系管理员或私信@imparty\_bot ---------------------------- 📣 关注公告频道：… <sub>`开源`</sub> |
 | [Project V （使用与反馈）](https://tgbox.cc/detail/projectv2ray/) | 1.2万 | Project V 官方讨论组，内容仅限翻墙工具的使用相关话题，禁止任何无关网络、计算机、安全的内容。 官网: www.v2ray.com 公告: @v2msgclone… <sub>`开源`</sub> |
-| [Egern](https://tgbox.cc/detail/egern_app/) | 9613 | Egern 已经在 App Store 上架，如果你喜欢 Egern 请支持一下作者并分享给身边的朋友。 App Store https://apps.apple.com/us/a… <sub>`iOS`</sub> |
-| [Surge Community](https://tgbox.cc/detail/surgecommunity/) | 8367 | ❏ 本群是Surge第三方社区，限正版用户，本群不提供售后服务; ❏ 基础教学可触发Bot教程:关键词列表; ❏ 为避免纠纷，除管理人员外一律不允许合租开车、机场推广相关及“明文广… <sub>`iOS`</sub> |
+| [Egern](https://tgbox.cc/detail/egern_app/) | 9658 | Egern 已经在 App Store 上架，如果你喜欢 Egern 请支持一下作者并分享给身边的朋友。 App Store https://apps.apple.com/us/a… <sub>`iOS`</sub> |
+| [Surge Community](https://tgbox.cc/detail/surgecommunity/) | 8387 | ❏ 本群是Surge第三方社区，限正版用户，本群不提供售后服务; ❏ 基础教学可触发Bot教程:关键词列表; ❏ 为避免纠纷，除管理人员外一律不允许合租开车、机场推广相关及“明文广… <sub>`iOS`</sub> |
 
 [在 TGbox 查看全部科学上网 →](https://tgbox.cc/group/vpn/)
 
@@ -779,16 +770,16 @@
 | [泉城济南电报总群 🅥](https://tgbox.cc/detail/jinan_tg/) | 3.8万 | ❗️本群禁止广告，广告必Ban！禁止所有违法犯罪行为 本群聊天获取钢镚，数量共享至开工群 @kaigong\_tg 报告搜索机器人（开工搜索 @kaiso ） ✴️… |
 | [深圳](https://tgbox.cc/detail/shenzhenz/) | 1.5万 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
 | [广州](https://tgbox.cc/detail/guangzhouz/) | 1.1万 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
-| [上海](https://tgbox.cc/detail/shanghaiz/) | 9725 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
+| [上海](https://tgbox.cc/detail/shanghaiz/) | 9816 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
 | [西安电报群](https://tgbox.cc/detail/xiancity/) | 7264 | 入群必读： 本群用于讨论西安相关的衣食住行等话题，同时也可畅聊其他话题，原则上不做话题及聊天内容的限制。但是，为了不给广大群友带来困扰，请您遵守以下约定：… |
-| [臺灣群＊](https://tgbox.cc/detail/formosataiwan/) | 5235 | 台灣人的自由聊天室，歡迎喜歡台灣的朋友來參與。從美食到旅遊、從生活到看法、從遊戲到3C。話題不限，但請勿爭議。找不到聊天的好地方？那就來這裡吧 \~\\(≧▽≦)/\~… |
+| [臺灣群＊](https://tgbox.cc/detail/formosataiwan/) | 5232 | 台灣人的自由聊天室，歡迎喜歡台灣的朋友來參與。從美食到旅遊、從生活到看法、從遊戲到3C。話題不限，但請勿爭議。找不到聊天的好地方？那就來這裡吧 \~\\(≧▽≦)/\~… |
 | [东京IT技术者交流群](https://tgbox.cc/detail/tokyoit/) | 4594 | ❴TokyoIT讨论组❵ 畅所欲言 滔滔不绝 【禁止發布準則】🈲️色情、🈲️广告、🈲️黑产、🈲️推广群链接、🈲️各类形式aff、❨还大佬们一份干净的聊天环境❩… |
 | [武汉](https://tgbox.cc/detail/wuhanz/) | 4041 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
-| [中国 China](https://tgbox.cc/detail/cnchinese/) | 3225 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
+| [中国 China](https://tgbox.cc/detail/cnchinese/) | 3265 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
 | [海外华人聚乐部✨](https://tgbox.cc/detail/g3226/) | 1991 | ​欢迎加入【海外华人聚乐部】！这里聚集了各地优质华人资源，旨在搭建合规、高效的资讯与资源共享平台。 ​规则：禁止发布任何违法违规、电诈、网赌等不良广告。让我们携手打造正规、诚信的海… <sub>`空投` `免费` `羊毛福利`</sub> |
 | [杭州](https://tgbox.cc/detail/hangzhouz/) | 1875 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 搜索索引 @Googlezs 话题 @beijingv 上海… |
-| [重庆](https://tgbox.cc/detail/chongqingz/) | 1415 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 北京 @beijingz 备用 @beijingv 上海… |
-| [太冷了东京 Chat](https://tgbox.cc/detail/japanchats/) | 1027 | 解封/商务/其他任何联系 ： @appdo\_bot 低质量讨论规避原则：本群不鼓励群成员进行低质量争论，讨论事情时请言之有物就事论事，避免人身攻击、扣帽子和无端推测。… |
+| [重庆](https://tgbox.cc/detail/chongqingz/) | 1425 | 禁止传播谣言/盗版 禁止撕逼/谩骂/人身攻击 禁止广告/推广/黑产/灰产/暗网/刷屏/色情/开车/NSFW 北京 @beijingz 备用 @beijingv 上海… |
+| [太冷了东京 Chat](https://tgbox.cc/detail/japanchats/) | 1028 | 解封/商务/其他任何联系 ： @appdo\_bot 低质量讨论规避原则：本群不鼓励群成员进行低质量争论，讨论事情时请言之有物就事论事，避免人身攻击、扣帽子和无端推测。… |
 
 [在 TGbox 查看全部同城地区 →](https://tgbox.cc/group/local/)
 
@@ -808,7 +799,7 @@
 | [\[好读\] ReadFine交流总群](https://tgbox.cc/detail/readfinechat/) | 5580 | 频 道 @Readfine 交流群 @ReadfineChat 好读提供电子书一站式阅读体验，一键下载，享受读趣。在这里因为有您的陪伴，阅读变得并不孤单。 <sub>`电子书`</sub> |
 | [zread 读书会 📚](https://tgbox.cc/detail/zread/) | 4700 | ❤️ 欢迎书友们 或许你正在寻觅， 那一隅祥和。 或许你正在等待， 那心之静谧。 畅游书海，以书会友。 内容建议以具体书为基， 分享自己有深度的感想等，… |
 | [中英语言学习 \| Learning Chinese & English](https://tgbox.cc/detail/linguisticacademy/) | 2652 | 1. 本群旨在汉语和英语的学习 2. 你可以聊任何话题,但请不要让人感到不适 3. 请带着爱帮助别人,或者带着感恩求助别人 1. 假设是学习汉语和英语 2.… |
-| [wikipedia-zh-science&technology](https://tgbox.cc/detail/wikipedia_zh_science_and_tech/) | 2033 | 維基百科科技與科學群，氣象、程式、航太......等等都可以在此討論。 物理分群： @wikipedia\_zh\_physics 生物及醫學分群：… <sub>`科学`</sub> |
+| [wikipedia-zh-science&technology](https://tgbox.cc/detail/wikipedia_zh_science_and_tech/) | 2028 | 維基百科科技與科學群，氣象、程式、航太......等等都可以在此討論。 物理分群： @wikipedia\_zh\_physics 生物及醫學分群：… <sub>`科学`</sub> |
 
 [在 TGbox 查看全部学习考试 →](https://tgbox.cc/group/learning/)
 
@@ -820,8 +811,8 @@
 | --- | ---: | --- |
 | [搬瓦工 (BandwagonHost)](https://tgbox.cc/detail/bandwagonhostgroup/) | 1.4万 | 搬瓦工中文网交流群，除了黄赌毒、政治、反动、清真、广告外，话题随意。禁止谩骂、人身攻击，禁止发布任何交易信息，违者永封。 网址：https://www.bandwagonhost.… <sub>`主机VPS`</sub> |
 | [VPS信号旗水群](https://tgbox.cc/detail/vps_xinhaoqi/) | 8124 | 包容有料的VPS界交流群，动态反馈主机界重要讯息，高性能和高性价比VPS信息交流。信号旗简讯信息反馈。群内尽量不要讨论政治，会变得混乱。… <sub>`主机VPS`</sub> |
-| [Hostloc Group](https://tgbox.cc/detail/myhostloc/) | 7934 | 这里是Hostloc官方群，禁止讨论政治内容，禁止吵架、人身攻击，禁止NSFW内容 <sub>`主机VPS`</sub> |
-| [ARM&X86&VPS&聊车玩家交流群，专业！](https://tgbox.cc/detail/pin1group/) | 7731 | 通知频道： t.me/NewPiN1Channel 固件频道： t.me/+SlOHJbC7dHXba3Z6 三千問: github.com/real-pin1group/3000… <sub>`主机VPS`</sub> |
+| [Hostloc Group](https://tgbox.cc/detail/myhostloc/) | 7928 | 这里是Hostloc官方群，禁止讨论政治内容，禁止吵架、人身攻击，禁止NSFW内容 <sub>`主机VPS`</sub> |
+| [ARM&X86&VPS&聊车玩家交流群，专业！](https://tgbox.cc/detail/pin1group/) | 7729 | 通知频道： t.me/NewPiN1Channel 固件频道： t.me/+SlOHJbC7dHXba3Z6 三千問: github.com/real-pin1group/3000… <sub>`主机VPS`</sub> |
 | [VPS信号旗信息技术组](https://tgbox.cc/detail/vpsxinhaoqi/) | 7714 | 💫专注于VPS等云服务的讨论，本群不讨论时政话题。 建立背景：由于原先的资讯群组涵盖了VPS及科技新闻两个频道的群员，无法建立起讨论VPS的氛围，所以特建立本群组。🚩… <sub>`主机VPS`</sub> |
 | [全球主机交流中心](https://tgbox.cc/detail/vpschat/) | 6166 | 【禁止發布準則】🈲政治、🈲色情、🈲广告、🈲黑产、🈲推广群链接、🈲各类形式aff、❨还大佬们一份干净的聊天环境❩ 其它随意、随意、随意 本群宗旨：不随意T人、不随意ban人… <sub>`主机VPS`</sub> |
 | [Vultr 用户群](https://tgbox.cc/detail/vultr_group/) | 4388 | Vultr 用户群，非官方 群规: \* 禁止传播谣言/盗版 \* 禁止撕逼 (谩骂/人身攻击等) \* 禁止讨论免流/黄赌毒/宗教/政治/键政 \*… <sub>`主机VPS`</sub> |
@@ -839,10 +830,10 @@
 | 名称 | 成员 | 简介 |
 | --- | ---: | --- |
 | [\[Official\] The Sandbox](https://tgbox.cc/detail/sandboxgame/) | 2.6万 | ∴SANDBOX TEAM WILL NEVER PM YOU FIRST OR ASK FOR MONEY❌ 官方小组为 沙盒, 一个分散的游戏平台 由玩家制作. 加入我们的… <sub>`官方`</sub> |
-| [FARM CLICKER](https://tgbox.cc/detail/clicker_farm/) | 1.7万 | Farm Clicker: BUDAI — 无聊的农场游戏在电报上. 成长你的农场,排名和与你的小组在HUB竞争. ▶️ 玩:… |
+| [FARM CLICKER](https://tgbox.cc/detail/clicker_farm/) | 1.6万 | Farm Clicker: BUDAI — 无聊的农场游戏在电报上. 成长你的农场,排名和与你的小组在HUB竞争. ▶️ 玩:… |
 | [NS Xbox PS PC游戏闲聊](https://tgbox.cc/detail/nintendoswitchcn/) | 3779 | 我们一起来游戏 本群不欢迎任何广告，专注NS主机、Xbox主机和游戏若干年，欢迎常年在线的朋友加入管理，如果发现无关话题和广播踢无赦！欢迎活跃的NS游戏朋友申请管理，群里找群主即可… |
-| [\#archlinux-cn-game](https://tgbox.cc/detail/archlinuxcn_game/) | 1323 | 欢迎来到 ArchLinuxCN 社区游戏频道。 加入本群之前需要先加入 @archlinuxcn\_group 另有游戏机器人分群 \#archlinux-cn-play… <sub>`Linux`</sub> |
-| [wikipedia-zh-game](https://tgbox.cc/detail/wikipedia_zh_game/) | 823 | 中文維基遊戲群組。群組規則「請見置頂消息」。已有遊戲：狼人殺、阿瓦隆、Uno、1A2B、偵探任務、屏風四子棋、Hangman、OX、踩雷兢速、词义高手、31點、wordle，如果這… |
+| [\#archlinux-cn-game](https://tgbox.cc/detail/archlinuxcn_game/) | 1322 | 欢迎来到 ArchLinuxCN 社区游戏频道。 加入本群之前需要先加入 @archlinuxcn\_group 另有游戏机器人分群 \#archlinux-cn-play… <sub>`Linux`</sub> |
+| [wikipedia-zh-game](https://tgbox.cc/detail/wikipedia_zh_game/) | 822 | 中文維基遊戲群組。群組規則「請見置頂消息」。已有遊戲：狼人殺、阿瓦隆、Uno、1A2B、偵探任務、屏風四子棋、Hangman、OX、踩雷兢速、词义高手、31點、wordle，如果這… |
 | [聊与追尾游戏热点](https://tgbox.cc/detail/steamtg/) | 802 | 一切皆有可能！ 你能来聊游戏真是太好了！ 抱紧友善才出口聊天！ + 拒绝无关话题，浅尝辄止即可。 + 聊与分享折扣，追尾游戏热点。 上为介绍，下为勿言 +… |
 
 [在 TGbox 查看全部游戏 →](https://tgbox.cc/group/games/)
@@ -855,9 +846,9 @@
 | --- | ---: | --- |
 | [TVBox 野生接口群](https://tgbox.cc/detail/maoyingshi/) | 2.4万 | 猫影视野生接口，理性白嫖。 在群里发送" 接口 "获取配置。 关注频道 @TVbox888 官方项目地址 https://github.com/CatVodTVOfficial |
 | [🎬 阿里云盘交流群 💾](https://tgbox.cc/detail/yppshare/) | 1.1万 | 本群默认支持阿里云盘相关规定 <sub>`网盘`</sub> |
-| [美剧电影吧](https://tgbox.cc/detail/meijukingdom/) | 7104 | 最新美剧日剧韩剧泰剧电影交流，115网盘技术交流 群规: \* 禁止传播谣言 \* 禁止撕逼/谩骂/人身攻击 \* 禁止讨论免流/黄赌毒/政治/宗教 \* 禁止广告/推广/黑产/灰产/暗网 <sub>`剧集`</sub> |
+| [美剧电影吧](https://tgbox.cc/detail/meijukingdom/) | 7099 | 最新美剧日剧韩剧泰剧电影交流，115网盘技术交流 群规: \* 禁止传播谣言 \* 禁止撕逼/谩骂/人身攻击 \* 禁止讨论免流/黄赌毒/政治/宗教 \* 禁止广告/推广/黑产/灰产/暗网 <sub>`剧集`</sub> |
 | [NF讨论群](https://tgbox.cc/detail/netflixchina/) | 3285 | 群组关联频道： 前线 @FLine\_cn \*注：若被误封/禁言，可私聊机器人( @Eve0001bot )申请解封。 |
-| [电影爱好者交流](https://tgbox.cc/detail/moviemarket_group/) | 1509 | 电影爱好者 https://t.me/MovieAnywhere <sub>`电影`</sub> |
+| [电影爱好者交流](https://tgbox.cc/detail/moviemarket_group/) | 1505 | 电影爱好者 https://t.me/MovieAnywhere <sub>`电影`</sub> |
 
 [在 TGbox 查看全部影音资源 →](https://tgbox.cc/group/video/)
 
@@ -868,9 +859,9 @@
 | 名称 | 成员 | 简介 |
 | --- | ---: | --- |
 | [💻☕️ Jobs\_IT](https://tgbox.cc/detail/jobs_it/) | 1.1万 | @jobs\_it :: 国际IT就业门户. 请阅读附带消息的规则! 直接消息从人力资源 :: 这里您只能发布直接就业机会的IT专业人员. 允许 ru 和 en 消息 任何商业联系… <sub>`编程`</sub> |
-| [DeJob求职交流群](https://tgbox.cc/detail/dejob_official_group/) | 4292 | DeJob｜Web3 & AI 专业服务平台 64K+用户 · 1,970+ Web3企业 🌐 dejob.ai 📢 中文 @DeJob\_official… |
+| [DeJob求职交流群](https://tgbox.cc/detail/dejob_official_group/) | 4288 | DeJob｜Web3 & AI 专业服务平台 64K+用户 · 1,970+ Web3企业 🌐 dejob.ai 📢 中文 @DeJob\_official… |
 | [Ethereum Jobs Chat](https://tgbox.cc/detail/ethereum_jobs_market/) | 4014 | 发布工作 - @gptforce 在区块链,以太坊,智能合约,DeFi等领域的空缺和求职请求 全职,兼职,远程和一次性兼职工作。 |
-| [DeJob Global—Web3 Jobs Chat](https://tgbox.cc/detail/dejob_global_group/) | 1510 | DeJob ÁthaWeb3 & AI 专业服务 64K+ 用户 · 1,970+ Web3 公司 dejob.ai CN @DeJob\_official · EN… |
+| [DeJob Global—Web3 Jobs Chat](https://tgbox.cc/detail/dejob_global_group/) | 1507 | DeJob ÁthaWeb3 & AI 专业服务 64K+ 用户 · 1,970+ Web3 公司 dejob.ai CN @DeJob\_official · EN… |
 
 [在 TGbox 查看全部招聘求职 →](https://tgbox.cc/group/jobs/)
 
@@ -881,7 +872,7 @@
 | 名称 | 成员 | 简介 |
 | --- | ---: | --- |
 | [Telegram 抽奖活动索引](https://tgbox.cc/detail/cnlottery_123/) | 7487 | 方便好用、公平公正的 Telegram 群组抽奖工具。 Telegram 抽奖活动助手 @cnLottery\_bot Telegram 抽奖活动公告… |
-| [Telegram 新手問答區](https://tgbox.cc/detail/tgqna/) | 4452 | 歡迎詢問在 Telegram 遇到的任何問題，也歡迎幫助新手解決各種問題。勿討論無關的話題。 本群規定： https://t.me/TGQNA/81 |
+| [Telegram 新手問答區](https://tgbox.cc/detail/tgqna/) | 4443 | 歡迎詢問在 Telegram 遇到的任何問題，也歡迎幫助新手解決各種問題。勿討論無關的話題。 本群規定： https://t.me/TGQNA/81 |
 
 [在 TGbox 查看全部其他 →](https://tgbox.cc/group/other/)
 
@@ -896,27 +887,26 @@
 | 名称 | 月活 | 简介 |
 | --- | ---: | --- |
 | [Quiz Bot](https://tgbox.cc/detail/quizbot/) ✔️ | 156万 | 创建一个有几个多选项问题的测验,并测试你的朋友。 <sub>`免费` `官方`</sub> |
-| [Gamee](https://tgbox.cc/detail/gamee/) ✔️ | 27万 | 电报上最大的游戏平台! 🔥 加入社区 👉 @gameechannel 优惠,礼品,空气滴和更多 🎁 🎉 <sub>`免费`</sub> |
+| [Gamee](https://tgbox.cc/detail/gamee/) ✔️ | 26万 | 电报上最大的游戏平台! 🔥 加入社区 👉 @gameechannel 优惠,礼品,空气滴和更多 🎁 🎉 <sub>`免费`</sub> |
 | [GameBot](https://tgbox.cc/detail/gamebot/) ✔️ | 18万 | 我是Telegram游戏平台的演示机器人,我可以给你一些有趣的样本游戏来玩。 <sub>`免费` `官方`</sub> |
 | [Tic Tac Toe Bot](https://tgbox.cc/detail/xobot/) | 12万 | Tic-Tac-Toe 机器人具有单人、多人、15种语言支持和统计数据! @rombots |
 | [GameFactoryBot](https://tgbox.cc/detail/gamefactorybot/) | 10万 | 这个机器人创建了在线游戏,你可以与朋友分享和玩。 |
 | [Werewolf Moderator \[☮\]](https://tgbox.cc/detail/werewolfbot/) | 5.2万 | Werewolf Moderator bot - http://www.tgwerewolf.com 信息来源: github.com/GreyWolfDev/Werewolf <sub>`开源`</sub> |
 | [UNO Bot](https://tgbox.cc/detail/unobot/) | 4.2万 | 通过内线命令玩UNO牌游戏 <sub>`免费` `开源`</sub> |
-| [Draughts](https://tgbox.cc/detail/goplaybot/) | 3.3万 | Draughts bot |
+| [Draughts](https://tgbox.cc/detail/goplaybot/) | 3.4万 | Draughts bot |
 | [Minroob Game مینروب](https://tgbox.cc/detail/minroobot/) | 2.7万 | 在Telegram上播放经典Minesweeper游戏的多人版本! 支持: @minsupport |
 | [Alpaca Voice Changer](https://tgbox.cc/detail/voice_changer_bot/) | 2.3万 | 我可以更改您的语音信息中的声音! |
-| [Chess Now](https://tgbox.cc/detail/chessnowbot/) | 2万 | 与朋友、同事或同事参加激动人心的象棋比赛,而不离开Telegram。 |
+| [Chess Now](https://tgbox.cc/detail/chessnowbot/) | 2.1万 | 与朋友、同事或同事参加激动人心的象棋比赛,而不离开Telegram。 |
 | [Doodle Gator — Draw & Guess charades…](https://tgbox.cc/detail/doodlegatorbot/) | 1.8万 | 在您的电报组中绘制并猜测快速草图! 英文: @DoodleGator Ru: @CrocoDrawChat 支持: @CrocoLab |
-| [Bus Uncle](https://tgbox.cc/detail/sgbusunclebot/) | 1.6万 | 我告诉你巴士抵达时间和如何去新加坡的任何地方 |
 | [BlackWerewolf](https://tgbox.cc/detail/blackwerewolfbot/) | 1.6万 | 第二个 @blackwwrobot 查看 @BlackWolf 信息和更新。 支持: @blackwolfhelp |
+| [Bus Uncle](https://tgbox.cc/detail/sgbusunclebot/) | 1.5万 | 我告诉你巴士抵达时间和如何去新加坡的任何地方 |
 | [The 2 Chairs](https://tgbox.cc/detail/the2chairs_bot/) | 1.3万 | 订阅: @the2chairs, @the2chairs\_ru 联系: @mr\_shields 反馈: @the2chairs\_feedback\_bot |
 
 <details>
-<summary>展开其余 3 个</summary>
+<summary>展开其余 2 个</summary>
 
 | 名称 | 月活 | 简介 |
 | --- | ---: | --- |
-| [CLASHLAND](https://tgbox.cc/detail/clashlandgame/) | — | Clashland - охота за Telegram подарками! Запускай клешню, выполняй задания и собирай свою… <sub>`安卓` `iOS`</sub> |
 | [FARM CLICKER](https://tgbox.cc/detail/clicker_farm_bot/) | — | 无聊的农场游戏你在电报内玩 动物,田野,农场船员和每周联赛. 免费玩! |
 | [Penalty KO ⚽](https://tgbox.cc/detail/penalty_with_friend_bot/) | — | 挑战一个朋友到处罚,每枚5枪,在一个级别的得分,守门人战斗到一个KO <sub>`免费` `体育`</sub> |
 
@@ -937,7 +927,7 @@
 | [xRocket](https://tgbox.cc/detail/xrocket/) ✔️ | 51万 | 在电报上 \#1 CEX 和 SocialFi 平台 @xrocketnews — 新闻频道 @TonRocketSupportBot — 支持和业务查询 <sub>`TON生态`</sub> |
 | [Okpay💰](https://tgbox.cc/detail/okpay/) | 17万 | 简单的加密交易,安全的存储,移动顶部和数字红包。 <sub>`财经`</sub> |
 | [UXUY Wallet](https://tgbox.cc/detail/uxuybot/) | 15万 | 第一个基于Telegram的自保多链钱包,由 @uxuycom 团队创建 <sub>`链上数据`</sub> |
-| [kkpay💰](https://tgbox.cc/detail/kkpay/) | 15万 | kkpay是 @okay 集团打造的中文市场专用钱包，更符合全球华人操作习惯 使用kkpay轻松交易、安全存储加密货币、并拥有海外移动话费充值和数字红包等等功能。 <sub>`财经`</sub> |
+| [kkpay💰](https://tgbox.cc/detail/kkpay/) | 14万 | kkpay是 @okay 集团打造的中文市场专用钱包，更符合全球华人操作习惯 使用kkpay轻松交易、安全存储加密货币、并拥有海外移动话费充值和数字红包等等功能。 <sub>`财经`</sub> |
 | [HOT Wallet](https://tgbox.cc/detail/herewalletbot/) ✔️ | 13万 | 在新一代Telegram加密钱包中见到TON,Solana,NEAR和Ethereum。 <sub>`官方` `链上数据`</sub> |
 | [Bitget Wallet Lite](https://tgbox.cc/detail/bitgetwallet_tgbot/) ✔️ | 6.9万 | 加入 10M+ 用户,在 TON 区块链上安全地赚取和转移加密信息 了解更多 @BitgetWalletLite\_Announcement <sub>`TON生态`</sub> |
 | [Tonkeeper](https://tgbox.cc/detail/tonkeeper/) ✔️ | 4.1万 | Tonkeeper 机器人是一个钱包和直接线向我们的支持团队。 问我们有关 TON 或 Tonkeeper 的任何问题。 <sub>`TON生态`</sub> |
@@ -964,7 +954,7 @@
 | 名称 | 月活 | 简介 |
 | --- | ---: | --- |
 | [Tik Tok Downloader](https://tgbox.cc/detail/downloader_tiktok_bot/) | 325万 | 管理员: @NikitaBrown 发送链接,并获得视频没有水印,快速,高达2GB。 |
-| [SaveOFF \| TikTok Downloader](https://tgbox.cc/detail/saveoffbot/) | 278万 | 我们的机器人旨在帮助您从任何社交媒体下载视频和音频。 <sub>`AI视频`</sub> |
+| [SaveOFF \| TikTok Downloader](https://tgbox.cc/detail/saveoffbot/) | 276万 | 我们的机器人旨在帮助您从任何社交媒体下载视频和音频。 <sub>`AI视频`</sub> |
 | [Sounds](https://tgbox.cc/detail/sounds/) | 215万 | @clips • @sounds • @text • @statuses • @notmeme • @notmemes <sub>`音乐`</sub> |
 | [Sounds](https://tgbox.cc/detail/soundsapp_bot/) | 215万 | @clips • @sounds • @text • @statuses • @notmeme • @notmemes <sub>`音乐`</sub> |
 | [VK Music Bot](https://tgbox.cc/detail/vkmusic_bot/) | 208万 | 寻找并获得任何音乐 <sub>`免费` `音乐`</sub> |
@@ -990,6 +980,72 @@
 
 [在 TGbox 查看全部影音下载 →](https://tgbox.cc/bot/media/)
 
+<a id="bot-productivity"></a>
+
+### 效率提醒
+
+| 名称 | 月活 | 简介 |
+| --- | ---: | --- |
+| [Fragment Auction Alerts](https://tgbox.cc/detail/fragment/) ✔️ | 34万 | <sub>`官方`</sub> |
+| [OkSearch Bot](https://tgbox.cc/detail/oksearchbot/) | 14万 | 令人惊叹的机器人你不能拒绝! |
+| [Gmail Bot](https://tgbox.cc/detail/gmailbot/) ✔️ | 4万 | 连接您的Gmail帐户以在Telegram上接收电子邮件作为即时消息,编写新电子邮件和直接从聊天中回复,以及删除或标记电子邮件为垃圾邮件。 <sub>`免费` `官方`</sub> |
+| [Calculator](https://tgbox.cc/detail/calculation_smart_bot/) | 2.7万 | 机器人可以计算复杂的数学,用和操作,只需给我一个消息,如: 2+2 |
+| [Skeddy](https://tgbox.cc/detail/skeddybot/) | 2.1万 | Skeddy是一个简单但强大的提醒工具,可以帮助您创建和管理提醒。 <sub>`免费`</sub> |
+| [Football Live Goals](https://tgbox.cc/detail/footylivebot/) | 2.1万 | 获取实时足球比赛的最新信息。演示: @PL\_live\_football Ad/Partners -\> @donetry |
+| [打卡机器人 免费版](https://tgbox.cc/detail/ttjfree_bot/) | 2.1万 | 本机器人为打卡机器人免费共享版，供体验使用。功能：打卡、考勤、签到、报到、报备。 私聊机器人可获得详细帮助说明。 如需定制独享版，以解锁更多功能，并获取更高可靠性和稳定性，则请联系… <sub>`免费`</sub> |
+| [push.tg - Email & Alerts](https://tgbox.cc/detail/trafficrobot/) | 1.2万 | 永久性电子邮件地址,在Telegram,加上一个弯曲警告为您的服务器。 自2016 https://push.tg |
+| [Pomodoro Bot](https://tgbox.cc/detail/pomodoro_timer_bot/) | 1万 | Pomodoro计时器. 反馈: @CaddisFly. 另外,尝试 @platon\_platon\_bot - 来自我的创作者的文本和视频总结机器人。 <sub>`免费`</sub> |
+| [RMB](https://tgbox.cc/detail/remindmegabot/) | 1万 | 博特在平台上工作 HostiMan.ru 支持 🇪🇸🇺🇺 → @RMBSupport 服务 收入和支出 → @budgetmoneybot |
+| [Alert Bot](https://tgbox.cc/detail/alertbot/) | — | 使用这个机器人创建简单的警报。 <sub>`免费`</sub> |
+| [ExpenseBot](https://tgbox.cc/detail/expensebot/) | — | HTTPS://github.com/muety/telegram-expense-bot 通讯机 <sub>`财经` `开源`</sub> |
+| [Gitlab](https://tgbox.cc/detail/gitlab_bot/) | — | 接收Gitlab(云和托管版本)的通知,并快速响应它们! <sub>`编程`</sub> |
+| [Lift Log](https://tgbox.cc/detail/gymsetlogbot/) | — | 锻炼日志和健身房跟踪器:键入“椅子3x5 80”。 免费:30天历史。 专业:完整历史,图表。 150⭐一次或50⭐/30d。 |
+| [IFTTT](https://tgbox.cc/detail/ifttt/) ✔️ | — | 将您的Telegram组或频道连接到360多个其他服务。 |
+
+<details>
+<summary>展开其余 1 个</summary>
+
+| 名称 | 月活 | 简介 |
+| --- | ---: | --- |
+| [VoxDone — Voice Note to Reply](https://tgbox.cc/detail/voxdonebot/) | — | 向前发声 → 点,请求,截止日期和准备答复。 |
+
+</details>
+
+[在 TGbox 查看全部效率提醒 →](https://tgbox.cc/bot/productivity/)
+
+<a id="bot-tools"></a>
+
+### 实用工具
+
+| 名称 | 月活 | 简介 |
+| --- | ---: | --- |
+| [Spam Info Bot](https://tgbox.cc/detail/spambot/) ✔️ | 3568万 | 官方垃圾邮件信息机器人电报. 帮助用户有限的帐户恢复完整的功能。 <sub>`免费` `官方` `网络安全`</sub> |
+| [BotFather](https://tgbox.cc/detail/botfather/) ✔️ | 773万 | BotFather是管理所有机器人的一个机器人,使用它来创建新的机器人帐户并管理现有机器人。 <sub>`免费` `官方` `编程`</sub> |
+| [Premium Bot](https://tgbox.cc/detail/premiumbot/) ✔️ | 655万 | 这个机器人可以让你订阅Telegram Premium或为亲人购买订阅礼物 - 折扣高达40%。 <sub>`官方`</sub> |
+| [User Info • Get ID • IDbot](https://tgbox.cc/detail/userinfobot/) | 64万 | 显示用户的基本信息 @dostoyno by g.media <sub>`免费`</sub> |
+| [VoteBot](https://tgbox.cc/detail/vote/) | 13万 | 这个机器人将帮助你创建民意调查,并与朋友分享。 <sub>`免费` `官方`</sub> |
+| [Fake Mail](https://tgbox.cc/detail/fakemailbot/) | 9.1万 | 创建数百个电子邮件地址,并在不到1秒内收到无限的邮件。 <sub>`免费`</sub> |
+| [Temp Mail ✉️ Official Bot](https://tgbox.cc/detail/tempmail_org_bot/) | 8.4万 | 来自传奇和顶级\#1临时电子邮件服务的创造者: https://temp-mail.org |
+| [IDbot • Userinfo](https://tgbox.cc/detail/id_bot/) | 8.1万 | 显示有关用户的基本信息和实际注册日期 |
+| [Telegraph](https://tgbox.cc/detail/telegraph/) ✔️ | 6.9万 | 这个机器人可以帮助您登录 Telegra.ph,管理您的文章,并获得页面视图统计数据。 <sub>`免费` `官方`</sub> |
+| [Nicegram Hub: Search bot 🔎 Open to get…](https://tgbox.cc/detail/nicehubsearchbot/) | 6.5万 | 轻松找到任何电报频道! 打开机器人并获得您的链接 ☀️ |
+| [Previews](https://tgbox.cc/detail/previews/) ✔️ | 6.2万 | 使用这个机器人留下关于Telegram的即时查看功能生成的网页预览的反馈。 <sub>`官方`</sub> |
+| [IDBot • Get ID • UserInfo • Узнать ID](https://tgbox.cc/detail/username_to_id_bot/) | 4.9万 | 机器人获取用户、组和频道ID <sub>`免费`</sub> |
+| [Webpage Bot](https://tgbox.cc/detail/webpagebot/) | 4.5万 | <sub>`免费`</sub> |
+| [Echo Maker \| Bot Maker](https://tgbox.cc/detail/mkfrbot/) | 3.8万 | 创建一个没有代码的Telegram机器人40个免费的模板,免费的托管和Telegram内部的管理面板。 |
+| [IDBot](https://tgbox.cc/detail/myidbot/) | 3.8万 | 使用您或您的组的Telegram ID回复,如有此服务中断,请联系 @JackBauer |
+
+<details>
+<summary>展开其余 1 个</summary>
+
+| 名称 | 月活 | 简介 |
+| --- | ---: | --- |
+| [OTP Store · виртуальные номера](https://tgbox.cc/detail/digitstorehq_bot/) | — | 虚拟号码为注册. 805 服务, 13 309 方向,价格从 0,06 €. 电报从 0,19 €. |
+
+</details>
+
+[在 TGbox 查看全部实用工具 →](https://tgbox.cc/bot/tools/)
+
 <a id="bot-ai"></a>
 
 ### AI助手
@@ -1002,14 +1058,14 @@
 | [Satu Digital](https://tgbox.cc/detail/satudigitalbot/) | 6.8万 | 官方频道: @satu\_digital 加入我们的官方频道以获得每小时重置警报、特殊折扣和系统 <sub>`免费`</sub> |
 | [SHAZEN \| Ai Music Finder](https://tgbox.cc/detail/shazenbot/) | 6.2万 | 它,命名它,或发送一个链接 快速找到任何歌曲 DMCA: Shazenbot@gmail.com <sub>`音乐`</sub> |
 | [Uniset AI • ChatGPT](https://tgbox.cc/detail/uniset/) | 5.9万 | 可访问 ChatGPT、Nano Banana、Seedance 和其他模型的机器人. 网站 → uniset.ai 支持: @unisupbot <sub>`AI视频` `ChatGPT` `大模型`</sub> |
-| [Neurogen - Nano Banana, Seedream, Kling…](https://tgbox.cc/detail/alltheliesbot/) | 5.3万 | 使用 Nano Banana 2/Pro, Veo 3.1, Seedream 4.5, Seedance 2.0, Kling 3, Motion Control 创建和共享内容 <sub>`AI视频`</sub> |
+| [Neurogen - Nano Banana, Seedream, Kling…](https://tgbox.cc/detail/alltheliesbot/) | 5.5万 | 使用 Nano Banana 2/Pro, Veo 3.1, Seedream 4.5, Seedance 2.0, Kling 3, Motion Control 创建和共享内容 <sub>`AI视频`</sub> |
 | [幻梦AI伴侣](https://tgbox.cc/detail/fancytavernbot/) | 5.1万 |  |
 | [Kandinsky](https://tgbox.cc/detail/kandinsky21_bot/) ✔️ | 3.6万 | 卡丁斯基 由 Sber AI <sub>`官方`</sub> |
-| [Ppure Store Bot](https://tgbox.cc/detail/ppurestorebot/) | 3.4万 | 免费Muse AI代币和帐户 <sub>`AI智能体` `AI绘画` `AI编程`</sub> |
+| [Ppure Store Bot](https://tgbox.cc/detail/ppurestorebot/) | 3.5万 | 免费Muse AI代币和帐户 <sub>`AI智能体` `AI绘画` `AI编程`</sub> |
 | [Grok](https://tgbox.cc/detail/grokai/) ✔️ | 2.6万 | Grok 3 是 xAI 的边界语言模型,现在可供所有 Telegram Premium 订阅者免费使用! <sub>`大模型` `官方`</sub> |
 | [The Peach](https://tgbox.cc/detail/the_peach_admin_bot/) | 2.5万 | 欢迎来到 Peach - 发现,选择和与AI字符聊天。支持: @The\_Peach\_Support |
 | [Blabber.live \[AI characters\]](https://tgbox.cc/detail/blabber_live_bot/) | 2.3万 | 一个地方,独特的AI人物生存 支持: @lilith\_blabberannoo 社区: @blabber\_live\_community |
-| [Celestia](https://tgbox.cc/detail/ai_celestia_bot/) | 2.1万 | Telegram 首个具有强大的 WebApp 的 AI 支持的群组导演. 新闻和更新: @CelestiaUpdates |
+| [Celestia](https://tgbox.cc/detail/ai_celestia_bot/) | 2.2万 | Telegram 首个具有强大的 WebApp 的 AI 支持的群组导演. 新闻和更新: @CelestiaUpdates |
 | [VEO3 Video Generation](https://tgbox.cc/detail/veomaxbot/) | 1.9万 | 通过谷歌的VEO3模型帮助创建视频与声音? @Kristiji <sub>`AI视频`</sub> |
 
 [在 TGbox 查看全部AI助手 →](https://tgbox.cc/bot/ai/)
@@ -1024,7 +1080,7 @@
 | [Tribute](https://tgbox.cc/detail/subscribeappbot/) ✔️ | 194万 | 通过捐赠和订阅赚钱内容. 新闻: @TributeNewsEN TRBT Limited https://tribute.tg/terms.html <sub>`官方`</sub> |
 | [Tribute](https://tgbox.cc/detail/tribute/) ✔️ | 194万 | 通过捐赠和订阅赚钱内容. 新闻: @TributeNewsEN TRBT Limited https://tribute.tg/terms.html <sub>`财经`</sub> |
 | [Post Bot](https://tgbox.cc/detail/postbot/) | 94万 | ️ 最终的帖子构建器. 模板,内线按钮,高级情感片,单击发送到任何聊天! @dostoyno by g.media <sub>`免费`</sub> |
-| [Manybot](https://tgbox.cc/detail/manybot/) | 76万 | 🔥Manybot允许您创建自己的机器人。发送消息,创建自定义命令和菜单。 |
+| [Manybot](https://tgbox.cc/detail/manybot/) | 75万 | 🔥Manybot允许您创建自己的机器人。发送消息,创建自定义命令和菜单。 |
 | [TelepostBot](https://tgbox.cc/detail/telepostbot/) | 58万 | 管理面板:app.telepost.me/login 官方博客 - @telepost\_blog 技术支持 @TelepostSupport |
 | [LikeBot](https://tgbox.cc/detail/like/) | 55万 | 一个酷的机器人来创建基于情感片的帖子,如按钮。 |
 | [Controller Bot](https://tgbox.cc/detail/controllerbot/) | 26万 | 巨大的bot 为频道所有者,帮助您创建丰富的帖子,查看统计数据和更多。 |
@@ -1055,8 +1111,8 @@
 | [PDF Bot](https://tgbox.cc/detail/pdfbot/) | 1.5万 | 一个可以做很多与PDF文件相关的事情的机器人 |
 | [URL Uploader](https://tgbox.cc/detail/uploadbot/) | 1.5万 | 快速方式将文件上传到电报的URL. 允许的最大文件大小 500MB 每日上传限制 1GB, /upgrade for more <sub>`网盘` `免费`</sub> |
 | [mp3 tools bot](https://tgbox.cc/detail/mp3_tools_bot/) | 1.4万 | 问题 / 问题: @Torturets |
-| [My Instants Bot](https://tgbox.cc/detail/myinstantsbot/) | 1.1万 | 这个机器人搜索声音在 www.myinstants.com! |
 | [Get Public Link Bot](https://tgbox.cc/detail/getpubliclinkbot/) | 1.1万 | 只需发送我任何文件文件的任何大小我会生成一个外部链接. 任何问题阅读 FAQ 在帮助 <sub>`网盘`</sub> |
+| [My Instants Bot](https://tgbox.cc/detail/myinstantsbot/) | 1.1万 | 这个机器人搜索声音在 www.myinstants.com! |
 | [eBook Converter Bot](https://tgbox.cc/detail/ebook_converter_bot/) | — | 免费将电子书转换为各种格式. 从2022年开始,支持62个输入格式和31个输出格式。 <sub>`电子书`</sub> |
 | [file convert boy](https://tgbox.cc/detail/fileconverterbest_bot/) | — | <sub>`免费`</sub> |
 
@@ -1071,10 +1127,10 @@
 | [Group Help](https://tgbox.cc/detail/grouphelpbot/) | 276万 | 这是最完整的机器人,可以帮助您轻松安全地管理您的群组! ➡️添加我作为管理员加入您的群组! <sub>`免费`</sub> |
 | [Rose](https://tgbox.cc/detail/missrose_bot/) | 223万 | 强大的群组调制机器人. 更新: @RoseNews. 获得自己的: @RoseClone\_bot 7b6dX3nE25xrfNViEKZHL9wVJFcBxQYuWPpmzHUxx… <sub>`免费`</sub> |
 | [nmBot](https://tgbox.cc/detail/nmnmfunbot/) | 81万 | nmBot通过奇妙的戏剧进行聊天。发送 /lang 切换语言 nmBot 频道(中文): @nmbotchannel <sub>`免费`</sub> |
-| [阿福](https://tgbox.cc/detail/afoolgroupbot/) | 81万 | 最方便的 群管 & 频道 机器人 一切皆可配置 最新功能持续更新中 群管帮助 @aFoolGroupHelp \| 讨论组 @aFoolGroup <sub>`免费`</sub> |
-| [ChatKeeperBot](https://tgbox.cc/detail/chatkeeperbot/) | 66万 | 只做我的工作 ✅ 500,000 多名管理员信任我与他们的团体 |
+| [阿福](https://tgbox.cc/detail/afoolgroupbot/) | 79万 | 最方便的 群管 & 频道 机器人 一切皆可配置 最新功能持续更新中 群管帮助 @aFoolGroupHelp \| 讨论组 @aFoolGroup <sub>`免费`</sub> |
+| [ChatKeeperBot](https://tgbox.cc/detail/chatkeeperbot/) | 70万 | 只做我的工作 ✅ 500,000 多名管理员信任我与他们的团体 |
 | [🤖群管机器人](https://tgbox.cc/detail/hao12bot/) | 65万 | 🤖让频道 & 群组管理更智能！ 📢 帮助频道： @MyBots 👥 讨论群组： @GroupTG 🤖 导航频道： @LunTan 🎁 抽奖频道： @TGBot\_lottery |
-| [Combot](https://tgbox.cc/detail/combot/) | 61万 | 调控、分析、反垃圾邮件和内容管理,用于Telegram组和频道。 |
+| [Combot](https://tgbox.cc/detail/combot/) | 60万 | 调控、分析、反垃圾邮件和内容管理,用于Telegram组和频道。 |
 | [MBot](https://tgbox.cc/detail/mbot/) | 37万 | 🤖让频道 & 群组管理更智能！ 📢 帮助频道： @MyBots 👥 讨论群组： @GroupTG 🎁 抽奖频道： @TGBot\_lottery |
 | [Shieldy](https://tgbox.cc/detail/shieldy_bot/) | 23万 | Shieldy 打击 Telegram 垃圾邮件. 通过使用,您同意使用条款 bit.ly/4tpqkp4 & 隐私政策 bit.ly/46t9zQ2 <sub>`免费` `开源`</sub> |
 | [Auto Approve Accept User Pending Bot](https://tgbox.cc/detail/acceptuserrobot/) | 18万 | 廣告 / 廣告: @im\_piro |
@@ -1082,33 +1138,9 @@
 | [Psst](https://tgbox.cc/detail/psstrobot/) | 17万 | A smol smol whisper bot \| @Kaizoku \| @KaizokuBots |
 | [KinhRoBot](https://tgbox.cc/detail/kinhrobot/) | 16万 | ❶毫秒级的响应速度（TG最快的机器人） ②拥有超丰富的群管功能 ❸拥有超多的实用小指令 ④免费无限制的AI对话 ❺采用分布式微服务架构 ⑥由K8S强力驱动保证高可用… |
 | [SangMata](https://tgbox.cc/detail/sangmata_bot/) | 14万 | 可以跟踪名称和用户名更改,并在您的组中通知机器人. 现在添加我开始跟踪。 |
-| [Voice Random Chat](https://tgbox.cc/detail/voisabot/) | 13万 | 语音聊天应用程序. 有关任何问题和问题,请发送 DM 到 @voisasupportbot |
+| [方丈机器人](https://tgbox.cc/detail/fangzhang_bot/) | 13万 | 方丈群管理机器人已实现的功能有： 新人进群验证、新人进群欢迎词、垃圾信息拦截、自动回复、定时发送、强制订阅、消息统计、群成员管理等，欢迎使用。 |
 
 [在 TGbox 查看全部群组管理 →](https://tgbox.cc/bot/group-admin/)
-
-<a id="bot-productivity"></a>
-
-### 效率提醒
-
-| 名称 | 月活 | 简介 |
-| --- | ---: | --- |
-| [Fragment Auction Alerts](https://tgbox.cc/detail/fragment/) ✔️ | 34万 | <sub>`官方`</sub> |
-| [OkSearch Bot](https://tgbox.cc/detail/oksearchbot/) | 14万 | 令人惊叹的机器人你不能拒绝! |
-| [Gmail Bot](https://tgbox.cc/detail/gmailbot/) ✔️ | 4万 | 连接您的Gmail帐户以在Telegram上接收电子邮件作为即时消息,编写新电子邮件和直接从聊天中回复,以及删除或标记电子邮件为垃圾邮件。 <sub>`免费` `官方`</sub> |
-| [Calculator](https://tgbox.cc/detail/calculation_smart_bot/) | 2.7万 | 机器人可以计算复杂的数学,用和操作,只需给我一个消息,如: 2+2 |
-| [Skeddy](https://tgbox.cc/detail/skeddybot/) | 2.1万 | Skeddy是一个简单但强大的提醒工具,可以帮助您创建和管理提醒。 <sub>`免费`</sub> |
-| [Football Live Goals](https://tgbox.cc/detail/footylivebot/) | 2.1万 | 获取实时足球比赛的最新信息。演示: @PL\_live\_football Ad/Partners -\> @donetry |
-| [打卡机器人 免费版](https://tgbox.cc/detail/ttjfree_bot/) | 2.1万 | 本机器人为打卡机器人免费共享版，供体验使用。功能：打卡、考勤、签到、报到、报备。 私聊机器人可获得详细帮助说明。 如需定制独享版，以解锁更多功能，并获取更高可靠性和稳定性，则请联系… <sub>`免费`</sub> |
-| [push.tg - Email & Alerts](https://tgbox.cc/detail/trafficrobot/) | 1.2万 | 永久性电子邮件地址,在Telegram,加上一个弯曲警告为您的服务器。 自2016 https://push.tg |
-| [Pomodoro Bot](https://tgbox.cc/detail/pomodoro_timer_bot/) | 1万 | Pomodoro计时器. 反馈: @CaddisFly. 另外,尝试 @platon\_platon\_bot - 来自我的创作者的文本和视频总结机器人。 <sub>`免费`</sub> |
-| [RMB](https://tgbox.cc/detail/remindmegabot/) | 1万 | 博特在平台上工作 HostiMan.ru 支持 🇪🇸🇺🇺 → @RMBSupport 服务 收入和支出 → @budgetmoneybot |
-| [Alert Bot](https://tgbox.cc/detail/alertbot/) | — | 使用这个机器人创建简单的警报。 <sub>`免费`</sub> |
-| [ExpenseBot](https://tgbox.cc/detail/expensebot/) | — | HTTPS://github.com/muety/telegram-expense-bot 通讯机 <sub>`财经` `开源`</sub> |
-| [Gitlab](https://tgbox.cc/detail/gitlab_bot/) | — | 接收Gitlab(云和托管版本)的通知,并快速响应它们! <sub>`编程`</sub> |
-| [Lift Log](https://tgbox.cc/detail/gymsetlogbot/) | — | 锻炼日志和健身房跟踪器:键入“椅子3x5 80”。 免费:30天历史。 专业:完整历史,图表。 150⭐一次或50⭐/30d。 |
-| [IFTTT](https://tgbox.cc/detail/ifttt/) ✔️ | — | 将您的Telegram组或频道连接到360多个其他服务。 |
-
-[在 TGbox 查看全部效率提醒 →](https://tgbox.cc/bot/productivity/)
 
 <a id="bot-rss"></a>
 
@@ -1140,16 +1172,16 @@
 
 | 名称 | 月活 | 简介 |
 | --- | ---: | --- |
-| [快搜🔍资源搜索@kuai](https://tgbox.cc/detail/kuai/) | 614万 | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 \| Find cool stuff all in one bot! 机器人： @kuai @kuaia @kuaiaa 频道：… <sub>`免费`</sub> |
+| [快搜🔍资源搜索@kuai](https://tgbox.cc/detail/kuai/) | 624万 | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 \| Find cool stuff all in one bot! 机器人： @kuai @kuaia @kuaiaa 频道：… <sub>`免费`</sub> |
 | [Yandex Image Search](https://tgbox.cc/detail/pic/) | 456万 | <sub>`免费` `官方`</sub> |
-| [Foursquare](https://tgbox.cc/detail/foursquare/) | 447万 | 这个机器人可以帮助你找到附近的餐厅和其他地方,并将他们的地址发送给朋友。 <sub>`免费` `官方`</sub> |
-| [🔍 神马搜索 @smss](https://tgbox.cc/detail/smss/) | 270万 | 官方频道：@smss\_pindao 讨论交流：@smss\_taolun 🔍 全功能必备搜索机器人 ⚡️ 极速搜索各种有趣资源 <sub>`免费`</sub> |
-| [SOSO搜搜](https://tgbox.cc/detail/soso/) | 243万 | Telegram 中文搜索与群主增长平台。搜索群组、频道和内容，管理群聊与频道，并通过 AI 提升安全、运营与增长效率。 <sub>`免费`</sub> |
-| [海搜🔍资源搜索@haisou](https://tgbox.cc/detail/haisou/) | 158万 | 海搜帮助你查找 Telegram 中的公开频道和群组。 输入关键词，即可浏览相关公开来源。 公告： @haisou1 Find public Telegram channels… <sub>`免费`</sub> |
+| [Foursquare](https://tgbox.cc/detail/foursquare/) | 422万 | 这个机器人可以帮助你找到附近的餐厅和其他地方,并将他们的地址发送给朋友。 <sub>`免费` `官方`</sub> |
+| [🔍 神马搜索 @smss](https://tgbox.cc/detail/smss/) | 273万 | 官方频道：@smss\_pindao 讨论交流：@smss\_taolun 🔍 全功能必备搜索机器人 ⚡️ 极速搜索各种有趣资源 <sub>`免费`</sub> |
+| [SOSO搜搜](https://tgbox.cc/detail/soso/) | 245万 | Telegram 中文搜索与群主增长平台。搜索群组、频道和内容，管理群聊与频道，并通过 AI 提升安全、运营与增长效率。 <sub>`免费`</sub> |
+| [海搜🔍资源搜索@haisou](https://tgbox.cc/detail/haisou/) | 147万 | 海搜帮助你查找 Telegram 中的公开频道和群组。 输入关键词，即可浏览相关公开来源。 公告： @haisou1 Find public Telegram channels… <sub>`免费`</sub> |
 | [新必搜 xbso 🔍 中文搜索](https://tgbox.cc/detail/xbso1/) | 116万 | 新必搜 @xbso 是一个智能搜索机器人。 向我发送关键词，帮你找到有趣的内容。 官方频道： @xbso9 公告频道： @xinbisou |
 | [极搜🔍中文搜索@JISO](https://tgbox.cc/detail/jiso/) | 99万 | 极搜JISO帮你找到有趣的群、频道、视频、音乐、电影、新闻。 ✅ 永久4位数用户名 @JiSo ，其它均为假冒。 <sub>`免费`</sub> |
-| [🔍超级索引 @CJSY](https://tgbox.cc/detail/cjsy/) | 72万 | 🔎 超级索引 @CJSY 超强引擎，极速搜索，索见本源，引领全网！ 发送关键词，搜索频道、群组、Bot、视频、图片、资源等。🚀 搜你所需，发现更多；助力社群增长。 官方频道… <sub>`免费`</sub> |
-| [Super 🔍](https://tgbox.cc/detail/super/) | 72万 | 搜索群组、频道、视频 与 Mini App Bot，发现 Telegram 中值得探索的一切。 <sub>`免费`</sub> |
+| [Super 🔍](https://tgbox.cc/detail/super/) | 73万 | 搜索群组、频道、视频 与 Mini App Bot，发现 Telegram 中值得探索的一切。 <sub>`免费`</sub> |
+| [🔍超级索引 @CJSY](https://tgbox.cc/detail/cjsy/) | 73万 | 🔎 超级索引 @CJSY 超强引擎，极速搜索，索见本源，引领全网！ 发送关键词，搜索频道、群组、Bot、视频、图片、资源等。🚀 搜你所需，发现更多；助力社群增长。 官方频道… <sub>`免费`</sub> |
 | [中文索引](https://tgbox.cc/detail/teletop123bot/) | 33万 | 帮助您找到感兴趣的群组、频道和机器人！ 欢迎将 @TeleTop123bot 添加到您的群组。 客服号 @TeleTop678Bot 备用联系 @TeleTop678 |
 | [Searchee Bot](https://tgbox.cc/detail/searcheebot/) | 23万 | 你的指南在世界的电报频道. 查找任何频道在电报. 广告: @tgstat\_support\_agent TGStat.com <sub>`免费`</sub> |
 | [Video Search for YouTube](https://tgbox.cc/detail/vid/) | 23万 | 这个机器人可以帮助你找到和分享YouTube视频. 通过使用这个机器人,你同意YouTube的服务条款。 <sub>`免费` `官方`</sub> |
@@ -1177,34 +1209,10 @@
 | [Modero](https://tgbox.cc/detail/easymoderbot/) | 1.2万 | 最简单和最有用的机器人与自定义情感符号调控聊天和论坛电报。 |
 | [QuotLy ★](https://tgbox.cc/detail/bakaquote_bot/) | 1.1万 | 我可以从组中的消息创建贴纸引用。作者联系: @arisudesu\_contact\_bot |
 | [Auto Reaction Bot ⚡️](https://tgbox.cc/detail/auto_reaction0_bot/) | 1.1万 | 向新频道和小组帖子添加情感片反应。 |
-| [Sticker Emoji Downloader](https://tgbox.cc/detail/gimmestickerbot/) | 1.1万 | 这个机器人可以帮助你下载贴纸和情感符号。支持: @GimmeSupport |
+| [Sticker Emoji Downloader](https://tgbox.cc/detail/gimmestickerbot/) | 1万 | 这个机器人可以帮助你下载贴纸和情感符号。支持: @GimmeSupport |
 | [Access](https://tgbox.cc/detail/access_app_bot/) | — | 设置自定义访问到您的私人组或频道. 由独立开发人员构建,作为 https://tools.tg 的一部分 |
 
 [在 TGbox 查看全部表情贴纸 →](https://tgbox.cc/bot/stickers/)
-
-<a id="bot-tools"></a>
-
-### 实用工具
-
-| 名称 | 月活 | 简介 |
-| --- | ---: | --- |
-| [Spam Info Bot](https://tgbox.cc/detail/spambot/) ✔️ | 3568万 | 官方垃圾邮件信息机器人电报. 帮助用户有限的帐户恢复完整的功能。 <sub>`免费` `官方` `网络安全`</sub> |
-| [BotFather](https://tgbox.cc/detail/botfather/) ✔️ | 773万 | BotFather是管理所有机器人的一个机器人,使用它来创建新的机器人帐户并管理现有机器人。 <sub>`免费` `官方` `编程`</sub> |
-| [Premium Bot](https://tgbox.cc/detail/premiumbot/) ✔️ | 655万 | 这个机器人可以让你订阅Telegram Premium或为亲人购买订阅礼物 - 折扣高达40%。 <sub>`官方`</sub> |
-| [User Info • Get ID • IDbot](https://tgbox.cc/detail/userinfobot/) | 64万 | 显示用户的基本信息 @dostoyno by g.media <sub>`免费`</sub> |
-| [VoteBot](https://tgbox.cc/detail/vote/) | 13万 | 这个机器人将帮助你创建民意调查,并与朋友分享。 <sub>`免费` `官方`</sub> |
-| [Fake Mail](https://tgbox.cc/detail/fakemailbot/) | 9.1万 | 创建数百个电子邮件地址,并在不到1秒内收到无限的邮件。 <sub>`免费`</sub> |
-| [Temp Mail ✉️ Official Bot](https://tgbox.cc/detail/tempmail_org_bot/) | 8.4万 | 来自传奇和顶级\#1临时电子邮件服务的创造者: https://temp-mail.org |
-| [IDbot • Userinfo](https://tgbox.cc/detail/id_bot/) | 8.1万 | 显示有关用户的基本信息和实际注册日期 |
-| [Telegraph](https://tgbox.cc/detail/telegraph/) ✔️ | 6.9万 | 这个机器人可以帮助您登录 Telegra.ph,管理您的文章,并获得页面视图统计数据。 <sub>`免费` `官方`</sub> |
-| [Nicegram Hub: Search bot 🔎 Open to get…](https://tgbox.cc/detail/nicehubsearchbot/) | 6.6万 | 轻松找到任何电报频道! 打开机器人并获得您的链接 ☀️ |
-| [Previews](https://tgbox.cc/detail/previews/) ✔️ | 6.2万 | 使用这个机器人留下关于Telegram的即时查看功能生成的网页预览的反馈。 <sub>`官方`</sub> |
-| [IDBot • Get ID • UserInfo • Узнать ID](https://tgbox.cc/detail/username_to_id_bot/) | 4.9万 | 机器人获取用户、组和频道ID <sub>`免费`</sub> |
-| [Webpage Bot](https://tgbox.cc/detail/webpagebot/) | 4.5万 | <sub>`免费`</sub> |
-| [Echo Maker \| Bot Maker](https://tgbox.cc/detail/mkfrbot/) | 3.8万 | 创建一个没有代码的Telegram机器人40个免费的模板,免费的托管和Telegram内部的管理面板。 |
-| [IDBot](https://tgbox.cc/detail/myidbot/) | 3.8万 | 使用您或您的组的Telegram ID回复,如有此服务中断,请联系 @JackBauer |
-
-[在 TGbox 查看全部实用工具 →](https://tgbox.cc/bot/tools/)
 
 <a id="bot-giveaway"></a>
 
@@ -1214,12 +1222,12 @@
 | --- | ---: | --- |
 | [LuckyStar · Giveaway Bot](https://tgbox.cc/detail/myluckystar8_bot/) | 4.6万 | 电报礼品,红包和组工具 · @LuckyStar9988 · @MyLuckyStar6 · luckystargift.com |
 | [Sub&Invite](https://tgbox.cc/detail/subinvitebot/) | 1.5万 | 创建邀请和任务的比赛! 🇷🇺 @subinvite\_ru @subinvite\_en subinvitebot@gmail.com |
+| [LuckyDrawMaster](https://tgbox.cc/detail/luckydrawmasterbot/) | 1万 | 免费,公平和有趣的绘图工具 快速提高您的频道和群组增长 |
 | [Telegram 抽奖助手](https://tgbox.cc/detail/cnlottery_bot/) | — | 方便好用、公平公正的 Telegram 群组抽奖工具。 抽奖活动导航 @Lottery\_home 抽奖活动索引 @cnLottery\_123 抽奖活动群组… <sub>`免费` `羊毛福利`</sub> |
 | [Telegram 抽奖助手](https://tgbox.cc/detail/cnlottery123_bot/) | — | 方便好用、公平公正的 Telegram 群组抽奖工具。 抽奖活动导航 https://t.me/Lottery\_home 抽奖活动群组… |
 | [Giveaway Draw Random Winner Picker Bot…](https://tgbox.cc/detail/giveawaydrawprobot/) | — | 运行可验证的捐款和随机赢家抽奖给Telegram频道和群组. 由Zovo构建。 |
 | [GiveawaysBot 🎰](https://tgbox.cc/detail/giveaways_bot/) | — | 你好,我是GiveawaysBot,我在Telegram上创建和管理Giveaways。 |
 | [抽奖助手](https://tgbox.cc/detail/lotteryhelperbot/) | — | TG Bot 之父专用抽奖机器人 <sub>`免费` `羊毛福利`</sub> |
-| [LuckyDrawMaster](https://tgbox.cc/detail/luckydrawmasterbot/) | — | 免费,公平和有趣的绘图工具 快速提高您的频道和群组增长 |
 | [抽奖机器人 · MiniHub](https://tgbox.cc/detail/minihubdrawbot/) | — | 中文社群抽奖机器人｜群组、频道抽奖，一键报名，定时开奖。 |
 | [Cnlottery V2【公测中】](https://tgbox.cc/detail/newcnlotterybot/) | — | 方便好用、公平公正的 Telegram 群组抽奖工具。 抽奖活动导航 @Lottery\_home 抽奖活动索引 @cnLottery\_123 抽奖活动群组… |
 | [Raffora](https://tgbox.cc/detail/rafforabot/) | — | 🎁 Telegram çekilişleri ve kanal yönetimi. 📣 Çoklu kanala otomatik reklam, duyuru ve… <sub>`免费` `羊毛福利`</sub> |
@@ -1283,7 +1291,7 @@
 | [Blum Trading Bot](https://tgbox.cc/detail/blumcryptotradingbot/) ✔️ | 2.5万 | Blum 交易机器人,布鲁姆生态系统的一部分,用于闪电快速的链上交易 / 切割 memecoins 和新代币 <sub>`交易所` `官方` `链上数据`</sub> |
 | [Maestro Pro](https://tgbox.cc/detail/maestrosniperbot/) | 2万 | 支持 @MaestroSupport CMO @MaestroMarketer Outreaches @Kimo\_Maestro 跟随我们! x.com/MaestroBots <sub>`量化交易`</sub> |
 | [TAPNOR加密货币量化交易📶bot](https://tgbox.cc/detail/jasonbtccryptobot/) | 1.3万 | 🔥TAPNOR QUANT 加密货币量化机器人，精准合约现货策略发布，量化信号。 点进来，帮你抓住行情，马上赚钱盈利。🔥 <sub>`空投` `交易所` `链上数据`</sub> |
-| [pepeboost\_sol\_bot](https://tgbox.cc/detail/pepeboost_sol_bot/) | 1.2万 | 💰 退款高达30%,与复印交易,自动出售和限制订单支持 跟随我们: x.com/PepeBoost888 <sub>`量化交易` `Solana`</sub> |
+| [pepeboost\_sol\_bot](https://tgbox.cc/detail/pepeboost_sol_bot/) | 1.1万 | 💰 退款高达30%,与复印交易,自动出售和限制订单支持 跟随我们: x.com/PepeBoost888 <sub>`量化交易` `Solana`</sub> |
 | [Banana Gun Sniper Bot](https://tgbox.cc/detail/bananagunsniper_bot/) | — | https://bananagun.io https://docs.bananagun.io https://bananagun.io/电报… <sub>`量化交易`</sub> |
 | [ChartUp - Solana Volume Bot (Migrated)](https://tgbox.cc/detail/chartup_bot/) | — | 你的SOL代币将需要的唯一的量子机器人. 迁移到: @chartupsol\_bot。 <sub>`链上数据` `Solana`</sub> |
 | [GMGN Sniper Bot - Solana](https://tgbox.cc/detail/gmgn_sol_bot/) | — | 备用Bot 备用Bot 备用Bot 备用Bot 备用Bot 备用Bot 备用Bot <sub>`量化交易` `Solana`</sub> |
