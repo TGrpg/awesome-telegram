@@ -1337,6 +1337,7 @@ A curated, auto-updated list of 657 public Telegram channels, groups and bots �
 ## Related
 
 - [TGbox](https://tgbox.cc/en) — the directory behind this list, in English, Simplified and Traditional Chinese.
+- [TeleFindr](https://telefindr.com) — Multilingual AI search engine, fake-subscriber auditor, and open-source MCP server for public Telegram channels & posts ([Chinese edition: SouLuo](https://souluo.org)).
 
 <a id="license"></a>
 
