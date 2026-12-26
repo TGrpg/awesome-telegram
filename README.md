@@ -1338,6 +1338,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 ## Related
 
 - [TGbox](https://tgbox.cc/en) — the directory behind this list, in English, Simplified and Traditional Chinese.
+- [秒搜 Miaosou](https://miao6bot.cc/) — Chinese-language search for public Telegram channels, groups, and the videos, images and text posts in them ([@miao6bot](https://t.me/miao6bot)).
 
 <a id="license"></a>
 

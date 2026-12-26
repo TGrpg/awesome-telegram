@@ -60,6 +60,7 @@ const text = {
     relatedTitle: "Related",
     related: [
       "[TGbox](SITE) — the directory behind this list, in English, Simplified and Traditional Chinese.",
+      "[秒搜 Miaosou](https://miao6bot.cc/) — Chinese-language search for public Telegram channels, groups, and the videos, images and text posts in them ([@miao6bot](https://t.me/miao6bot)).",
     ],
     licenseTitle: "License",
     license:
@@ -106,6 +107,7 @@ const text = {
     relatedTitle: "相关项目",
     related: [
       "[TGbox](SITE) —— 本列表背后的导航站，简繁英三语。",
+      "[秒搜 Miaosou](https://miao6bot.cc/) —— 中文搜索公开 Telegram 频道、群组，以及其中的视频、图片和文字帖子（[@miao6bot](https://t.me/miao6bot)）。",
     ],
     licenseTitle: "许可",
     license: "© TGbox。列表内容以 [CC BY-NC-ND 4.0](LICENSE) 授权：可署名「[TGbox](SITE)」分享，禁止商用和改编（包括用它搭建同类网站）。2026-11-19 之前的版本为 CC BY 4.0。生成脚本为 MIT。",
@@ -151,6 +153,7 @@ const text = {
     relatedTitle: "相關項目",
     related: [
       "[TGbox](SITE) —— 本列表背後的導航站，簡繁英三語。",
+      "[秒搜 Miaosou](https://miao6bot.cc/) —— 中文搜尋公開 Telegram 頻道、群組，以及其中的影片、圖片和文字帖子（[@miao6bot](https://t.me/miao6bot)）。",
     ],
     licenseTitle: "許可",
     license: "© TGbox。列表內容以 [CC BY-NC-ND 4.0](LICENSE) 授權：可署名「[TGbox](SITE)」分享，禁止商用和改編（包括用它搭建同類網站）。2026-11-19 之前的版本為 CC BY 4.0。生成腳本為 MIT。",
