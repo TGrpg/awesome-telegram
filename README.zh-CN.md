@@ -1338,7 +1338,7 @@
 ## 相关项目
 
 - [TGbox](https://tgbox.cc) —— 本列表背后的导航站，简繁英三语。
-- [秒搜 Miaosou](https://miao6bot.cc/) —— 中文搜索公开 Telegram 频道、群组，以及其中的视频、图片和文字帖子（[@miao6bot](https://t.me/miao6bot)）。
+- [秒搜 Miaosou](https://miao6bot.cc/) —— 中文搜索公开 Telegram 频道、群组，以及其中的视频、图片和文字帖子（[@miao6bot](https://t.me/miao6bot?start=seo)；收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组）。
 
 <a id="license"></a>
 
