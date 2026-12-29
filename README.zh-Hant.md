@@ -1330,6 +1330,7 @@
 ## 相關項目
 
 - [TGbox](https://tgbox.cc/zh-hant) —— 本列表背後的導航站，簡繁英三語。
+- [秒搜 Miaosou](https://miao6bot.cc/) —— 中文搜尋公開 Telegram 頻道、群組，以及其中的影片、圖片和文字帖子（[@miao6bot](https://t.me/miao6bot?start=seo)；收錄約 3,200万+ 公開帖子、1,100万+ 視頻、13.5万+ 頻道與群組、6.1万+ 18+ 頻道與群組）。
 
 <a id="license"></a>
 
