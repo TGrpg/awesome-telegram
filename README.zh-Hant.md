@@ -9,14 +9,14 @@
 [🌐 訪問網站](https://tgbox.cc/zh-hant) · [📮 提交收錄](https://t.me/tgboxccbot?start=submit) · [🤝 交換友鏈](https://t.me/tgboxccbot?start=links) · [English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文**
 
 [![Entries](https://img.shields.io/badge/%E9%A0%BB%E9%81%93%20%2B%20%E7%BE%A4%E7%B5%84%20%2B%20%E6%A9%9F%E5%99%A8%E4%BA%BA-1326-2AABEE?logo=telegram&logoColor=white)](https://tgbox.cc/zh-hant/)
-[![Updated](https://img.shields.io/badge/updated-2026--12--31-brightgreen)](https://github.com/TGrpg/awesome-telegram/actions/workflows/update.yml)
+[![Updated](https://img.shields.io/badge/updated-2027--01--01-brightgreen)](https://github.com/TGrpg/awesome-telegram/actions/workflows/update.yml)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
 
 </div>
 
 > 下面每個名稱都鏈接到 **TGbox** 上的詳情頁——一個免費的 Telegram 導航站：訂閱人數與增長、最近消息、創建時間、活躍度和相似頻道，簡繁英三語。這裡展示每個分類裡最大的條目，每天自動重新生成，失效或被封的條目會自動消失；完整目錄請到 [TGbox](https://tgbox.cc/zh-hant) 查看。
 
-**446** 個頻道 · **248** 個群組 · **632** 個機器人 · 更新於 2026-12-31
+**446** 個頻道 · **248** 個群組 · **632** 個機器人 · 更新於 2027-01-01
 
 ## 目錄
 
@@ -88,16 +88,16 @@
 
 | 名稱 | 分類 | 規模 | 簡介 |
 | --- | --- | ---: | --- |
-| [Spam Info Bot](https://tgbox.cc/zh-hant/detail/spambot/) ✔️ | 機器人 · 實用工具 | 3552萬 | 官方垃圾郵件信息機器人電報. 幫助用戶有限的帳戶恢復完整的功能。 |
+| [Spam Info Bot](https://tgbox.cc/zh-hant/detail/spambot/) ✔️ | 機器人 · 實用工具 | 3508萬 | 官方垃圾郵件信息機器人電報. 幫助用戶有限的帳戶恢復完整的功能。 |
 | [Telegram Tips](https://tgbox.cc/zh-hant/detail/telegramtips/) ✔️ | 頻道 · 軟件綜合 | 1038萬 | Telegram 代表自由和隱私,擁有許多易於使用的功能。 |
 | [Pavel Durov](https://tgbox.cc/zh-hant/detail/durov/) ✔️ | 頻道 · 博客雜談 | 959萬 | 創始人 / 首席執行官 / 電報的所有者. TON / 克拉姆的創始人。 |
-| [Telegram News](https://tgbox.cc/zh-hant/detail/telegram/) ✔️ | 頻道 · 資訊新聞 | 891萬 | 官方電報在電報上. 很多回應. 非常電報. 哇。 |
-| [Premium Bot](https://tgbox.cc/zh-hant/detail/premiumbot/) ✔️ | 機器人 · 實用工具 | 819萬 | 這個機器人可以讓你訂閱Telegram Premium或為親人購買訂閱禮物 - 折扣高達40%。 |
-| [BotFather](https://tgbox.cc/zh-hant/detail/botfather/) ✔️ | 機器人 · 實用工具 | 777萬 | BotFather是管理所有機器人的一個機器人,使用它來創建新的機器人帳戶並管理現有機器人。 |
+| [Telegram News](https://tgbox.cc/zh-hant/detail/telegram/) ✔️ | 頻道 · 資訊新聞 | 887萬 | 官方電報在電報上. 很多回應. 非常電報. 哇。 |
+| [Premium Bot](https://tgbox.cc/zh-hant/detail/premiumbot/) ✔️ | 機器人 · 實用工具 | 830萬 | 這個機器人可以讓你訂閱Telegram Premium或為親人購買訂閱禮物 - 折扣高達40%。 |
+| [BotFather](https://tgbox.cc/zh-hant/detail/botfather/) ✔️ | 機器人 · 實用工具 | 787萬 | BotFather是管理所有機器人的一個機器人,使用它來創建新的機器人帳戶並管理現有機器人。 |
 | [Notcoin Community](https://tgbox.cc/zh-hant/detail/notcoin/) ✔️ | 頻道 · 加密貨幣 | 722萬 | 無人機.org |
 | [快搜🔍資源搜索@kuai](https://tgbox.cc/zh-hant/detail/kuai/) | 機器人 · 搜索 | 703萬 | 幫你發現有趣群組、頻道、視頻、音樂、電影、新聞 \| Find cool stuff all in one bot!… |
-| [Telegram Premium](https://tgbox.cc/zh-hant/detail/premium/) ✔️ | 頻道 · 軟件綜合 | 616萬 | Telegram Premium – 一個訂閱,釋放了數十個獨家功能。 |
-| [Yandex Image Search](https://tgbox.cc/zh-hant/detail/pic/) | 機器人 · 搜索 | 461萬 |  |
+| [Telegram Premium](https://tgbox.cc/zh-hant/detail/premium/) ✔️ | 頻道 · 軟件綜合 | 614萬 | Telegram Premium – 一個訂閱,釋放了數十個獨家功能。 |
+| [Yandex Image Search](https://tgbox.cc/zh-hant/detail/pic/) | 機器人 · 搜索 | 465萬 |  |
 
 <a id="newest"></a>
 
@@ -161,13 +161,13 @@
 | 名稱 | 訂閱 | 簡介 |
 | --- | ---: | --- |
 | [Notcoin Community](https://tgbox.cc/zh-hant/detail/notcoin/) ✔️ | 722萬 | 無人機.org <sub>`TON生態`</sub> |
-| [Binance Announcements](https://tgbox.cc/zh-hant/detail/binance_announcements/) ✔️ | 303萬 | Binance官方英語組 @binanceexchange Binance官方中文組 @Binance中文 Binance英語公告 @binance\_公告 Binance中文公告… <sub>`交易所`</sub> |
+| [Binance Announcements](https://tgbox.cc/zh-hant/detail/binance_announcements/) ✔️ | 301萬 | Binance官方英語組 @binanceexchange Binance官方中文組 @Binance中文 Binance英語公告 @binance\_公告 Binance中文公告… <sub>`交易所`</sub> |
 | [Cointelegraph](https://tgbox.cc/zh-hant/detail/cointelegraph/) | 32萬 | 貨幣的未來 無私的加密貨幣,市場和Web3新聞實時。 信任自2013年以來。 啟用通知來捕捉移動市場的呼叫。 探索: linktr.ee/cointelegraph\_mobile… <sub>`財經`</sub> |
 | [Whale Alert](https://tgbox.cc/zh-hant/detail/whale_alert_io/) | 29萬 | 最先進的blockchain跟蹤和分析系統報告大型和有趣的交易,因為它們發生。 <sub>`鏈上數據`</sub> |
 | [CoinMarketCap Announcements](https://tgbox.cc/zh-hant/detail/coinmarketcapannouncements/) ✔️ | 23萬 | 官方CMC電報頻道: 更新,新聞和事件! 用CMC(API,AI,代理)構建: https://coinmarketcap.com/api/resources/cmc-toolki… |
 | [Wu Blockchain News](https://tgbox.cc/zh-hant/detail/wublockchainenglish/) | 20萬 | WuBlockchain唯一的官方電報帳戶 科林·伍,記者 重要加密新聞主要是亞洲 更多頻道: http://linktr.ee/wublockchain 聯繫我們:… <sub>`財經`</sub> |
-| [ȺɌŦĦUɌ'$ 𝖔𝖋𝖋𝖎𝖈𝖎𝖆𝖑 𝖚𝖕𝕯𝖆𝖙𝖊𝖘 W∆♏️ov£ment…](https://tgbox.cc/zh-hant/detail/monetaryofficial67/) | 15萬 | 主持人/廣告--- @ArthursOfficial Trader 特別有影響力 文章 vs 令人難以置信 洞察那些不能投資 他們的自由時間 👇🏽 我們有免費的賺錢技巧… <sub>`空投` `財經` `免費`</sub> |
 | [TON Status](https://tgbox.cc/zh-hant/detail/tonstatus/) ✔️ | 15萬 | 對 TON 驗證員、開發人員和集成商的技術通知和最新行動請求. 如果您是受歡迎的 TON 服務的驗證員或開發者,您應該訂閱。 <sub>`TON生態`</sub> |
+| [ȺɌŦĦUɌ'$ 𝖔𝖋𝖋𝖎𝖈𝖎𝖆𝖑 𝖚𝖕𝕯𝖆𝖙𝖊𝖘 W∆♏️ov£ment…](https://tgbox.cc/zh-hant/detail/monetaryofficial67/) | 13萬 | 主持人/廣告--- @ArthursOfficial Trader 特別有影響力 文章 vs 令人難以置信 洞察那些不能投資 他們的自由時間 👇🏽 我們有免費的賺錢技巧… <sub>`空投` `財經` `免費`</sub> |
 | [方程式新聞 EquationNews](https://tgbox.cc/zh-hant/detail/bwenews/) | 7.3萬 | 我們致力於讓高質量信息傳播得更高效且免費。 |
 | [歐易OKX公告](https://tgbox.cc/zh-hant/detail/okxannouncements_cn/) ✔️ | 4.5萬 | 關注歐易OKX中文公告頻道，及時把握平臺動態！注意某些產品服務或推廣活動不適用於部分地區。 認準本頻道為唯一指定官方公告頻道：… <sub>`交易所` `官方`</sub> |
 | [Glassnode](https://tgbox.cc/zh-hant/detail/glassnode/) | 4.4萬 | 數字資產的機構數據和市場情報。 https://studio.glassnode.com/ <sub>`鏈上數據` `量化交易`</sub> |
@@ -205,7 +205,7 @@
 | [ChatGPT 精選](https://tgbox.cc/zh-hant/detail/awesomechatgpt/) | 1.6萬 | ChatGPT 精選資源 <sub>`ChatGPT`</sub> |
 | [Roller \| Agent Swarms 中文社區](https://tgbox.cc/zh-hant/detail/rollerrolling/) | 8868 | 有趣的 AI 科技日記 💬 群組: t.me/+XThkfMjY1bRiYTVh 🪄 由@bnl5110和@endingwalker一同撰寫 \#DeepSeek \#GenAI… <sub>`ChatGPT`</sub> |
 | [Personal Agent & Harness](https://tgbox.cc/zh-hant/detail/openclaw1024/) | 7664 | 分享Personal Agent & Harness🦞最新玩法、技巧、經驗、觀點等。 諮詢&合作 @inside1024\_bot… <sub>`AI智能體`</sub> |
-| [動察Beating AI News](https://tgbox.cc/zh-hant/detail/onemillion_ai/) | 5246 | AI新聞信息流 |
+| [動察Beating AI News](https://tgbox.cc/zh-hant/detail/onemillion_ai/) | 5336 | AI新聞信息流 |
 | [PriceAI 通知頻道](https://tgbox.cc/zh-hant/detail/priceaicc2/) | 944 | 本頻道主要發佈： 1、平臺功能更新。 2、新增渠道、新增分類、新增指南。 3、採集異常、價格異常、渠道處理說明。 4、重要風險提示與產品規劃進展。 官網：… <sub>`API中轉`</sub> |
 | [AI Got Weird](https://tgbox.cc/zh-hant/detail/shipaibrief/) | 6 | 奇怪的AI突破,有用的工具和壯觀的失敗 - 解釋在一分鐘內. 短視頻和有趣的人的視覺故事. 原始來源,真正的侷限性。 |
 
@@ -254,8 +254,8 @@
 | [Foolish TraceWind](https://tgbox.cc/zh-hant/detail/foolishtracewind/) | 1.7萬 | 本頻道創立於2018年8月12日\~ 致力於更新優質有趣的沙雕圖，偶爾會發點別的雜七雜八，包含極微量 NSFW 內容。 大多有水印，部分會單獨標註來源。 投稿請… <sub>`表情包`</sub> |
 | [Moviebox premium free](https://tgbox.cc/zh-hant/detail/movieboxpro00/) | 5760 | Moviebox 更新及更多... <sub>`動漫` `電影` `體育`</sub> |
 | [♾✨✨LIGHT IN THE DARKNESS ✨✨♾](https://tgbox.cc/zh-hant/detail/lighthouserefuge/) | 2823 | 愛情, 光和笑 https://www.paypal.me/RebeccaWillocks831, https://cash.app/$Rebecca5173,… <sub>`安卓` `表情包`</sub> |
-| [每日無數汪](https://tgbox.cc/zh-hant/detail/wushuwang/) | 2173 | 全是汪星人的世界 投稿請聯繫 @pikameow @marogatari @SaltedFishSH @HCT\_Nekobot 每日無數喵 @miaowu 不接廣告 |
-| [kawaii\_collection](https://tgbox.cc/zh-hant/detail/kawaii_collection/) | 10 |  |
+| [每日無數汪](https://tgbox.cc/zh-hant/detail/wushuwang/) | 2189 | 全是汪星人的世界 投稿請聯繫 @pikameow @marogatari @SaltedFishSH @HCT\_Nekobot 每日無數喵 @miaowu 不接廣告 |
+| [kawaii\_collection](https://tgbox.cc/zh-hant/detail/kawaii_collection/) | 9 |  |
 
 [在 TGbox 查看全部搞笑趣味 →](https://tgbox.cc/zh-hant/channel/fun/)
 
@@ -265,7 +265,7 @@
 
 | 名稱 | 訂閱 | 簡介 |
 | --- | ---: | --- |
-| [Telegram News](https://tgbox.cc/zh-hant/detail/telegram/) ✔️ | 891萬 | 官方電報在電報上. 很多回應. 非常電報. 哇。 <sub>`官方`</sub> |
+| [Telegram News](https://tgbox.cc/zh-hant/detail/telegram/) ✔️ | 887萬 | 官方電報在電報上. 很多回應. 非常電報. 哇。 <sub>`官方`</sub> |
 | [在花🎗️科技圈🎄](https://tgbox.cc/zh-hant/detail/zaihuapd/) | 30萬 | 分享 科技、AI、數碼、互聯網及前沿資訊，分享見聞與實用內容。 📌 群規 • 文明交流，理性討論 • 禁止刷屏、廣告推廣、惡意引流 • 禁止黑產、色情、賭博等違規內容 •… <sub>`每日早報`</sub> |
 | [在花🎗️科技圈🎄](https://tgbox.cc/zh-hant/detail/testflightcn/) | 30萬 | 分享 科技、AI、數碼、互聯網及前沿資訊，分享見聞與實用內容。 📌 群規 • 文明交流，理性討論 • 禁止刷屏、廣告推廣、惡意引流 • 禁止黑產、色情、賭博等違規內容 •… <sub>`每日早報` `數碼硬件`</sub> |
 | [在花🎗️科技圈🎄](https://tgbox.cc/zh-hant/detail/zaihuanews/) | 30萬 | 分享 科技、AI、數碼、互聯網及前沿資訊，分享見聞與實用內容。 📌 群規 • 文明交流，理性討論 • 禁止刷屏、廣告推廣、惡意引流 • 禁止黑產、色情、賭博等違規內容 •… <sub>`每日早報`</sub> |
@@ -274,12 +274,12 @@
 | [Noticias de Telegram](https://tgbox.cc/zh-hant/detail/telegrames/) ✔️ | 14萬 | 西班牙語電報官方新聞頻道。 <sub>`官方`</sub> |
 | [Telegram Brasil](https://tgbox.cc/zh-hant/detail/telegrambr/) ✔️ | 11萬 | Canal oficial do Telegram, no Telegram, sobre o Telegram (Wow) com detalhes das… <sub>`官方`</sub> |
 | [你不知道的內幕消息🅥](https://tgbox.cc/zh-hant/detail/inside1024/) | 11萬 | 一些你不知道的內幕消息，最新資訊、大公司負面、時政財經、網友發佈等高質量消息。 投稿/合作： @inside1024\_bot 內容均來源社交媒體及公共平臺，均不代表本頻道觀點，請酌… <sub>`每日早報`</sub> |
+| [LetITFly News](https://tgbox.cc/zh-hant/detail/letitflyw/) | 11萬 | @LetITFly 的頻道，主題包括但不限於 Android、Windows、Web、消費電子相關，吹水為主。 願各位始終享有足夠的信息渠道，在心情好有意願的時候能夠做想做的事情。… <sub>`安卓` `Windows`</sub> |
 | [電報時報](https://tgbox.cc/zh-hant/detail/times001/) | 8.5萬 | 投稿點頻道左下角對話圖標 <sub>`每日早報`</sub> |
 | [每日消費電子觀察](https://tgbox.cc/zh-hant/detail/ce_observe/) | 7.9萬 | 不公正 不客觀 不理性 投稿 / 反饋 / 閒聊 / 發傻 / 和動物成為朋友 / USB Type-C 不收快科技的稿源 子頻道 @Hearse\_Drifting… <sub>`數碼硬件`</sub> |
 | [قناة تيليجرام](https://tgbox.cc/zh-hant/detail/telegramarabia/) ✔️ | 7.6萬 | 您好! 您好! 您好! 您好! 您好! 您好! 您好! 您好! <sub>`官方`</sub> |
 | [LoopDNS資訊播報](https://tgbox.cc/zh-hant/detail/dnspodt/) | 7.4萬 | LoopDNS 綜合資訊---簡潔，及時，快速，準確 頻道: @DNSPODT 電報討論組: @LoopDNS 撤稿流程: https://t.me/loopdns/107752 <sub>`每日早報`</sub> |
 | [Yummy 😋](https://tgbox.cc/zh-hant/detail/godlynews1/) | 7.3萬 | 📰 本頻道不定期推送科技數碼類新資訊，歡迎關注！ ©️ 發佈的內容不代表本頻道立場，和你意見不一樣的話歡迎在評論區留言表達，但請注意言辭，面斥不雅。 ‼️… <sub>`數碼硬件`</sub> |
-| [【華爾街見聞】- 財經時訊 \| AI 實時互動](https://tgbox.cc/zh-hant/detail/financenewsdaily/) | 6.1萬 | 中國領先的金融信息平臺，7×24 覆蓋全球股市、外匯、債券、商品動態。 ✨ 頻道特色 • 📊 AI 自動解讀：每條新聞實時生成投資參考 • ❓ 智能問答：使用 /ask… <sub>`財經`</sub> |
 
 [在 TGbox 查看全部資訊新聞 →](https://tgbox.cc/zh-hant/channel/news/)
 
@@ -314,7 +314,7 @@
 | 名稱 | 訂閱 | 簡介 |
 | --- | ---: | --- |
 | [Telegram Tips](https://tgbox.cc/zh-hant/detail/telegramtips/) ✔️ | 1038萬 | Telegram 代表自由和隱私,擁有許多易於使用的功能。 <sub>`免費` `官方`</sub> |
-| [Telegram Premium](https://tgbox.cc/zh-hant/detail/premium/) ✔️ | 616萬 | Telegram Premium – 一個訂閱,釋放了數十個獨家功能。 <sub>`官方`</sub> |
+| [Telegram Premium](https://tgbox.cc/zh-hant/detail/premium/) ✔️ | 614萬 | Telegram Premium – 一個訂閱,釋放了數十個獨家功能。 <sub>`官方`</sub> |
 | [نصائح تيليجرام](https://tgbox.cc/zh-hant/detail/telegramtipsar/) ✔️ | 154萬 | 廣播電臺 廣播電臺 廣播電臺 廣播電臺 廣播電臺 廣播電臺 <sub>`免費` `官方`</sub> |
 | [Tips de Telegram](https://tgbox.cc/zh-hant/detail/telegramtipses/) ✔️ | 142萬 | 電報是自由和隱私的同義詞,具有許多易於使用的功能。 <sub>`免費` `官方`</sub> |
 | [Dicas do Telegram](https://tgbox.cc/zh-hant/detail/telegramtipsbr/) ✔️ | 65萬 | 電報是自由和隱私的同義詞,有各種易於使用的功能。 <sub>`免費` `官方`</sub> |
@@ -345,7 +345,7 @@
 | [The Devs](https://tgbox.cc/zh-hant/detail/thedevs/) | 3.2萬 | 開發者社區在Telegram. https://thedevs.network 工作: @thehire 有什麼要分享的? @thedevs\_share <sub>`編程`</sub> |
 | [互聯網從業者充電站](https://tgbox.cc/zh-hant/detail/https1024/) | 3.2萬 | 互聯網從業者專屬 內容多為技術、產品、設計、運營等不同話題內容； 目標人群為程序員、設計師、產品經理、運營管理等不同職能。 投稿/合作： @inside1024\_bot… <sub>`編程`</sub> |
 | [Hacker News](https://tgbox.cc/zh-hant/detail/hacker_news_feed/) | 3.2萬 | 來自 https://news.ycombinator.com 的頂級故事(150+分) 在這裡為發展做出貢獻: https://github.com/phil-r/hackern… <sub>`編程`</sub> |
-| [GitHub repos](https://tgbox.cc/zh-hant/detail/github_repos/) | 2.9萬 | 歡迎來到GitHub repos. 在這裡你會找到關於最新的趨勢項目的有價值的信息. 訂閱以保持資訊,並從繁榮的GitHub社群中獲得洞察力。 <sub>`開源`</sub> |
+| [GitHub repos](https://tgbox.cc/zh-hant/detail/github_repos/) | 3萬 | 歡迎來到GitHub repos. 在這裡你會找到關於最新的趨勢項目的有價值的信息. 訂閱以保持資訊,並從繁榮的GitHub社群中獲得洞察力。 <sub>`開源`</sub> |
 | [Front End World](https://tgbox.cc/zh-hant/detail/front_end_first/) | 2.5萬 | 關於Front End開發的新文章. JS,CSS,React,Vue,Angular等! 俄羅斯科技博客: @five\_a\_m 管理員: @jem\_jem <sub>`編程`</sub> |
 | [如有樂享](https://tgbox.cc/zh-hant/detail/ruyoblog/) | 2.5萬 | 主要更新如有樂享博客內容，以及其他幾個朋友的頻道乾貨。偏雲服務器，優惠活動，羊毛信息，以及各種BUG。 群組：https://t.me/ruyonetgroup… <sub>`主機VPS`</sub> |
 | [科技愛好者週刊](https://tgbox.cc/zh-hant/detail/scitech_fans/) | 1.5萬 | 記錄每週值得分享的科技內容，週五發佈。本頻道有ruanyf授權，see weekly/issues/885 <sub>`編程`</sub> |
@@ -366,7 +366,7 @@
 | [前女友們用過的機場—始於機場，不止機場](https://tgbox.cc/zh-hant/detail/gebaopicloud/) | 10萬 | 投稿： exairport2022@gmail.com 機場主投稿請按如下格式 機場名： 機場官網： 機場頻道： 機場群組： 機場套餐： 機場訂閱： 機場特色：（可選）… |
 | [Clash Verge Rev Channel](https://tgbox.cc/zh-hant/detail/clash_verge_re/) | 9.1萬 | clash verge rev官方通知頻道 <sub>`官方` `開源`</sub> |
 | [Surge & Loon & QX 腳本收集](https://tgbox.cc/zh-hant/detail/nobyda/) | 6.5萬 | 討論群組： @NobyDa\_Chat 腳本反饋： @NobyDa\_bot 合作聯繫： @nubida 個人博客：https://nobyda.github.io/… <sub>`iOS`</sub> |
-| [FlClash Channel](https://tgbox.cc/zh-hant/detail/flclash/) | 6.1萬 | FlClash 的官方渠道 github: https://github.com/chen08209/FlClash 組: https://t.me/+G-veVtwBOl4wOD… <sub>`官方` `開源`</sub> |
+| [FlClash Channel](https://tgbox.cc/zh-hant/detail/flclash/) | 6.2萬 | FlClash 的官方渠道 github: https://github.com/chen08209/FlClash 組: https://t.me/+G-veVtwBOl4wOD… <sub>`官方` `開源`</sub> |
 | [Shadowrocket News](https://tgbox.cc/zh-hant/detail/shadowrocketnews/) | 4.8萬 | Shadowrocket 只有iOS/iPadOS/tvOS 版本. 討論群組: @ShadowrocketApp App Store下載鏈接:… <sub>`iOS`</sub> |
 | [Quantumult X News](https://tgbox.cc/zh-hant/detail/quanxnews/) | 4萬 | 此頻道用於發佈 黃金、黃金 相關資訊 下載: https://apps.apple.com/app/id1443988620 反饋: support@quantumult.app… <sub>`iOS`</sub> |
 | [Project X Channel](https://tgbox.cc/zh-hant/detail/projectxtls/) | 3.1萬 | Donation: https://github.com/XTLS/Xray-core/issues/3668 GitHub: https://github.com/XTLS… <sub>`開源`</sub> |
@@ -420,7 +420,7 @@
 | [Ingress 中文](https://tgbox.cc/zh-hant/detail/ingresschinese/) | 4575 | 世界並非如你所見 |
 | [追尾遊戲熱點](https://tgbox.cc/zh-hant/detail/vwyxrd/) | 4336 | 能聊與玩遊戲真是太好了！ 發一發喜歡得消息，遊戲為主，其餘分享！ 也要有時間發空，遠望宇宙。 發與分享喜歡，知與遊玩遊戲。 聊與分享折扣，追尾遊戲熱點。 + 群組… |
 | [PlayStation 新聞轉發](https://tgbox.cc/zh-hant/detail/playstationnewssss/) | 3350 | 群聊：@PlayStationXXXX https://playstation.hwaet.workers.dev |
-| [單機遊戲合集 · 免聯網APK](https://tgbox.cc/zh-hant/detail/danji_game/) | 78 | 每日上新安卓單機 / 手遊 APK，另有 PC 端遊｜330+ 款在庫，免聯網、離線可玩、中文漢化打包｜原包直髮不改包、無提取碼，點開即下 📦 按體積找 → \#01檔 小體積… <sub>`安卓` `免費` `Windows`</sub> |
+| [單機遊戲合集 · 免聯網APK](https://tgbox.cc/zh-hant/detail/danji_game/) | 80 | 每日上新安卓單機 / 手遊 APK，另有 PC 端遊｜330+ 款在庫，免聯網、離線可玩、中文漢化打包｜原包直髮不改包、無提取碼，點開即下 📦 按體積找 → \#01檔 小體積… <sub>`安卓` `免費` `Windows`</sub> |
 
 [在 TGbox 查看全部遊戲 →](https://tgbox.cc/zh-hant/channel/games/)
 
@@ -438,7 +438,7 @@
 | [高畫質動漫分享 Anime share \[超級牛馬版\]](https://tgbox.cc/zh-hant/detail/yxhmd/) | 2.1萬 | 收的高質量的BDrip \#動漫 \#動漫頻道 \#anime \#二次元 漫畫頻道： t.me/comicsacg <sub>`動漫`</sub> |
 | [抖音AI動漫Ai短劇視頻](https://tgbox.cc/zh-hant/detail/tamanila/) | 1.6萬 | <sub>`短劇`</sub> |
 | [和盤托出·百度夸克](https://tgbox.cc/zh-hant/detail/kkwpzy/) | 1.3萬 | 每日分享 電影、劇集、有聲劇 等優質資源，歡迎大家持續關注，感謝🤝 <sub>`網盤` `電影` `劇集`</sub> |
-| [觀影視界\[GyWEB\]](https://tgbox.cc/zh-hant/detail/wfysfx03/) | 7871 | 每天更新全球最新4K高畫質，高幀率，劇集，動漫，電影，綜藝..... 找影片bot→： @GyWEBbot 私聊管理→： @GyWEB\_bot <sub>`電影` `劇集`</sub> |
+| [觀影視界\[GyWEB\]](https://tgbox.cc/zh-hant/detail/wfysfx03/) | 7988 | 每天更新全球最新4K高畫質，高幀率，劇集，動漫，電影，綜藝..... 找影片bot→： @GyWEBbot 私聊管理→： @GyWEB\_bot <sub>`電影` `劇集`</sub> |
 | [XV520免費音樂頻道](https://tgbox.cc/zh-hant/detail/xv520/) | 4850 | 彙集互聯網免費音樂🎶軟件 免費下載無損音樂🎶，高品質音樂，標準mp3 電報音樂搜索 t.me/mv520 交流群 https://t.me/me520 <sub>`安卓` `免費` `音樂`</sub> |
 | [熱門影視片庫](https://tgbox.cc/zh-hant/detail/dakaxiu_movie/) | 1731 | 🎬 持續更新熱門電影、經典影片和優質影視內容，整理片名、演員、類型、年份及劇情資料，幫你快速發現值得觀看的作品。 📌 內容僅供影視交流與推薦，版權歸相關權利人所有。 <sub>`電影` `短劇` `劇集`</sub> |
 | [Meesaya Murukku 2 Tamil Download](https://tgbox.cc/zh-hant/detail/meesayamurukku2tamil/) | 22 | 梅賽亞·穆魯庫克2 泰米爾下載 <sub>`電影`</sub> |
@@ -471,7 +471,7 @@
 | --- | ---: | --- |
 | [小紅書一瞥](https://tgbox.cc/zh-hant/detail/xhsyp/) | 3.1萬 | 按：版權歸原作者所有，多於 50 讚的內容會提供“原文”鏈接。 |
 | [中年人生存報告](https://tgbox.cc/zh-hant/detail/dogdairy/) | 1.5萬 | 關於職場、生活、創業、30+、失業、中年生活、夫妻關係等。投稿/合作： @inside1024\_bot |
-| [rvalue的生草日常](https://tgbox.cc/zh-hant/detail/rvalue_daily/) | 9088 | (可能位於火星的)大 草 原(? @rvalue\_official 的個人channel 你以為是草圖channel, 其實是日常channel噠!(… |
+| [rvalue的生草日常](https://tgbox.cc/zh-hant/detail/rvalue_daily/) | 9133 | (可能位於火星的)大 草 原(? @rvalue\_official 的個人channel 你以為是草圖channel, 其實是日常channel噠!(… |
 | [筆記本：Lin's 文字世界 : 個人見聞/B站視頻/網絡見聞](https://tgbox.cc/zh-hant/detail/linsbooka/) | 8154 | 頻道始於2019年6月，長期保持不太穩定的持續更新，內容主要以純文字為主。伴有頻道主的個人生活。 附屬群聊：查看置頂 個人頻道：https://t.me/LinYunChannel… |
 | [浮生東京](https://tgbox.cc/zh-hant/detail/lifejapan/) | 7538 | 討論組 @JapanChats 商務合作 @appdo\_bot 時不時嘮叨點東京的事兒。不公正、不客觀、不理性。分享有關 城市/美食/潮流/風景/人文 的東西。 推特… |
 | [每日攝影觀察](https://tgbox.cc/zh-hant/detail/cnphotog_collect/) | 6758 | 一個不嚴肅的攝影頻道 群組： @cnphotog <sub>`攝影`</sub> |
@@ -492,7 +492,7 @@
 | [來一點醫學科學前沿🤯🤯🥹🥹](https://tgbox.cc/zh-hant/detail/cnsmydream/) | 1.5萬 | 摸魚時看看頂刊上的生物醫學大佬們又幹了啥。 訊息頻道 @sci\_feed 歡迎大家投稿 @sciReviewer\_bot <sub>`科學`</sub> |
 | [Scriptable教學](https://tgbox.cc/zh-hant/detail/scriptablejs/) | 1.2萬 | 不定期更新教學視頻 <sub>`iOS`</sub> |
 | [網絡技術文章分享](https://tgbox.cc/zh-hant/detail/wzxylh/) | 9803 | 提供各種詳細的網絡技術教程，包括軟件，文章，pdf。聊天群：https://t.me/xytool <sub>`編程`</sub> |
-| [網絡安全筆記](https://tgbox.cc/zh-hant/detail/tsecrecord/) | 8322 | 從零開始、持續積累、開放共享、共同成長（網絡安全、AI方向） <sub>`開源` `編程` `網絡安全`</sub> |
+| [網絡安全筆記](https://tgbox.cc/zh-hant/detail/tsecrecord/) | 8365 | 從零開始、持續積累、開放共享、共同成長（網絡安全、AI方向） <sub>`開源` `編程` `網絡安全`</sub> |
 | [Best Offers - Courses, Books etc](https://tgbox.cc/zh-hant/detail/coursenuggets/) | 2229 | 驚人的免費,頂級評級和折扣課程涵蓋各種技術和非技術堆棧 聲明: 請注意,提供的持續時間可能有限,所以請確保您查看最新帖子 <sub>`免費`</sub> |
 | [匯流科技數碼熱點💻📱](https://tgbox.cc/zh-hant/detail/kejishuma01/) | 1755 | 關注科技、人工智能、數碼產品和互聯網行業熱點。 <sub>`AI智能體` `ChatGPT` `每日早報`</sub> |
 
@@ -523,7 +523,7 @@
 | [DeJob—Web3招聘求職頻道📮](https://tgbox.cc/zh-hant/detail/dejob_official/) | 4.9萬 | DeJob｜Web3 & AI 專業服務平臺 66K+用戶 · 2,000+ Web3企業 🌐 dejob.ai 📢 中文 @DeJob\_official… |
 | [遠程工作者](https://tgbox.cc/zh-hant/detail/remote_cn/) | 2.6萬 | --- 分享國內遠程工作相關的文章、討論和工作機會等。 https://remote-china.com/ <sub>`編程`</sub> |
 | [DeJob Global—Web3 Jobs📮](https://tgbox.cc/zh-hant/detail/dejob_global/) | 1.7萬 | DeJob ÁthaWeb3 & AI 專業服務 66K+ 用戶 · 2,000+ Web3 公司 dejob.ai CN @DeJob\_official · EN… |
-| [The Hire](https://tgbox.cc/zh-hant/detail/thehire/) | 8624 | 工作板在電報上. 提交工作: https://goo.gl/forms/YylidnpzpvxdHaOa2 該 Devs 社區的一部分:… <sub>`編程`</sub> |
+| [The Hire](https://tgbox.cc/zh-hant/detail/thehire/) | 8610 | 工作板在電報上. 提交工作: https://goo.gl/forms/YylidnpzpvxdHaOa2 該 Devs 社區的一部分:… <sub>`編程`</sub> |
 | [Remote Jobs👨‍💻](https://tgbox.cc/zh-hant/detail/remotejobs/) | 8498 | 手工挑選的遠程工作,每日輪換和實用的職業技巧. 找到你的下一個高薪遠程角色支持: @hvhelp |
 | [DeJob｜求職頻道 Job Seekers🔍](https://tgbox.cc/zh-hant/detail/dejob_talent/) | 2885 | 🌐 DeJob \| Web3 × AI 66K+ Users · 2,000+ Web3 Companies Jobs · Talent · Professional… |
 
@@ -576,21 +576,21 @@
 
 | 名稱 | 成員 | 簡介 |
 | --- | ---: | --- |
-| [ChatGPT AI](https://tgbox.cc/zh-hant/detail/gpt_user/) | 9582 | ChatGPT AI機器人使用交流討論 <sub>`ChatGPT`</sub> |
+| [ChatGPT AI](https://tgbox.cc/zh-hant/detail/gpt_user/) | 9567 | ChatGPT AI機器人使用交流討論 <sub>`ChatGPT`</sub> |
 | [AI星球中文資源群](https://tgbox.cc/zh-hant/detail/chatgpt003/) | 9253 | Ai星球🪐中文頻道🇨🇳人工智能旅行指南 ChatGPT Gmini Claude Grok Deepseek Qwen <sub>`大模型`</sub> |
 | [Claude Code中文社區](https://tgbox.cc/zh-hant/detail/claudecode_cn/) | 8076 | <sub>`AI編程` `大模型`</sub> |
-| [CLIProxyAPI交流群](https://tgbox.cc/zh-hant/detail/cliproxyapi/) | 7255 | <sub>`AI編程` `API中轉` `開源`</sub> |
+| [CLIProxyAPI交流群](https://tgbox.cc/zh-hant/detail/cliproxyapi/) | 7274 | <sub>`AI編程` `API中轉` `開源`</sub> |
 | [OpenClaw 中文社區](https://tgbox.cc/zh-hant/detail/openclaw_group/) | 7117 | 本群為 OpenClaw 中文免費社區，用於技術學習交流； 禁止一切邀請、推廣、拉人頭鏈接，禁止向國內平臺引流！ 置頂消息: https://t.me/OpenClaw\_Group… <sub>`AI智能體`</sub> |
-| [Packycode Chat](https://tgbox.cc/zh-hant/detail/packycode/) | 5831 | PackyCode官網：www.packycode.ai 狀態監控：check.linux.do/group/Packy 使用文檔：docs.packyapi.ai <sub>`AI編程` `API中轉`</sub> |
+| [Packycode Chat](https://tgbox.cc/zh-hant/detail/packycode/) | 5832 | PackyCode官網：www.packycode.ai 狀態監控：check.linux.do/group/Packy 使用文檔：docs.packyapi.ai <sub>`AI編程` `API中轉`</sub> |
 | [Cherry Studio 官方頻道](https://tgbox.cc/zh-hant/detail/cherrystudioai/) | 5706 | 支持多模型服務的桌面 GPT 客戶端 <sub>`大模型` `開源`</sub> |
-| [Kaggle](https://tgbox.cc/zh-hant/detail/kaggle/) | 4991 | 這個群體是為喜歡Kaggle的人們! 我們可以討論比賽,分享想法,並與人們見面,組成群組。您不需要統計學博士學位 - 您所需要的只是對數據科學的熱情! |
-| [ChatGPT中文研究所](https://tgbox.cc/zh-hant/detail/gpt345/) | 4746 | 頻道:t.me/ai\_news\_cn <sub>`ChatGPT`</sub> |
+| [Kaggle](https://tgbox.cc/zh-hant/detail/kaggle/) | 4972 | 這個群體是為喜歡Kaggle的人們! 我們可以討論比賽,分享想法,並與人們見面,組成群組。您不需要統計學博士學位 - 您所需要的只是對數據科學的熱情! |
+| [ChatGPT中文研究所](https://tgbox.cc/zh-hant/detail/gpt345/) | 4748 | 頻道:t.me/ai\_news\_cn <sub>`ChatGPT`</sub> |
 | [Machine Learning CN](https://tgbox.cc/zh-hant/detail/ml_cn/) | 2294 | 機器學習中文討論群組,共同學習,一起煉丹. 沒有 NSFW的東西在這裡 如果你沒有點擊一個按鈕,再試試12小時。 |
-| [IKunCode](https://tgbox.cc/zh-hant/detail/ikuncode/) | 2106 | <sub>`AI編程` `API中轉`</sub> |
-| [🔥AI 富豪俱樂部🔥](https://tgbox.cc/zh-hant/detail/cloudnativer/) | 1990 | 本群為 AI 富豪聚集地，主要用來討論與技術相關的話題，也可以交流網絡、安全相關的內容，不允許討論其他內容，尤其是政治話題，違者秒踢 官網：https://sealos.io… <sub>`大模型`</sub> |
+| [IKunCode](https://tgbox.cc/zh-hant/detail/ikuncode/) | 2108 | <sub>`AI編程` `API中轉`</sub> |
+| [🔥AI 富豪俱樂部🔥](https://tgbox.cc/zh-hant/detail/cloudnativer/) | 1986 | 本群為 AI 富豪聚集地，主要用來討論與技術相關的話題，也可以交流網絡、安全相關的內容，不允許討論其他內容，尤其是政治話題，違者秒踢 官網：https://sealos.io… <sub>`大模型`</sub> |
 | [MN API用戶群](https://tgbox.cc/zh-hant/detail/mn_api/) | 768 | <sub>`API中轉`</sub> |
 | [xedu賬號交流群](https://tgbox.cc/zh-hant/detail/xedume/) | 676 | 商店https://xedu.me openai中轉https://xeduapi.com chatgpt批發,jetbrains全家桶 <sub>`API中轉` `ChatGPT`</sub> |
-| [轉轉AI討論群-uu6.top](https://tgbox.cc/zh-hant/detail/api_uu6_top/) | 544 | 中轉站：https://api.uu6.top/channel-status 公告群：https://t.me/uu6\_top <sub>`API中轉`</sub> |
+| [轉轉AI討論群-uu6.top](https://tgbox.cc/zh-hant/detail/api_uu6_top/) | 545 | 中轉站：https://api.uu6.top/channel-status 公告群：https://t.me/uu6\_top <sub>`API中轉`</sub> |
 
 [在 TGbox 查看全部AI交流 →](https://tgbox.cc/zh-hant/group/ai/)
 
@@ -612,9 +612,9 @@
 | [𝑯𝒆𝒍𝒍𝒐 𝑾𝒐𝒓𝒍𝒅](https://tgbox.cc/zh-hant/detail/hello_world_1024/) | 1.7萬 | ⚠️入群請詳細閱讀群規，違反規則一律封禁！（退群者bot自動永久封禁） 🈲 政治，政治話題相關內容 🈲 情色，童車，噁心及令人反胃 🈲 廣告，任何廣告請先聯繫群主 🈲… <sub>`編程`</sub> |
 | [PriceAI 交流群（禁廣）](https://tgbox.cc/zh-hant/detail/priceaicc/) | 1.2萬 | PriceAI 交流群：AI 訂閱、模型 API、低價渠道、商品及功能問題反饋交流。 官網：https://priceai.cc 需海外網絡訪問； 備用域名:… <sub>`ChatGPT` `開源`</sub> |
 | [Telegram 新手幫助](https://tgbox.cc/zh-hant/detail/newbie_chat/) | 9651 | 「Telegram 新手指南」頻道 @Newbie\_Guide 的附屬群組，主要用於頻道內容反饋與建議、對頻道內未提及問題的社區支持與幫助。 群組規則：… |
-| [The Forum](https://tgbox.cc/zh-hant/detail/theforum/) | 8817 | <sub>`官方`</sub> |
+| [The Forum](https://tgbox.cc/zh-hant/detail/theforum/) | 8813 | <sub>`官方`</sub> |
 | [逗比據地根](https://tgbox.cc/zh-hant/detail/doubi/) | 8541 | 一群逗比的大家庭！ 請遵守以下群規： - 禁止刷屏 - 禁止傳播謠言 - 禁止打廣告 (包括機場) - 禁止討論政治/宗教 (100%撕逼) - 禁止討論/宣傳任何… |
-| [在花小茶館🍵 🎄](https://tgbox.cc/zh-hant/detail/zaihuachat/) | 8228 | 科技圈投稿：@zaihuabot 【莫談國事】 大家多多分享 • 禁止推廣/黑產/刷屏/色情/ NSFW • 禁止黃賭毒/宗教/政治/鍵政 • 禁止撕逼/人身攻擊/陰陽怪氣/抬槓… <sub>`數碼硬件`</sub> |
+| [在花小茶館🍵 🎄](https://tgbox.cc/zh-hant/detail/zaihuachat/) | 8240 | 科技圈投稿：@zaihuabot 【莫談國事】 大家多多分享 • 禁止推廣/黑產/刷屏/色情/ NSFW • 禁止黃賭毒/宗教/政治/鍵政 • 禁止撕逼/人身攻擊/陰陽怪氣/抬槓… <sub>`數碼硬件`</sub> |
 
 [在 TGbox 查看全部交流社群 →](https://tgbox.cc/zh-hant/group/chat/)
 
@@ -638,7 +638,7 @@
 | [CoinGlass.com](https://tgbox.cc/zh-hant/detail/coinglass/) | 1.1萬 | CoinGlass是一個專業的加密貨幣衍生品數據分析平臺。 <sub>`鏈上數據` `量化交易`</sub> |
 | [區塊先生 Mrblock (DeFi Asia)](https://tgbox.cc/zh-hant/detail/mrblocktw/) | 1.1萬 | 圖書館:https://t.me/mrblock\_info YouTube: 區塊先生或 mrblocktw Discord:… |
 | [Gate.io的小夥伴們](https://tgbox.cc/zh-hant/detail/gate_io/) | 1.1萬 | 歡迎！這裡是Gate芝麻開門的華語官方社群。Gate生態相關的一切我們都可以在這裡討論哦！ 新用戶請點擊鏈接領取專屬於您的$5合約體驗金 👉… <sub>`交易所`</sub> |
-| [PANews 加密貨幣衝鋒隊](https://tgbox.cc/zh-hant/detail/panewslab/) | 9455 | 提供加密貨幣和區塊鏈領域有價值的資訊和深度洞察。 加入討論: t.me/PANewsLab 訂閱新聞: t.me/ChannelPANews… <sub>`財經`</sub> |
+| [PANews 加密貨幣衝鋒隊](https://tgbox.cc/zh-hant/detail/panewslab/) | 9421 | 提供加密貨幣和區塊鏈領域有價值的資訊和深度洞察。 加入討論: t.me/PANewsLab 訂閱新聞: t.me/ChannelPANews… <sub>`財經`</sub> |
 
 [在 TGbox 查看全部加密貨幣 →](https://tgbox.cc/zh-hant/group/crypto/)
 
@@ -651,18 +651,18 @@
 | [貼圖群 - 進群閱置頂 Sticker Group Taiwan](https://tgbox.cc/zh-hant/detail/stickergroup/) | 3.9萬 | 🥇新手教學 @StartzeroTG 🥈本群規定 telegra.ph/Sticker-Group-Rule-03-22 🥉本群連結 t.me/StickerGroup |
 | [Google Voice 交流群](https://tgbox.cc/zh-hant/detail/googlevoice/) | 1.3萬 | 討論 Google Voice 號碼使用的方法、技巧，以及提供相關服務資訊、商家介紹等 不允許任何推廣（僅 GV 允許有限度推廣，具體細則看置頂），政治內容，各類人身攻擊，引戰，N… |
 | [全球Sim卡愛好者交流群](https://tgbox.cc/zh-hant/detail/simfans/) | 1萬 | 全球Sim卡愛好者交流園地！ 官方頻道: @kayouhome 購買香港澳門日本卡聯繫: @hkmovie666 若雙向請用機器人聯繫我: @simfans\_bot |
-| [好棒 🌈 羊毛超級搜](https://tgbox.cc/zh-hant/detail/dajiajia/) | 8639 | 撿漏線報QQ微信群 https://jinshuju.net/f/tZwNdJ ⬇️羊王🐏頻道 @yangwangpindao 🌈 羊毛超級搜群組 @dajiajia… <sub>`羊毛福利`</sub> |
-| [期貨與期權📈📉📊 Derivatives](https://tgbox.cc/zh-hant/detail/cnderivatives/) | 7022 | 期貨、期權和各類金融交易品的投機與套利 股票🏢期貨🏢期權🏢權證🏢ETF🐮🐻 股票🏢期貨🏢期權🏢權證🏢ETF🐮🐻 <sub>`財經`</sub> |
+| [好棒 🌈 羊毛超級搜](https://tgbox.cc/zh-hant/detail/dajiajia/) | 8643 | 撿漏線報QQ微信群 https://jinshuju.net/f/tZwNdJ ⬇️羊王🐏頻道 @yangwangpindao 🌈 羊毛超級搜群組 @dajiajia… <sub>`羊毛福利`</sub> |
+| [期貨與期權📈📉📊 Derivatives](https://tgbox.cc/zh-hant/detail/cnderivatives/) | 7037 | 期貨、期權和各類金融交易品的投機與套利 股票🏢期貨🏢期權🏢權證🏢ETF🐮🐻 股票🏢期貨🏢期權🏢權證🏢ETF🐮🐻 <sub>`財經`</sub> |
 | [Tg雲搜索](https://tgbox.cc/zh-hant/detail/tgsongs/) | 6409 | 全球無限音樂資源 在線聽歌找歌、在線資源搜索 在線問題解答、谷歌級電報雲搜索 更多資源，請點擊電報群組索引： https://t.me/TgTrillion <sub>`音樂`</sub> |
-| [ACG萌](https://tgbox.cc/zh-hant/detail/acg_moe/) | 5492 | 二次元死宅の群聚處→討論任何ACG相關話題（動漫，COS，二次元等） 請遵守以下群規定： - 請勿開漏點車 - 請勿開真人車 - 請勿討論政治 (100%撕逼) - 請勿撕逼 -… <sub>`動漫`</sub> |
-| [Google Voice 互撥交流群](https://tgbox.cc/zh-hant/detail/zh_gv/) | 5116 | 💚 本群討論 GV 相關話題，以及互撥保號。 ⚠️ 本群暫不販賣號碼，也禁止任何販售信息。允許討論購買渠道，但禁止給出直接鏈接。任何類似的廣告形式都將被封禁處理。 |
-| [HiFi音樂資源](https://tgbox.cc/zh-hant/detail/hifimusicresource/) | 4533 | 無損音樂資源收集整理自網絡，只用於愛樂人交流試聽。如果喜愛請支持購買正版音樂不可用於商業用途、下載試聽後請於24小時內刪除！鳴謝 https://t.me/dlkvpn… <sub>`音樂`</sub> |
+| [ACG萌](https://tgbox.cc/zh-hant/detail/acg_moe/) | 5490 | 二次元死宅の群聚處→討論任何ACG相關話題（動漫，COS，二次元等） 請遵守以下群規定： - 請勿開漏點車 - 請勿開真人車 - 請勿討論政治 (100%撕逼) - 請勿撕逼 -… <sub>`動漫`</sub> |
+| [Google Voice 互撥交流群](https://tgbox.cc/zh-hant/detail/zh_gv/) | 5133 | 💚 本群討論 GV 相關話題，以及互撥保號。 ⚠️ 本群暫不販賣號碼，也禁止任何販售信息。允許討論購買渠道，但禁止給出直接鏈接。任何類似的廣告形式都將被封禁處理。 |
+| [HiFi音樂資源](https://tgbox.cc/zh-hant/detail/hifimusicresource/) | 4556 | 無損音樂資源收集整理自網絡，只用於愛樂人交流試聽。如果喜愛請支持購買正版音樂不可用於商業用途、下載試聽後請於24小時內刪除！鳴謝 https://t.me/dlkvpn… <sub>`音樂`</sub> |
 | [Amazon 海淘購物交流群](https://tgbox.cc/zh-hant/detail/firstamazon/) | 4523 | 美亞(美國亞馬遜)代購、拼單、轉運、優惠劵、Fire TV Stick 團購、海淘交流。 |
-| [羊毛黨--TG支部 (薅死羊不償命系列)🐑🐑🐑](https://tgbox.cc/zh-hant/detail/cn_coupon/) | 4214 | 薅死羊不償命系列 <sub>`羊毛福利`</sub> |
+| [羊毛黨--TG支部 (薅死羊不償命系列)🐑🐑🐑](https://tgbox.cc/zh-hant/detail/cn_coupon/) | 4229 | 薅死羊不償命系列 <sub>`羊毛福利`</sub> |
 | [青桔ACG](https://tgbox.cc/zh-hant/detail/qingjuacg_chat/) | 3983 | 本群是“青桔ACG”的附屬群組 頻道： @QingjuACG 青桔網：https://acgus.top <sub>`動漫`</sub> |
 | [體育愛好者\|足球\|籃球\|NBA\|CBA\|交流](https://tgbox.cc/zh-hant/detail/tiyu365/) | 3563 | 體育愛好者\|足球\|籃球\|NBA\|CBA\|交流 群內全面禁止廣告/色情/暴力/政治內容 <sub>`體育`</sub> |
 | [網易雲音樂](https://tgbox.cc/zh-hant/detail/yuncun/) | 3410 | 無音樂，不人生。音樂使人心情愉悅，音樂也是治療傷心的藥。 <sub>`音樂`</sub> |
-| [WallStreetBets華爾街中文官方交流群](https://tgbox.cc/zh-hant/detail/wsbetszh/) | 2468 | WallStreetBets 推特：https://twitter.com/wallstreetbets & https://www.twitter.com/WSBMarketin… <sub>`財經`</sub> |
+| [WallStreetBets華爾街中文官方交流群](https://tgbox.cc/zh-hant/detail/wsbetszh/) | 2456 | WallStreetBets 推特：https://twitter.com/wallstreetbets & https://www.twitter.com/WSBMarketin… <sub>`財經`</sub> |
 
 [在 TGbox 查看全部興趣社群 →](https://tgbox.cc/zh-hant/group/interest/)
 
@@ -676,17 +676,17 @@
 | [🇬🇧 Nicegram Chat](https://tgbox.cc/zh-hant/detail/nicegramchat/) | 1.9萬 | 官方 Nicegram 聊天! 頻道: @nicegramapp 導航: @NicegramNavigation 下載 iOS 和 Android, 桌面:… <sub>`iOS`</sub> |
 | [ios黑科技交流群](https://tgbox.cc/zh-hant/detail/ioshkj007/) | 1.1萬 | 各種實用軟件與技巧。 京東羊毛： https://t.me/jdjd007 黑科技資源站： http://ioshkj.cn 蘋果證書定製 https://s0h.cn/ios… <sub>`iOS`</sub> |
 | [iOS 越獄](https://tgbox.cc/zh-hant/detail/ios_jailbreaking/) | 1.1萬 | iOS 越獄玩家交流群 |
-| [Miao Project](https://tgbox.cc/zh-hant/detail/miaoproject/) | 8711 | Bilibili for tvOS 更新推送頻道：https://t.me/miaorelease 本群主要討論 / 反饋 Miao Project 的使用體驗或 Bug，以及… <sub>`開源`</sub> |
-| [GBox官方交流群](https://tgbox.cc/zh-hant/detail/gboxtg/) | 6066 | GBox是一款免越獄可給ipa簽名的工具，具有ipa補籤、ipa安裝下載、視頻下載等功能 官方頻道: https://t.me/GBoxTGC |
-| [Telegram iOS Talk](https://tgbox.cc/zh-hant/detail/telegramiostalk/) | 4437 | 歡迎所有人詢問和回答 請善待 讓我們使用英語,讓每個人都能參與 😳 儘量減少 GIF 和貼紙等媒體帖子 不要在聊天中添加機器人 更多信息 -… <sub>`iOS`</sub> |
+| [Miao Project](https://tgbox.cc/zh-hant/detail/miaoproject/) | 8715 | Bilibili for tvOS 更新推送頻道：https://t.me/miaorelease 本群主要討論 / 反饋 Miao Project 的使用體驗或 Bug，以及… <sub>`開源`</sub> |
+| [GBox官方交流群](https://tgbox.cc/zh-hant/detail/gboxtg/) | 6102 | GBox是一款免越獄可給ipa簽名的工具，具有ipa補籤、ipa安裝下載、視頻下載等功能 官方頻道: https://t.me/GBoxTGC |
+| [Telegram iOS Talk](https://tgbox.cc/zh-hant/detail/telegramiostalk/) | 4446 | 歡迎所有人詢問和回答 請善待 讓我們使用英語,讓每個人都能參與 😳 儘量減少 GIF 和貼紙等媒體帖子 不要在聊天中添加機器人 更多信息 -… <sub>`iOS`</sub> |
 | [Swiftgram Chat](https://tgbox.cc/zh-hant/detail/swiftgramchat/) | 3612 | 討論Swiftgram在英語新聞 - @swiftgram Beta - @SGBetaSlots源代碼和更多 - @SwiftgramLinks |
 | [臺灣蘋果同好交流群](https://tgbox.cc/zh-hant/detail/taiwanapplefans/) | 3591 | ⭕️ 新聞＆心得 ⭕️ 硬體＆軟體 ⭕️ 周邊＆配件 ⭕️ 團購＆促銷 ⭕️ 敗家＆推坑 ⭕️ 二手＆轉讓 各種蘋果相關的資訊都非常歡迎❗️ （工商服務請先找管理員😈）… |
-| [Pharos Pro For Apple](https://tgbox.cc/zh-hant/detail/shadow_x_user_support/) | 3431 | 軟件通知頻道 https://t.me/Pharos\_x\_公告 \* https://itunes.apple.com/app/pharos-pro/id1456610173?ls=… <sub>`iOS`</sub> |
+| [Pharos Pro For Apple](https://tgbox.cc/zh-hant/detail/shadow_x_user_support/) | 3429 | 軟件通知頻道 https://t.me/Pharos\_x\_公告 \* https://itunes.apple.com/app/pharos-pro/id1456610173?ls=… <sub>`iOS`</sub> |
 | [Price Tag Friends](https://tgbox.cc/zh-hant/detail/pricetagapp/) | 3314 | 這是一個買買買群 官方公眾號「PriceTag發現好應用」 官方頻道 t.me/AppFans twitter.com/GetPriceTag 微博：PriceTag應用推薦 |
 | [Pin apps](https://tgbox.cc/zh-hant/detail/pintg/) | 2847 | 在這裡討論 Pin 和 JSBox 等應用 📌提問前最好先看一下已發佈的一些教程 📌平等而友好地交談，撕逼請不要在這裡撕 📌不要討論黃賭毒或者其他違法內容… |
 | [iOS](https://tgbox.cc/zh-hant/detail/iosdevotee/) | 2406 | 1不是不能聊政治，關鍵這裡不是Twitter 結構鬆散，發的消息別人都被動接受，所以考慮這是一個群，考慮信息過載問題，否則都把人聊跑了This is a China iOS… |
-| [捷徑社區](https://tgbox.cc/zh-hant/detail/shortcuts_cn/) | 2377 | 捷徑社區官方群 捷徑討論｜科技新聞｜趣事分享｜友愛互助 官網 sharecuts.cn 捷徑社區APP t.cn/EokAcig 關於我們 miidii.tech… |
-| [Telegram iOS - Public beta testing](https://tgbox.cc/zh-hant/detail/tgiostests/) | 2337 | 這個非官方小組致力於測試和討論iOS版Telegram測試應用程序。請在任何報告之前閱讀此信息: https://telegra.ph/Telegram-iOS-Beta-Test… <sub>`iOS`</sub> |
+| [捷徑社區](https://tgbox.cc/zh-hant/detail/shortcuts_cn/) | 2374 | 捷徑社區官方群 捷徑討論｜科技新聞｜趣事分享｜友愛互助 官網 sharecuts.cn 捷徑社區APP t.cn/EokAcig 關於我們 miidii.tech… |
+| [Telegram iOS - Public beta testing](https://tgbox.cc/zh-hant/detail/tgiostests/) | 2335 | 這個非官方小組致力於測試和討論iOS版Telegram測試應用程序。請在任何報告之前閱讀此信息: https://telegra.ph/Telegram-iOS-Beta-Test… <sub>`iOS`</sub> |
 
 [在 TGbox 查看全部iOS社區 →](https://tgbox.cc/zh-hant/group/ios/)
 
@@ -702,15 +702,15 @@
 | [\[ZH/EN\] HyperCeiler \| Chat](https://tgbox.cc/zh-hant/detail/cemiuiler/) | 1.5萬 | 進群務必先看本群置頂！！ - 建議使用 簡體中文/繁體中文/English； - 請勿隨意私聊管理（必要反饋除外）； - 嚴禁真人、過度 R18 、NSFW… <sub>`安卓` `開源`</sub> |
 | [好軟分享·交流群](https://tgbox.cc/zh-hant/detail/haoruanfenxianggroup/) | 1.3萬 | 好軟分享·主頻道： @haoruanfenxiang 好軟分享·列表頻道： @haoruanfenxianglist 好軟分享·資源頻道：… <sub>`安卓` `Windows`</sub> |
 | [Notion 中文社區](https://tgbox.cc/zh-hant/detail/notionso/) | 1.2萬 | 💡 以 Notion 為主，圍繞 Notion 效率工具、經驗為輔。核心圍繞提升個人生活、工作效率來進行討論。 - 申請加入：https://linmi.cc/n ❤️… |
-| [exteraGram Forum 🌐](https://tgbox.cc/zh-hant/detail/exteraforum/) | 8962 | 頻道: @exteraGram 網站: exteraGram.app 常見問題: @exteraFAQ APKs: @exteraReleases Beta:… <sub>`安卓` `開源`</sub> |
+| [exteraGram Forum 🌐](https://tgbox.cc/zh-hant/detail/exteraforum/) | 8988 | 頻道: @exteraGram 網站: exteraGram.app 常見問題: @exteraFAQ APKs: @exteraReleases Beta:… <sub>`安卓` `開源`</sub> |
 | [Appinn Talk 💧 小眾軟件](https://tgbox.cc/zh-hant/detail/appinn/) | 8298 | 小眾軟件 appinn.com 本群鏈接： https://t.me/appinn 新消息頻道： https://t.me/appinnfeed 本群採用自動 bot… <sub>`免費`</sub> |
 | [Adblock🎃 群組 🅥 🌟🌈🌝🐳🍗🏳️‍🌈](https://tgbox.cc/zh-hant/detail/adblock4limbo/) | 7521 | ✅ 去網頁廣告教程參考 https://t.me/Adblock4limbo/21 新人必看 https://t.me/limboprossr/1389 春潮頻道… |
-| [Zapro · 2026](https://tgbox.cc/zh-hant/detail/zaprobest/) | 7201 | 影視 \| 軟件 \| 福利 頻道: https://t.me/zaproshare 主站: https://tmioe.com |
+| [Zapro · 2027](https://tgbox.cc/zh-hant/detail/zaprobest/) | 7201 | 影視 \| 軟件 \| 福利 頻道: https://t.me/zaproshare 主站: https://tmioe.com |
 | [軟件工具交流群](https://tgbox.cc/zh-hant/detail/widgettalk/) | 6565 | 誤封解封 @WidgetPlusBot 效率工具，軟件評測，資源分享，這裡什麼都有！ • 禁止推廣/黑產/刷屏/NSFW • 禁止黃賭毒/宗教/政治 • 禁止人身攻擊/陰陽怪氣… |
 | [Legado Beta](https://tgbox.cc/zh-hant/detail/beta_legado/) | 6234 | Beta發佈通知頻道： @Legado\_Beta Beta發佈討論群組： @Beta\_Legado <sub>`安卓` `電子書` `開源`</sub> |
 | [小眾 App 交流群](https://tgbox.cc/zh-hant/detail/appfoundgroup/) | 5815 |  |
-| [APPDO 數字交流群](https://tgbox.cc/zh-hant/detail/appdododo/) | 4530 | 📨投稿/推廣/頻道解封：@appdo\_bot 🧑🏻‍💻博客 https://japan.typlog.io/ 📷浮生東京 個人生活頻道 @LifeJapan |
-| [CoolApk World](https://tgbox.cc/zh-hant/detail/riocoolapk/) | 3912 | 非酷安官方群組 群組日誌 @CWLOG 群組規定 t.me/c/1247493529/475086 英語群組規則 t.me/Riocoolapk/96286 電報中文補丁:… <sub>`安卓`</sub> |
+| [APPDO 數字交流群](https://tgbox.cc/zh-hant/detail/appdododo/) | 4529 | 📨投稿/推廣/頻道解封：@appdo\_bot 🧑🏻‍💻博客 https://japan.typlog.io/ 📷浮生東京 個人生活頻道 @LifeJapan |
+| [CoolApk World](https://tgbox.cc/zh-hant/detail/riocoolapk/) | 3910 | 非酷安官方群組 群組日誌 @CWLOG 群組規定 t.me/c/1247493529/475086 英語群組規則 t.me/Riocoolapk/96286 電報中文補丁:… <sub>`安卓`</sub> |
 
 [在 TGbox 查看全部軟件社群 →](https://tgbox.cc/zh-hant/group/software/)
 
@@ -733,8 +733,8 @@
 | [Docker](https://tgbox.cc/zh-hant/detail/dockertutorial/) | 8825 | Docker 學習\|交流\|分享 Docker \| Moby \| Docker Compose \| Docker Swarm \| Kubernetes (k8s)\| Go… <sub>`Linux`</sub> |
 | [python 自學交流](https://tgbox.cc/zh-hant/detail/p_y_t_h_o_n/) | 8640 | 學習、分享、成長 <sub>`編程`</sub> |
 | [Java 編程語言](https://tgbox.cc/zh-hant/detail/javaer/) | 8488 | Java 一種物件導向程式設計編程語言 ，不是 JAV 群（SFW） pin：https://t.me/Javaer/470283… <sub>`編程`</sub> |
-| [NewlearnerのIT社群](https://tgbox.cc/zh-hant/detail/newlearnergroup/) | 8375 | 【注意】加群須知：https://t.me/NewlearnerChannel/16099 Main Topics：以 IT 話題為主，包括但不侷限於開源分享、硬件 &… <sub>`開源`</sub> |
-| [TDLib chat](https://tgbox.cc/zh-hant/detail/tdlibchat/) | 8324 | <sub>`官方` `編程`</sub> |
+| [NewlearnerのIT社群](https://tgbox.cc/zh-hant/detail/newlearnergroup/) | 8374 | 【注意】加群須知：https://t.me/NewlearnerChannel/16099 Main Topics：以 IT 話題為主，包括但不侷限於開源分享、硬件 &… <sub>`開源`</sub> |
+| [TDLib chat](https://tgbox.cc/zh-hant/detail/tdlibchat/) | 8325 | <sub>`官方` `編程`</sub> |
 
 [在 TGbox 查看全部技術開發 →](https://tgbox.cc/zh-hant/group/tech/)
 
@@ -769,19 +769,19 @@
 | 名稱 | 成員 | 簡介 |
 | --- | ---: | --- |
 | [北京](https://tgbox.cc/zh-hant/detail/beijingz/) | 5.8萬 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 導航搜索 @Googlezs 話題 @beijingv 上海… |
-| [泉城濟南電報總群 🅥](https://tgbox.cc/zh-hant/detail/jinan_tg/) | 4萬 | ❗️本群禁止廣告，廣告必Ban！禁止所有違法犯罪行為 本群聊天獲取鋼鏰，數量共享至開工群 @kaigong\_tg 報告搜索機器人（開搜🔎@kaiso ） ✴️ 開工電報群(嚴選)… |
+| [泉城濟南電報總群 🅥](https://tgbox.cc/zh-hant/detail/jinan_tg/) | 4.1萬 | ❗️本群禁止廣告，廣告必Ban！禁止所有違法犯罪行為 本群聊天獲取鋼鏰，數量共享至開工群 @kaigong\_tg 報告搜索機器人（開搜🔎@kaiso ） ✴️ 開工電報群(嚴選)… |
 | [深圳](https://tgbox.cc/zh-hant/detail/shenzhenz/) | 1.6萬 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
 | [廣州](https://tgbox.cc/zh-hant/detail/guangzhouz/) | 1.1萬 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
 | [上海](https://tgbox.cc/zh-hant/detail/shanghaiz/) | 1萬 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
-| [西安電報群](https://tgbox.cc/zh-hant/detail/xiancity/) | 7193 | 入群必讀： 本群用於討論西安相關的衣食住行等話題，同時也可暢聊其他話題，原則上不做話題及聊天內容的限制。但是，為了不給廣大群友帶來困擾，請您遵守以下約定：… |
-| [臺灣群＊](https://tgbox.cc/zh-hant/detail/formosataiwan/) | 5209 | 臺灣人的自由聊天室，歡迎喜歡臺灣的朋友來參與。從美食到旅遊、從生活到看法、從遊戲到3C。話題不限，但請勿爭議。找不到聊天的好地方？那就來這裡吧 \~\\(≧▽≦)/\~… |
-| [東京IT技術者交流群](https://tgbox.cc/zh-hant/detail/tokyoit/) | 4796 | ❴TokyoIT討論組❵ 暢所欲言 滔滔不絕 【禁止發布準則】🈲️色情、🈲️廣告、🈲️黑產、🈲️推廣群鏈接、🈲️各類形式aff、❨還大佬們一份乾淨的聊天環境❩… |
-| [武漢](https://tgbox.cc/zh-hant/detail/wuhanz/) | 4467 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
+| [西安電報群](https://tgbox.cc/zh-hant/detail/xiancity/) | 7184 | 入群必讀： 本群用於討論西安相關的衣食住行等話題，同時也可暢聊其他話題，原則上不做話題及聊天內容的限制。但是，為了不給廣大群友帶來困擾，請您遵守以下約定：… |
+| [臺灣群＊](https://tgbox.cc/zh-hant/detail/formosataiwan/) | 5210 | 臺灣人的自由聊天室，歡迎喜歡臺灣的朋友來參與。從美食到旅遊、從生活到看法、從遊戲到3C。話題不限，但請勿爭議。找不到聊天的好地方？那就來這裡吧 \~\\(≧▽≦)/\~… |
+| [東京IT技術者交流群](https://tgbox.cc/zh-hant/detail/tokyoit/) | 4806 | ❴TokyoIT討論組❵ 暢所欲言 滔滔不絕 【禁止發布準則】🈲️色情、🈲️廣告、🈲️黑產、🈲️推廣群鏈接、🈲️各類形式aff、❨還大佬們一份乾淨的聊天環境❩… |
+| [武漢](https://tgbox.cc/zh-hant/detail/wuhanz/) | 4523 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
 | [中國 China](https://tgbox.cc/zh-hant/detail/cnchinese/) | 3601 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
-| [杭州](https://tgbox.cc/zh-hant/detail/hangzhouz/) | 1975 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
-| [海外華人聚樂部✨](https://tgbox.cc/zh-hant/detail/g3226/) | 1661 | ​歡迎加入【海外華人聚樂部】！這裡聚集了各地優質華人資源，旨在搭建合規、高效的資訊與資源共享平臺。 ​規則：禁止發佈任何違法違規、電詐、網賭等不良廣告。讓我們攜手打造正規、誠信的海… <sub>`空投` `免費` `羊毛福利`</sub> |
-| [重慶](https://tgbox.cc/zh-hant/detail/chongqingz/) | 1596 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 北京 @beijingz 備用 @beijingv 上海… |
-| [太冷了東京 Chat](https://tgbox.cc/zh-hant/detail/japanchats/) | 1032 | 解封/商務/其他任何聯繫 ： @appdo\_bot 低質量討論規避原則：本群不鼓勵群成員進行低質量爭論，討論事情時請言之有物就事論事，避免人身攻擊、扣帽子和無端推測。… |
+| [杭州](https://tgbox.cc/zh-hant/detail/hangzhouz/) | 1965 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 搜索索引 @Googlezs 話題 @beijingv 上海… |
+| [海外華人聚樂部✨](https://tgbox.cc/zh-hant/detail/g3226/) | 1643 | ​歡迎加入【海外華人聚樂部】！這裡聚集了各地優質華人資源，旨在搭建合規、高效的資訊與資源共享平臺。 ​規則：禁止發佈任何違法違規、電詐、網賭等不良廣告。讓我們攜手打造正規、誠信的海… <sub>`空投` `免費` `羊毛福利`</sub> |
+| [重慶](https://tgbox.cc/zh-hant/detail/chongqingz/) | 1603 | 禁止傳播謠言/盜版 禁止撕逼/謾罵/人身攻擊 禁止廣告/推廣/黑產/灰產/暗網/刷屏/色情/開車/NSFW 北京 @beijingz 備用 @beijingv 上海… |
+| [太冷了東京 Chat](https://tgbox.cc/zh-hant/detail/japanchats/) | 1028 | 解封/商務/其他任何聯繫 ： @appdo\_bot 低質量討論規避原則：本群不鼓勵群成員進行低質量爭論，討論事情時請言之有物就事論事，避免人身攻擊、扣帽子和無端推測。… |
 
 [在 TGbox 查看全部同城地區 →](https://tgbox.cc/zh-hant/group/local/)
 
@@ -797,10 +797,10 @@
 | [早起讀書 網盤 資源共享](https://tgbox.cc/zh-hant/detail/ideahub_ml/) | 1.1萬 | \[RSS全文訂閱 實時更新\] 知乎日報 @zhihuribao\_rss 紐約時報 @niuyueshibao\_rss BBC中文 @bbczhongwen\_rss 路透中文… <sub>`電子書`</sub> |
 | [讀舍 - 享受閱讀時光](https://tgbox.cc/zh-hant/detail/shufm/) | 8153 | 讀舍：享受閱讀時光，暢談讀書心得 🌍 網站: https://shu.fm 📻 播客：蘋果播客｜小宇宙｜Google Podcast｜Spotify 搜索「讀舍FM」 📢 頻道：… |
 | [雜誌｜考研｜考公｜互助群](https://tgbox.cc/zh-hant/detail/waikan2023/) | 7815 | 各國期刊，各種考試、興趣期刊！ |
-| [讀書分享](https://tgbox.cc/zh-hant/detail/dushufenxiang_chat/) | 5788 | 群規： 1. 請友好交流，討論請儘量點出重點，想好再說。無論是讀書分享，影視音樂，科學自然，旅遊軼事，人生感悟，社會話題，都歡迎分享，討論。 2.… |
+| [讀書分享](https://tgbox.cc/zh-hant/detail/dushufenxiang_chat/) | 5796 | 群規： 1. 請友好交流，討論請儘量點出重點，想好再說。無論是讀書分享，影視音樂，科學自然，旅遊軼事，人生感悟，社會話題，都歡迎分享，討論。 2.… |
 | [\[好讀\] ReadFine交流總群](https://tgbox.cc/zh-hant/detail/readfinechat/) | 5687 | 頻 道 @Readfine 交流群 @ReadfineChat 好讀提供電子書一站式閱讀體驗，一鍵下載，享受讀趣。在這裡因為有您的陪伴，閱讀變得並不孤單。 <sub>`電子書`</sub> |
 | [zread 讀書會 📚](https://tgbox.cc/zh-hant/detail/zread/) | 4633 | ❤️ 歡迎書友們 或許你正在尋覓， 那一隅祥和。 或許你正在等待， 那心之靜謐。 暢遊書海，以書會友。 內容建議以具體書為基， 分享自己有深度的感想等，… |
-| [中英語言學習 \| Learning Chinese & English](https://tgbox.cc/zh-hant/detail/linguisticacademy/) | 2675 | 1. 本群旨在漢語和英語的學習 2. 你可以聊任何話題,但請不要讓人感到不適 3. 請帶著愛幫助別人,或者帶著感恩求助別人 1. 假設是學習漢語和英語 2.… |
+| [中英語言學習 \| Learning Chinese & English](https://tgbox.cc/zh-hant/detail/linguisticacademy/) | 2680 | 1. 本群旨在漢語和英語的學習 2. 你可以聊任何話題,但請不要讓人感到不適 3. 請帶著愛幫助別人,或者帶著感恩求助別人 1. 假設是學習漢語和英語 2.… |
 | [wikipedia-zh-science&technology](https://tgbox.cc/zh-hant/detail/wikipedia_zh_science_and_tech/) | 2013 | 維基百科科技與科學群，氣象、程式、航太......等等都可以在此討論。 物理分群： @wikipedia\_zh\_physics 生物及醫學分群：… <sub>`科學`</sub> |
 
 [在 TGbox 查看全部學習考試 →](https://tgbox.cc/zh-hant/group/learning/)
@@ -812,15 +812,15 @@
 | 名稱 | 成員 | 簡介 |
 | --- | ---: | --- |
 | [搬瓦工 (BandwagonHost)](https://tgbox.cc/zh-hant/detail/bandwagonhostgroup/) | 1.4萬 | 搬瓦工中文網交流群，除了黃賭毒、政治、反動、清真、廣告外，話題隨意。禁止謾罵、人身攻擊，禁止發佈任何交易信息，違者永封。 網址：https://www.bandwagonhost.… <sub>`主機VPS`</sub> |
-| [VPS信號旗水群](https://tgbox.cc/zh-hant/detail/vps_xinhaoqi/) | 8267 | 包容有料的VPS界交流群，動態反饋主機界重要訊息，高性能和高性價比VPS信息交流。信號旗簡訊信息反饋。群內儘量不要討論政治，會變得混亂。… <sub>`主機VPS`</sub> |
-| [VPS信號旗信息技術組](https://tgbox.cc/zh-hant/detail/vpsxinhaoqi/) | 8038 | 💫專注於VPS等雲服務的討論，本群不討論時政話題。 建立背景：由於原先的資訊群組涵蓋了VPS及科技新聞兩個頻道的群員，無法建立起討論VPS的氛圍，所以特建立本群組。🚩… <sub>`主機VPS`</sub> |
-| [Hostloc Group](https://tgbox.cc/zh-hant/detail/myhostloc/) | 7905 | 這裡是Hostloc官方群，禁止討論政治內容，禁止吵架、人身攻擊，禁止NSFW內容 <sub>`主機VPS`</sub> |
+| [VPS信號旗水群](https://tgbox.cc/zh-hant/detail/vps_xinhaoqi/) | 8315 | 包容有料的VPS界交流群，動態反饋主機界重要訊息，高性能和高性價比VPS信息交流。信號旗簡訊信息反饋。群內儘量不要討論政治，會變得混亂。… <sub>`主機VPS`</sub> |
+| [VPS信號旗信息技術組](https://tgbox.cc/zh-hant/detail/vpsxinhaoqi/) | 8078 | 💫專注於VPS等雲服務的討論，本群不討論時政話題。 建立背景：由於原先的資訊群組涵蓋了VPS及科技新聞兩個頻道的群員，無法建立起討論VPS的氛圍，所以特建立本群組。🚩… <sub>`主機VPS`</sub> |
+| [Hostloc Group](https://tgbox.cc/zh-hant/detail/myhostloc/) | 7896 | 這裡是Hostloc官方群，禁止討論政治內容，禁止吵架、人身攻擊，禁止NSFW內容 <sub>`主機VPS`</sub> |
 | [ARM&X86&VPS&聊車玩家交流群，專業！](https://tgbox.cc/zh-hant/detail/pin1group/) | 7684 | 通知頻道： t.me/NewPiN1Channel 固件頻道： t.me/+SlOHJbC7dHXba3Z6 三千問: github.com/real-pin1group/3000… <sub>`主機VPS`</sub> |
 | [全球主機交流中心](https://tgbox.cc/zh-hant/detail/vpschat/) | 6138 | 【禁止發布準則】🈲政治、🈲色情、🈲廣告、🈲黑產、🈲推廣群鏈接、🈲各類形式aff、❨還大佬們一份乾淨的聊天環境❩ 其它隨意、隨意、隨意 本群宗旨：不隨意T人、不隨意ban人… <sub>`主機VPS`</sub> |
-| [Vultr 用戶群](https://tgbox.cc/zh-hant/detail/vultr_group/) | 4363 | Vultr 用戶群，非官方 群規: \* 禁止傳播謠言/盜版 \* 禁止撕逼 (謾罵/人身攻擊等) \* 禁止討論免流/黃賭毒/宗教/政治/鍵政 \*… <sub>`主機VPS`</sub> |
-| [🤣古博 - 靠譜VPS交流群（禁止名字打廣告）](https://tgbox.cc/zh-hant/detail/guboorg/) | 3446 | VPS測速，評測，推薦 VPS補貨推薦通知: https://t.me/vpscang www.gubo.org www.vpscang.com 友情推薦: @liyuans <sub>`主機VPS`</sub> |
+| [Vultr 用戶群](https://tgbox.cc/zh-hant/detail/vultr_group/) | 4352 | Vultr 用戶群，非官方 群規: \* 禁止傳播謠言/盜版 \* 禁止撕逼 (謾罵/人身攻擊等) \* 禁止討論免流/黃賭毒/宗教/政治/鍵政 \*… <sub>`主機VPS`</sub> |
+| [🤣古博 - 靠譜VPS交流群（禁止名字打廣告）](https://tgbox.cc/zh-hant/detail/guboorg/) | 3448 | VPS測速，評測，推薦 VPS補貨推薦通知: https://t.me/vpscang www.gubo.org www.vpscang.com 友情推薦: @liyuans <sub>`主機VPS`</sub> |
 | [騰訊雲VS阿里雲](https://tgbox.cc/zh-hant/detail/tencentaliyun/) | 3363 | 歡迎加入阿里雲☆騰訊雲tg群 頻道推薦：主機資訊分享 @GCPCN <sub>`主機VPS`</sub> |
-| [Cloudflare 在中國](https://tgbox.cc/zh-hant/detail/cn_cloudflare/) | 2960 | Cloudflare在中國的用戶（站長）交流群 我們聊：關於站長周邊/開發者資源（工具、腳本、源碼）、VPS/WAF/CDN/DNS等（攻略教程/使用優化）、DDoS防護、Clou… <sub>`主機VPS`</sub> |
+| [Cloudflare 在中國](https://tgbox.cc/zh-hant/detail/cn_cloudflare/) | 2959 | Cloudflare在中國的用戶（站長）交流群 我們聊：關於站長周邊/開發者資源（工具、腳本、源碼）、VPS/WAF/CDN/DNS等（攻略教程/使用優化）、DDoS防護、Clou… <sub>`主機VPS`</sub> |
 | [NAS私有云技術交流](https://tgbox.cc/zh-hant/detail/nasteam/) | 2604 | NAS私有云搭建技術交流 <sub>`主機VPS`</sub> |
 
 [在 TGbox 查看全部主機VPS →](https://tgbox.cc/zh-hant/group/vps/)
@@ -848,7 +848,7 @@
 | --- | ---: | --- |
 | [TVBox 野生接口群](https://tgbox.cc/zh-hant/detail/maoyingshi/) | 2.4萬 | 貓影視野生接口，理性白嫖。 在群裡發送" 接口 "獲取配置。 關注頻道 @TVbox888 官方項目地址 https://github.com/CatVodTVOfficial |
 | [🎬 阿里雲盤交流群 💾](https://tgbox.cc/zh-hant/detail/yppshare/) | 1.2萬 | 本群默認支持阿里雲盤相關規定 <sub>`網盤`</sub> |
-| [美劇電影吧](https://tgbox.cc/zh-hant/detail/meijukingdom/) | 7125 | 最新美劇日劇韓劇泰劇電影交流，115網盤技術交流 群規: \* 禁止傳播謠言 \* 禁止撕逼/謾罵/人身攻擊 \* 禁止討論免流/黃賭毒/政治/宗教 \* 禁止廣告/推廣/黑產/灰產/暗網 <sub>`劇集`</sub> |
+| [美劇電影吧](https://tgbox.cc/zh-hant/detail/meijukingdom/) | 7130 | 最新美劇日劇韓劇泰劇電影交流，115網盤技術交流 群規: \* 禁止傳播謠言 \* 禁止撕逼/謾罵/人身攻擊 \* 禁止討論免流/黃賭毒/政治/宗教 \* 禁止廣告/推廣/黑產/灰產/暗網 <sub>`劇集`</sub> |
 | [NF討論群](https://tgbox.cc/zh-hant/detail/netflixchina/) | 3322 | 群組關聯頻道： 前線 @FLine\_cn \*注：若被誤封/禁言，可私聊機器人( @Eve0001bot )申請解封。 |
 | [電影愛好者交流](https://tgbox.cc/zh-hant/detail/moviemarket_group/) | 1491 | 電影愛好者 https://t.me/MovieAnywhere <sub>`電影`</sub> |
 
@@ -874,7 +874,7 @@
 | 名稱 | 成員 | 簡介 |
 | --- | ---: | --- |
 | [Telegram 抽獎活動索引](https://tgbox.cc/zh-hant/detail/cnlottery_123/) | 7274 | 方便好用、公平公正的 Telegram 群組抽獎工具。 Telegram 抽獎活動助手 @cnLottery\_bot Telegram 抽獎活動公告… |
-| [Telegram 新手問答區](https://tgbox.cc/zh-hant/detail/tgqna/) | 4489 | 歡迎詢問在 Telegram 遇到的任何問題，也歡迎幫助新手解決各種問題。勿討論無關的話題。 本群規定： https://t.me/TGQNA/81 |
+| [Telegram 新手問答區](https://tgbox.cc/zh-hant/detail/tgqna/) | 4507 | 歡迎詢問在 Telegram 遇到的任何問題，也歡迎幫助新手解決各種問題。勿討論無關的話題。 本群規定： https://t.me/TGQNA/81 |
 
 [在 TGbox 查看全部其他 →](https://tgbox.cc/zh-hant/group/other/)
 
@@ -890,12 +890,12 @@
 | --- | ---: | --- |
 | [Crypto Bot](https://tgbox.cc/zh-hant/detail/cryptobot/) | 160萬 | 使用 @CryptoBot 購買,出售,存儲, @發送和支付加密貨幣在電報中。 <sub>`財經`</sub> |
 | [Crypto Bot](https://tgbox.cc/zh-hant/detail/send/) | 160萬 | 使用 @CryptoBot 購買,出售,存儲, @發送和支付加密貨幣在電報中。 <sub>`交易所`</sub> |
-| [xRocket](https://tgbox.cc/zh-hant/detail/xrocket/) ✔️ | 54萬 | 在電報上 \#1 CEX 和 SocialFi 平臺 @xrocketnews — 新聞頻道 @TonRocketSupportBot — 支持和業務查詢 <sub>`TON生態`</sub> |
-| [xRocket](https://tgbox.cc/zh-hant/detail/tonrocketbot/) ✔️ | 52萬 | 在電報上 \#1 CEX 和 SocialFi 平臺 @xrocketnews — 新聞頻道 @TonRocketSupportBot — 支持和業務查詢 <sub>`TON生態`</sub> |
+| [xRocket](https://tgbox.cc/zh-hant/detail/tonrocketbot/) ✔️ | 51萬 | 在電報上 \#1 CEX 和 SocialFi 平臺 @xrocketnews — 新聞頻道 @TonRocketSupportBot — 支持和業務查詢 <sub>`TON生態`</sub> |
+| [xRocket](https://tgbox.cc/zh-hant/detail/xrocket/) ✔️ | 51萬 | 在電報上 \#1 CEX 和 SocialFi 平臺 @xrocketnews — 新聞頻道 @TonRocketSupportBot — 支持和業務查詢 <sub>`TON生態`</sub> |
 | [Bitpapa](https://tgbox.cc/zh-hant/detail/bitpapa_bot/) ✔️ | 26萬 | 使用 @Bitpapa\_bot 直接在 Telegram 中購買、出售、存儲和支付加密貨幣 <sub>`交易所` `官方`</sub> |
 | [Okpay💰](https://tgbox.cc/zh-hant/detail/okpay/) | 19萬 | 簡單的加密交易,安全的存儲,移動頂部和數字紅包。 <sub>`財經`</sub> |
 | [HOT Wallet](https://tgbox.cc/zh-hant/detail/herewalletbot/) | 12萬 | 在新一代Telegram加密錢包中見到TON,Solana,NEAR和Ethereum。 <sub>`官方` `鏈上數據`</sub> |
-| [kkpay💰](https://tgbox.cc/zh-hant/detail/kkpay/) | 9.5萬 | kkpay是 @okay 集團打造的中文市場專用錢包，更符合全球華人操作習慣 使用kkpay輕鬆交易、安全存儲加密貨幣、並擁有海外移動話費充值和數字紅包等等功能。 <sub>`財經`</sub> |
+| [kkpay💰](https://tgbox.cc/zh-hant/detail/kkpay/) | 9.3萬 | kkpay是 @okay 集團打造的中文市場專用錢包，更符合全球華人操作習慣 使用kkpay輕鬆交易、安全存儲加密貨幣、並擁有海外移動話費充值和數字紅包等等功能。 <sub>`財經`</sub> |
 | [UXUY Wallet](https://tgbox.cc/zh-hant/detail/uxuybot/) | 9萬 | 第一個基於Telegram的自保多鏈錢包,由 @uxuycom 團隊創建 <sub>`鏈上數據`</sub> |
 | [Bitget Wallet Lite](https://tgbox.cc/zh-hant/detail/bitgetwallet_tgbot/) ✔️ | 5.2萬 | 加入 10M+ 用戶,在 TON 區塊鏈上安全地賺取和轉移加密信息 瞭解更多 @BitgetWalletLite\_Announcement <sub>`TON生態`</sub> |
 | [Tonkeeper](https://tgbox.cc/zh-hant/detail/tonkeeper/) ✔️ | 3.8萬 | Tonkeeper 機器人是一個錢包和直接線向我們的支持團隊。 問我們有關 TON 或 Tonkeeper 的任何問題。 <sub>`TON生態`</sub> |
@@ -931,7 +931,7 @@
 | [Draughts](https://tgbox.cc/zh-hant/detail/goplaybot/) | 3.5萬 | Draughts bot |
 | [Minroob Game مینروب](https://tgbox.cc/zh-hant/detail/minroobot/) | 2.8萬 | 在Telegram上播放經典Minesweeper遊戲的多人版本! 支持: @minsupport |
 | [Alpaca Voice Changer](https://tgbox.cc/zh-hant/detail/voice_changer_bot/) | 2.5萬 | 我可以更改您的語音信息中的聲音! |
-| [Chess Now](https://tgbox.cc/zh-hant/detail/chessnowbot/) | 2.4萬 | 與朋友、同事或同事參加激動人心的象棋比賽,而不離開Telegram。 |
+| [Chess Now](https://tgbox.cc/zh-hant/detail/chessnowbot/) | 2.5萬 | 與朋友、同事或同事參加激動人心的象棋比賽,而不離開Telegram。 |
 | [Doodle Gator — Draw & Guess charades…](https://tgbox.cc/zh-hant/detail/doodlegatorbot/) | 2.2萬 | 在您的電報組中繪製並猜測快速草圖! 英文: @DoodleGator Ru: @CrocoDrawChat 支持: @CrocoLab |
 | [Bus Uncle](https://tgbox.cc/zh-hant/detail/sgbusunclebot/) | 1.5萬 | 我告訴你巴士抵達時間和如何去新加坡的任何地方 |
 | [BlackWerewolf](https://tgbox.cc/zh-hant/detail/blackwerewolfbot/) | 1.5萬 | 第二個 @blackwwrobot 查看 @BlackWolf 信息和更新。 支持: @blackwolfhelp |
@@ -954,16 +954,16 @@
 
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
-| [Fragment Auction Alerts](https://tgbox.cc/zh-hant/detail/fragment/) ✔️ | 34萬 | <sub>`官方`</sub> |
+| [Fragment Auction Alerts](https://tgbox.cc/zh-hant/detail/fragment/) ✔️ | 35萬 | <sub>`官方`</sub> |
 | [OkSearch Bot](https://tgbox.cc/zh-hant/detail/oksearchbot/) | 14萬 | 令人驚歎的機器人你不能拒絕! |
 | [Gmail Bot](https://tgbox.cc/zh-hant/detail/gmailbot/) ✔️ | 4萬 | 連接您的Gmail帳戶以在Telegram上接收電子郵件作為即時消息,編寫新電子郵件和直接從聊天中回覆,以及刪除或標記電子郵件為垃圾郵件。 <sub>`免費` `官方`</sub> |
 | [Calculator](https://tgbox.cc/zh-hant/detail/calculation_smart_bot/) | 2.8萬 | 機器人可以計算複雜的數學,用和操作,只需給我一個消息,如: 2+2 |
 | [Skeddy](https://tgbox.cc/zh-hant/detail/skeddybot/) | 2.4萬 | Skeddy是一個簡單但強大的提醒工具,可以幫助您創建和管理提醒。 <sub>`免費`</sub> |
 | [Football Live Goals](https://tgbox.cc/zh-hant/detail/footylivebot/) | 2.1萬 | 獲取實時足球比賽的最新信息。演示: @PL\_live\_football Ad/Partners -\> @donetry |
 | [打卡機器人 免費版](https://tgbox.cc/zh-hant/detail/ttjfree_bot/) | 2萬 | 本機器人為打卡機器人免費共享版，供體驗使用。功能：打卡、考勤、簽到、報到、報備。 私聊機器人可獲得詳細幫助說明。 如需定製獨享版，以解鎖更多功能，並獲取更高可靠性和穩定性，則請聯繫… <sub>`免費`</sub> |
-| [push.tg - Email & Alerts](https://tgbox.cc/zh-hant/detail/trafficrobot/) | 1.4萬 | 永久性電子郵件地址,在Telegram,加上一個彎曲警告為您的服務器。 自2016 https://push.tg |
+| [push.tg - Email & Alerts](https://tgbox.cc/zh-hant/detail/trafficrobot/) | 1.5萬 | 永久性電子郵件地址,在Telegram,加上一個彎曲警告為您的服務器。 自2016 https://push.tg |
 | [RMB](https://tgbox.cc/zh-hant/detail/remindmegabot/) | 1.3萬 | 博特在平臺上工作 HostiMan.ru 支持 🇪🇸🇺🇺 → @RMBSupport 服務 收入和支出 → @budgetmoneybot |
-| [Alert Bot](https://tgbox.cc/zh-hant/detail/alertbot/) | 1.2萬 | 使用這個機器人創建簡單的警報。 <sub>`免費`</sub> |
+| [Alert Bot](https://tgbox.cc/zh-hant/detail/alertbot/) | 1.3萬 | 使用這個機器人創建簡單的警報。 <sub>`免費`</sub> |
 | [Pomodoro Bot](https://tgbox.cc/zh-hant/detail/pomodoro_timer_bot/) | 1.2萬 | Pomodoro計時器. 反饋: @CaddisFly. 另外,嘗試 @platon\_platon\_bot - 來自我的創作者的文本和視頻總結機器人。 <sub>`免費`</sub> |
 | [ExpenseBot](https://tgbox.cc/zh-hant/detail/expensebot/) | — | HTTPS://github.com/muety/telegram-expense-bot 通訊機 <sub>`財經` `開源`</sub> |
 | [Gitlab](https://tgbox.cc/zh-hant/detail/gitlab_bot/) | — | 接收Gitlab(雲和託管版本)的通知,並快速響應它們! <sub>`編程`</sub> |
@@ -987,16 +987,16 @@
 
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
-| [Spam Info Bot](https://tgbox.cc/zh-hant/detail/spambot/) ✔️ | 3552萬 | 官方垃圾郵件信息機器人電報. 幫助用戶有限的帳戶恢復完整的功能。 <sub>`免費` `官方` `網絡安全`</sub> |
-| [Premium Bot](https://tgbox.cc/zh-hant/detail/premiumbot/) ✔️ | 819萬 | 這個機器人可以讓你訂閱Telegram Premium或為親人購買訂閱禮物 - 折扣高達40%。 <sub>`官方`</sub> |
-| [BotFather](https://tgbox.cc/zh-hant/detail/botfather/) ✔️ | 777萬 | BotFather是管理所有機器人的一個機器人,使用它來創建新的機器人帳戶並管理現有機器人。 <sub>`免費` `官方` `編程`</sub> |
+| [Spam Info Bot](https://tgbox.cc/zh-hant/detail/spambot/) ✔️ | 3508萬 | 官方垃圾郵件信息機器人電報. 幫助用戶有限的帳戶恢復完整的功能。 <sub>`免費` `官方` `網絡安全`</sub> |
+| [Premium Bot](https://tgbox.cc/zh-hant/detail/premiumbot/) ✔️ | 830萬 | 這個機器人可以讓你訂閱Telegram Premium或為親人購買訂閱禮物 - 折扣高達40%。 <sub>`官方`</sub> |
+| [BotFather](https://tgbox.cc/zh-hant/detail/botfather/) ✔️ | 787萬 | BotFather是管理所有機器人的一個機器人,使用它來創建新的機器人帳戶並管理現有機器人。 <sub>`免費` `官方` `編程`</sub> |
 | [User Info • Get ID • IDbot](https://tgbox.cc/zh-hant/detail/userinfobot/) | 61萬 | 顯示用戶的基本信息 @dostoyno by g.media <sub>`免費`</sub> |
 | [VoteBot](https://tgbox.cc/zh-hant/detail/vote/) | 14萬 | 這個機器人將幫助你創建民意調查,並與朋友分享。 <sub>`免費` `官方`</sub> |
-| [Temp Mail ✉️ Official Bot](https://tgbox.cc/zh-hant/detail/tempmail_org_bot/) | 9.1萬 | 來自傳奇和頂級\#1臨時電子郵件服務的創造者: https://temp-mail.org |
+| [Temp Mail ✉️ Official Bot](https://tgbox.cc/zh-hant/detail/tempmail_org_bot/) | 9.3萬 | 來自傳奇和頂級\#1臨時電子郵件服務的創造者: https://temp-mail.org |
 | [Fake Mail](https://tgbox.cc/zh-hant/detail/fakemailbot/) | 8.5萬 | 創建數百個電子郵件地址,並在不到1秒內收到無限的郵件。 <sub>`免費`</sub> |
 | [IDbot • Userinfo](https://tgbox.cc/zh-hant/detail/id_bot/) | 7.5萬 | 顯示有關用戶的基本信息和實際註冊日期 |
 | [Telegraph](https://tgbox.cc/zh-hant/detail/telegraph/) ✔️ | 7.2萬 | 這個機器人可以幫助您登錄 Telegra.ph,管理您的文章,並獲得頁面視圖統計數據。 <sub>`免費` `官方`</sub> |
-| [Nicegram Hub: Search bot 🔎 Open to get…](https://tgbox.cc/zh-hant/detail/nicehubsearchbot/) | 6.3萬 | 輕鬆找到任何電報頻道! 打開機器人並獲得您的鏈接 ☀️ |
+| [Nicegram Hub: Search bot 🔎 Open to get…](https://tgbox.cc/zh-hant/detail/nicehubsearchbot/) | 6.4萬 | 輕鬆找到任何電報頻道! 打開機器人並獲得您的鏈接 ☀️ |
 | [Previews](https://tgbox.cc/zh-hant/detail/previews/) ✔️ | 6萬 | 使用這個機器人留下關於Telegram的即時查看功能生成的網頁預覽的反饋。 <sub>`官方`</sub> |
 | [Verify Bot](https://tgbox.cc/zh-hant/detail/verifybot/) ✔️ | 5萬 | 這個機器人可以幫助您驗證Telegram頻道,公共組或機器人。 <sub>`官方` `網絡安全`</sub> |
 | [IDBot • Get ID • UserInfo • Узнать ID](https://tgbox.cc/zh-hant/detail/username_to_id_bot/) | 4.7萬 | 機器人獲取用戶、組和頻道ID <sub>`免費`</sub> |
@@ -1021,7 +1021,7 @@
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
 | [ChatGPT \| Nano Banana \| Seedance](https://tgbox.cc/zh-hant/detail/gpt4telegrambot/) | 296萬 | 全在一的AI機器人:ChatGPT,克勞德,雙胞胎,DeepSeek,Midjourney等加入我們: @perplexity <sub>`AI繪畫` `ChatGPT` `大模型`</sub> |
-| [Mira](https://tgbox.cc/zh-hant/detail/mira_ibot/) ✔️ | 87萬 | 個人AI代理將對話轉化為行動. 頻道 @miramedia\_en 支持 @mira\_support\_team <sub>`AI智能體` `大模型`</sub> |
+| [Mira](https://tgbox.cc/zh-hant/detail/mira_ibot/) ✔️ | 88萬 | 個人AI代理將對話轉化為行動. 頻道 @miramedia\_en 支持 @mira\_support\_team <sub>`AI智能體` `大模型`</sub> |
 | [Syntx AI](https://tgbox.cc/zh-hant/detail/syntxaibot/) | 46萬 | TG上最強大的AI:Seedance 2.5,Kling 3.0,VEO 3.1,Claude,GPT,Nano banana 2/Pro 和更多。 <sub>`AI繪畫` `AI視頻` `大模型`</sub> |
 | [Neurogen - Nano Banana, Seedream, Kling…](https://tgbox.cc/zh-hant/detail/alltheliesbot/) | 6.8萬 | 使用 Nano Banana 2/Pro, Veo 3.1, Seedream 4.5, Seedance 2.0, Kling 3, Motion Control 創建和共享內容 <sub>`AI視頻`</sub> |
 | [Satu Digital](https://tgbox.cc/zh-hant/detail/satudigitalbot/) | 6.7萬 | 官方頻道: @satu\_digital 加入我們的官方頻道以獲得每小時重置警報、特殊折扣和系統 <sub>`免費`</sub> |
@@ -1049,13 +1049,13 @@
 | [Tribute](https://tgbox.cc/zh-hant/detail/tribute/) ✔️ | 194萬 | 通過捐贈和訂閱賺錢內容. 新聞: @TributeNewsEN TRBT Limited https://tribute.tg/terms.html <sub>`財經`</sub> |
 | [Post Bot](https://tgbox.cc/zh-hant/detail/postbot/) | 95萬 | ️ 最終的帖子構建器. 模板,內線按鈕,高級情感片,單擊發送到任何聊天! @dostoyno by g.media <sub>`免費`</sub> |
 | [Manybot](https://tgbox.cc/zh-hant/detail/manybot/) | 73萬 | 🔥Manybot允許您創建自己的機器人。發送消息,創建自定義命令和菜單。 |
-| [LikeBot](https://tgbox.cc/zh-hant/detail/like/) | 59萬 | 一個酷的機器人來創建基於情感片的帖子,如按鈕。 |
-| [TelepostBot](https://tgbox.cc/zh-hant/detail/telepostbot/) | 57萬 | 管理面板:app.telepost.me/login 官方博客 - @telepost\_blog 技術支持 @TelepostSupport |
+| [LikeBot](https://tgbox.cc/zh-hant/detail/like/) | 60萬 | 一個酷的機器人來創建基於情感片的帖子,如按鈕。 |
+| [TelepostBot](https://tgbox.cc/zh-hant/detail/telepostbot/) | 56萬 | 管理面板:app.telepost.me/login 官方博客 - @telepost\_blog 技術支持 @TelepostSupport |
 | [Controller Bot](https://tgbox.cc/zh-hant/detail/controllerbot/) | 27萬 | 巨大的bot 為頻道所有者,幫助您創建豐富的帖子,查看統計數據和更多。 |
-| [Channel Actions Bot - Join Approver…](https://tgbox.cc/zh-hant/detail/channelactionsbot/) | 8萬 | 我可以自動批准和拒絕新頻道加入請求! https://channelactions.xditya.me - @BotzHub。 |
+| [Channel Actions Bot - Join Approver…](https://tgbox.cc/zh-hant/detail/channelactionsbot/) | 8.1萬 | 我可以自動批准和拒絕新頻道加入請求! https://channelactions.xditya.me - @BotzHub。 |
 | [DiscussBot](https://tgbox.cc/zh-hant/detail/discussbot/) ✔️ | 3萬 | 讓這個機器人在你的頻道中成為一個管理員,將評論按鈕添加到所有帖子中。 <sub>`免費` `官方`</sub> |
-| [Junction Bot](https://tgbox.cc/zh-hant/detail/junction_bot/) | 2.3萬 | 自動化您的電報流程 消息轉發,加密和更多 junctionbot.io 🏻 @junction\_support\_bot |
-| [React Bot](https://tgbox.cc/zh-hant/detail/reactbot/) | 1.9萬 | 我可以幫助你創建豐富的帖子,在你的渠道中的反應和評論。 |
+| [Junction Bot](https://tgbox.cc/zh-hant/detail/junction_bot/) | 2.4萬 | 自動化您的電報流程 消息轉發,加密和更多 junctionbot.io 🏻 @junction\_support\_bot |
+| [React Bot](https://tgbox.cc/zh-hant/detail/reactbot/) | 2萬 | 我可以幫助你創建豐富的帖子,在你的渠道中的反應和評論。 |
 | [Comments Bot](https://tgbox.cc/zh-hant/detail/commentsbot/) | 1.9萬 | 我可以幫助您創建評論的帖子,將其分享到您的頻道或組。 <sub>`免費`</sub> |
 | [Group Help Payments \| Donations \| GH](https://tgbox.cc/zh-hant/detail/ghdonatebot/) | 1.7萬 | GroupHelp 購買付費功能的官方機器人. @ghelp @GroupHelpBot https://grouphelp.me |
 | [Xpress Post Bot](https://tgbox.cc/zh-hant/detail/xpress_postbot/) | 1.2萬 | 我是頻道管理機器人 用按鈕創建帖子 用於您的多頻道日程安排刪除,格式化等 |
@@ -1070,15 +1070,15 @@
 | --- | ---: | --- |
 | [NSW Torrent Library](https://tgbox.cc/zh-hant/detail/switch_library_bot/) | 17萬 | 我們的所有項目: https://nswtl.info 我們的聊天: https://t.me/NSW\_TorrentLibrary\_2 點擊開始開始 |
 | [File Converter](https://tgbox.cc/zh-hant/detail/newfileconverterbot/) | 6.3萬 | 這個機器人可以輕鬆地將文件從一個格式轉換到另一個格式. 它與圖像,音頻文件和視頻一起工作。 <sub>`網盤` `免費`</sub> |
-| [Voice Remover \| AI Vocal Remover](https://tgbox.cc/zh-hant/detail/voice_remover_bot/) | 3.3萬 | Voice Remover Bot - 任何歌曲中的單獨的聲音和音樂,從錄音中刪除噪音。 <sub>`音樂`</sub> |
+| [Voice Remover \| AI Vocal Remover](https://tgbox.cc/zh-hant/detail/voice_remover_bot/) | 3.4萬 | Voice Remover Bot - 任何歌曲中的單獨的聲音和音樂,從錄音中刪除噪音。 <sub>`音樂`</sub> |
 | [Save Youtube Video Bot](https://tgbox.cc/zh-hant/detail/savevybot/) | 2.7萬 | @savevybot 下載文件/視頻/音頻. Shazam 和搜索音樂. 支持: @pony\_bots <sub>`音樂`</sub> |
 | [Save to PikPak](https://tgbox.cc/zh-hant/detail/pikpak_bot/) | 2.5萬 | 快速且安全地從Telegram收集文件,最多可使用10TB私有云。全面支持熱潮、磁鐵等。 |
-| [iDeploy](https://tgbox.cc/zh-hant/detail/ipadlbot/) | 2.4萬 | 您好! 我們很高興看到您在我們的機器人! 保持在 @ipaDL\_news 上。 購買開發人員證書 - https://ipalinks.ru/buy |
 | [VirusTotal](https://tgbox.cc/zh-hant/detail/virustotal_av_bot/) | 2.3萬 | 給我發一個文件,我會用70多種不同的防病毒來分析它。 |
+| [iDeploy](https://tgbox.cc/zh-hant/detail/ipadlbot/) | 2.3萬 | 您好! 我們很高興看到您在我們的機器人! 保持在 @ipaDL\_news 上。 購買開發人員證書 - https://ipalinks.ru/buy |
 | [Send to Kindle 📚](https://tgbox.cc/zh-hant/detail/send2kindlebot/) | 1.8萬 | 發送給Kindle Bot @GabrielRF http://grf.xyz <sub>`電子書`</sub> |
-| [PDF Bot](https://tgbox.cc/zh-hant/detail/pdfbot/) | 1.5萬 | 一個可以做很多與PDF文件相關的事情的機器人 |
 | [mp3 tools bot](https://tgbox.cc/zh-hant/detail/mp3_tools_bot/) | 1.5萬 | 問題 / 問題: @Torturets |
 | [URL Uploader](https://tgbox.cc/zh-hant/detail/uploadbot/) | 1.5萬 | 快速方式將文件上傳到電報的URL. 允許的最大文件大小 500MB 每日上傳限制 1GB, /upgrade for more <sub>`網盤` `免費`</sub> |
+| [PDF Bot](https://tgbox.cc/zh-hant/detail/pdfbot/) | 1.4萬 | 一個可以做很多與PDF文件相關的事情的機器人 |
 | [Get Public Link Bot](https://tgbox.cc/zh-hant/detail/getpubliclinkbot/) | 1.1萬 | 只需發送我任何文件文件的任何大小我會生成一個外部鏈接. 任何問題閱讀 FAQ 在幫助 <sub>`網盤`</sub> |
 | [My Instants Bot](https://tgbox.cc/zh-hant/detail/myinstantsbot/) | 1.1萬 | 這個機器人搜索聲音在 www.myinstants.com! |
 | [eBook Converter Bot](https://tgbox.cc/zh-hant/detail/ebook_converter_bot/) | — | 免費將電子書轉換為各種格式. 從2022年開始,支持62個輸入格式和31個輸出格式。 <sub>`電子書`</sub> |
@@ -1094,18 +1094,18 @@
 | --- | ---: | --- |
 | [Group Help](https://tgbox.cc/zh-hant/detail/grouphelpbot/) | 267萬 | 這是最完整的機器人,可以幫助您輕鬆安全地管理您的群組! ➡️添加我作為管理員加入您的群組! <sub>`免費`</sub> |
 | [Rose](https://tgbox.cc/zh-hant/detail/missrose_bot/) | 219萬 | 強大的群組調製機器人. 更新: @RoseNews. 獲得自己的: @RoseClone\_bot 7b6dX3nE25xrfNViEKZHL9wVJFcBxQYuWPpmzHUxx… <sub>`免費`</sub> |
-| [阿福](https://tgbox.cc/zh-hant/detail/afoolgroupbot/) | 88萬 | 可視化群組與頻道管理：入群驗證、二維碼防廣告、自動回覆、定時消息、簽到積分與抽獎 幫助頻道 @aFoolGroupHelp \| 討論群 @aFoolGroup… <sub>`免費`</sub> |
+| [阿福](https://tgbox.cc/zh-hant/detail/afoolgroupbot/) | 90萬 | 可視化群組與頻道管理：入群驗證、二維碼防廣告、自動回覆、定時消息、簽到積分與抽獎 幫助頻道 @aFoolGroupHelp \| 討論群 @aFoolGroup… <sub>`免費`</sub> |
 | [nmBot](https://tgbox.cc/zh-hant/detail/nmnmfunbot/) | 78萬 | nmBot通過奇妙的戲劇進行聊天。發送 /lang 切換語言 nmBot 頻道(中文): @nmbotchannel <sub>`免費`</sub> |
 | [ChatKeeperBot](https://tgbox.cc/zh-hant/detail/chatkeeperbot/) | 74萬 | 只做我的工作 ✅ 500,000 多名管理員信任我與他們的團體 |
-| [🤖群管機器人](https://tgbox.cc/zh-hant/detail/hao12bot/) | 69萬 | 🤖讓頻道 & 群組管理更智能！ 📢 幫助頻道： @MyBots 👥 討論群組： @GroupTG 🤖 導航頻道： @LunTan 🎁 抽獎頻道： @TGBot\_lottery |
+| [🤖群管機器人](https://tgbox.cc/zh-hant/detail/hao12bot/) | 67萬 | 🤖讓頻道 & 群組管理更智能！ 📢 幫助頻道： @MyBots 👥 討論群組： @GroupTG 🤖 導航頻道： @LunTan 🎁 抽獎頻道： @TGBot\_lottery |
 | [Combot](https://tgbox.cc/zh-hant/detail/combot/) | 63萬 | 調控、分析、反垃圾郵件和內容管理,用於Telegram組和頻道。 |
 | [MBot](https://tgbox.cc/zh-hant/detail/mbot/) | 40萬 | 🤖讓頻道 & 群組管理更智能！ 📢 公告頻道 » @MyBots 💬 交流反饋 » @GroupTG 📚 教程合集 » @BotGeek |
-| [方丈機器人](https://tgbox.cc/zh-hant/detail/fangzhang_bot/) | 23萬 | 方丈群管理機器人已實現的功能有： 新人進群驗證、新人進群歡迎詞、垃圾信息攔截、自動回覆、定時發送、強制訂閱、消息統計、群成員管理等，歡迎使用。 |
+| [方丈機器人](https://tgbox.cc/zh-hant/detail/fangzhang_bot/) | 24萬 | 方丈群管理機器人已實現的功能有： 新人進群驗證、新人進群歡迎詞、垃圾信息攔截、自動回覆、定時發送、強制訂閱、消息統計、群成員管理等，歡迎使用。 |
 | [Shieldy](https://tgbox.cc/zh-hant/detail/shieldy_bot/) | 22萬 | Shieldy 打擊 Telegram 垃圾郵件. 通過使用,您同意使用條款 bit.ly/4tpqkp4 & 隱私政策 bit.ly/46t9zQ2 <sub>`免費` `開源`</sub> |
-| [MetaCat Bot](https://tgbox.cc/zh-hant/detail/mtzcat_bot/) | 18萬 | MetaCat,CSC上的第一個迷你應用程序。 |
 | [Psst](https://tgbox.cc/zh-hant/detail/psstrobot/) | 18萬 | A smol smol whisper bot \| @GamingKaizoku \| @KaizokuBots |
+| [MetaCat Bot](https://tgbox.cc/zh-hant/detail/mtzcat_bot/) | 18萬 | MetaCat,CSC上的第一個迷你應用程序。 |
 | [KinhRoBot](https://tgbox.cc/zh-hant/detail/kinhrobot/) | 16萬 | ❶毫秒級的響應速度（TG最快的機器人） ②擁有超豐富的群管功能 ❸擁有超多的實用小指令 ④免費無限制的AI對話 ❺採用分佈式微服務架構 ⑥由K8S強力驅動保證高可用… |
-| [Auto Approve Accept User Pending Bot](https://tgbox.cc/zh-hant/detail/acceptuserrobot/) | 15萬 | 廣告 / 廣告: @im\_piro |
+| [Auto Approve Accept User Pending Bot](https://tgbox.cc/zh-hant/detail/acceptuserrobot/) | 16萬 | 廣告 / 廣告: @im\_piro |
 | [SangMata](https://tgbox.cc/zh-hant/detail/sangmata_bot/) | 14萬 | 可以跟蹤名稱和用戶名更改,並在您的組中通知機器人. 現在添加我開始跟蹤。 |
 
 [在 TGbox 查看全部群組管理 →](https://tgbox.cc/zh-hant/bot/group-admin/)
@@ -1117,7 +1117,7 @@
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
 | [Tik Tok Downloader](https://tgbox.cc/zh-hant/detail/downloader_tiktok_bot/) | 319萬 | 管理員: @NikitaBrown 發送鏈接,並獲得視頻沒有水印,快速,高達2GB。 |
-| [SaveOFF \| TikTok Downloader](https://tgbox.cc/zh-hant/detail/saveoffbot/) | 277萬 | 我們的機器人旨在幫助您從任何社交媒體下載視頻和音頻。 <sub>`AI視頻`</sub> |
+| [SaveOFF \| TikTok Downloader](https://tgbox.cc/zh-hant/detail/saveoffbot/) | 274萬 | 我們的機器人旨在幫助您從任何社交媒體下載視頻和音頻。 <sub>`AI視頻`</sub> |
 | [Sounds](https://tgbox.cc/zh-hant/detail/sounds/) | 222萬 | @clips • @sounds • @text • @statuses • @notmeme • @notmemes <sub>`音樂`</sub> |
 | [Sounds](https://tgbox.cc/zh-hant/detail/soundsapp_bot/) | 222萬 | @clips • @sounds • @text • @statuses • @notmeme • @notmemes <sub>`音樂`</sub> |
 | [VK Music Bot](https://tgbox.cc/zh-hant/detail/vkmusic_bot/) | 209萬 | 尋找並獲得任何音樂 <sub>`免費` `音樂`</sub> |
@@ -1129,7 +1129,7 @@
 | [No Watermark TikTok Downloader](https://tgbox.cc/zh-hant/detail/ttgrab_bot/) | 25萬 | 下載TikTok視頻無需水印 支持: 視頻, 圖片, 音頻 新聞: @ttgrab 廣告: @ttgrab\_ads |
 | [Twitter (X) Media Downloader دانلود از…](https://tgbox.cc/zh-hant/detail/twittervid_bot/) | 20萬 | Twitter (X) 媒體下載器 支援 <sub>`免費`</sub> |
 | [Música gratis descargar](https://tgbox.cc/zh-hant/detail/musica503_bot/) | 17萬 |  |
-| [KDMusic bot \| Music Search](https://tgbox.cc/zh-hant/detail/kdmusic_bot/) | 15萬 | 搜索和下載音樂的機器人 ↓ 支持: @kdm\_user 音樂電報頻道: @reline\_music <sub>`音樂`</sub> |
+| [KDMusic bot \| Скачать музыку 🎄](https://tgbox.cc/zh-hant/detail/kdmusic_bot/) | 15萬 | 搜索和下載音樂的機器人 ↓ 支持: @kdm\_user 音樂電報頻道: @reline\_music <sub>`音樂`</sub> |
 | [music editor](https://tgbox.cc/zh-hant/detail/musiceditor_tgbot/) | 13萬 | 音樂標籤編輯器 支持 - @musiceditor\_group <sub>`音樂`</sub> |
 
 [在 TGbox 查看全部影音下載 →](https://tgbox.cc/zh-hant/bot/media/)
@@ -1165,19 +1165,19 @@
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
 | [快搜🔍資源搜索@kuai](https://tgbox.cc/zh-hant/detail/kuai/) | 703萬 | 幫你發現有趣群組、頻道、視頻、音樂、電影、新聞 \| Find cool stuff all in one bot! 機器人： @kuai @kuaia @kuaiaa 頻道：… <sub>`免費`</sub> |
-| [Yandex Image Search](https://tgbox.cc/zh-hant/detail/pic/) | 461萬 | <sub>`免費` `官方`</sub> |
+| [Yandex Image Search](https://tgbox.cc/zh-hant/detail/pic/) | 465萬 | <sub>`免費` `官方`</sub> |
 | [SOSO搜搜](https://tgbox.cc/zh-hant/detail/soso/) | 283萬 | Telegram 中文搜索與群主增長平臺。搜索群組、頻道和內容，管理群聊與頻道，並通過 AI 提升安全、運營與增長效率。 <sub>`免費`</sub> |
-| [🔍 神馬搜索 @smss](https://tgbox.cc/zh-hant/detail/smss/) | 250萬 | 官方頻道：@smss\_pindao 討論交流：@smss\_taolun 🔍 全功能必備搜索機器人 ⚡️ 極速搜索各種有趣資源 <sub>`免費`</sub> |
-| [Foursquare](https://tgbox.cc/zh-hant/detail/foursquare/) | 212萬 | 這個機器人可以幫助你找到附近的餐廳和其他地方,並將他們的地址發送給朋友。 <sub>`免費` `官方`</sub> |
-| [海搜🔍資源搜索@haisou](https://tgbox.cc/zh-hant/detail/haisou/) | 178萬 | 海搜幫助你查找 Telegram 中的公開頻道和群組。 輸入關鍵詞，即可瀏覽相關公開來源。 公告： @haisou1 Find public Telegram channels… <sub>`免費`</sub> |
+| [🔍 神馬搜索 @smss](https://tgbox.cc/zh-hant/detail/smss/) | 221萬 | 官方頻道：@smss\_pindao 討論交流：@smss\_taolun 🔍 全功能必備搜索機器人 ⚡️ 極速搜索各種有趣資源 <sub>`免費`</sub> |
+| [Foursquare](https://tgbox.cc/zh-hant/detail/foursquare/) | 204萬 | 這個機器人可以幫助你找到附近的餐廳和其他地方,並將他們的地址發送給朋友。 <sub>`免費` `官方`</sub> |
+| [海搜🔍資源搜索@haisou](https://tgbox.cc/zh-hant/detail/haisou/) | 182萬 | 海搜幫助你查找 Telegram 中的公開頻道和群組。 輸入關鍵詞，即可瀏覽相關公開來源。 公告： @haisou1 Find public Telegram channels… <sub>`免費`</sub> |
 | [新必搜 xbso 🔍 中文搜索](https://tgbox.cc/zh-hant/detail/xbso1/) | 116萬 | 新必搜 @xbso 是一個智能搜索機器人。 向我發送關鍵詞，幫你找到有趣的內容。 官方頻道： @xbso9 公告頻道： @xinbisou |
 | [極搜🔍中文搜索@JISO](https://tgbox.cc/zh-hant/detail/jiso/) | 115萬 | 極搜JISO幫你找到有趣的群、頻道、視頻、音樂、電影、新聞。 ✅ 永久4位數用戶名 @JiSo ，其它均為假冒。 <sub>`免費`</sub> |
 | [Super 🔍](https://tgbox.cc/zh-hant/detail/super/) | 98萬 | 搜索群組、頻道、視頻 與 Mini App Bot，發現 Telegram 中值得探索的一切。 <sub>`免費`</sub> |
-| [🔍超級索引 @CJSY](https://tgbox.cc/zh-hant/detail/cjsy/) | 84萬 | 🔎 超級索引 @CJSY 超強引擎，極速搜索，索見本源，引領全網！ 發送關鍵詞，搜索頻道、群組、Bot、視頻、圖片、資源等。🚀 搜你所需，發現更多；助力社群增長。 官方頻道… <sub>`免費`</sub> |
+| [🔍超級索引 @CJSY](https://tgbox.cc/zh-hant/detail/cjsy/) | 87萬 | 🔎 超級索引 @CJSY 超強引擎，極速搜索，索見本源，引領全網！ 發送關鍵詞，搜索頻道、群組、Bot、視頻、圖片、資源等。🚀 搜你所需，發現更多；助力社群增長。 官方頻道… <sub>`免費`</sub> |
 | [中文索引](https://tgbox.cc/zh-hant/detail/teletop123bot/) | 42萬 | 幫助您找到感興趣的群組、頻道和機器人！ 歡迎將 @TeleTop123bot 添加到您的群組。 客服號 @TeleTop678Bot 備用聯繫 @TeleTop678 |
 | [Searchee Bot](https://tgbox.cc/zh-hant/detail/searcheebot/) | 24萬 | 你的指南在世界的電報頻道. 查找任何頻道在電報. 廣告: @tgstat\_support\_agent TGStat.com <sub>`免費`</sub> |
 | [Video Search for YouTube](https://tgbox.cc/zh-hant/detail/vid/) | 23萬 | 這個機器人可以幫助你找到和分享YouTube視頻. 通過使用這個機器人,你同意YouTube的服務條款。 <sub>`免費` `官方`</sub> |
-| [新必搜🔍@xbso](https://tgbox.cc/zh-hant/detail/xbso/) | 17萬 | 新必搜 @xbso 是一個智能搜索機器人。 向我發送關鍵詞，幫你找到有趣的內容。 官方頻道： @xbso9 公告頻道： @xinbisou |
+| [新必搜🔍@xbso](https://tgbox.cc/zh-hant/detail/xbso/) | 16萬 | 新必搜 @xbso 是一個智能搜索機器人。 向我發送關鍵詞，幫你找到有趣的內容。 官方頻道： @xbso9 公告頻道： @xinbisou |
 | [速搜](https://tgbox.cc/zh-hant/detail/toncnbot/) | 16萬 | Telegram中文社區索引機器人，幫助您找到感興趣的群組、頻道和機器人！ |
 
 [在 TGbox 查看全部搜索 →](https://tgbox.cc/zh-hant/bot/search/)
@@ -1190,13 +1190,13 @@
 | --- | ---: | --- |
 | [QuotLy](https://tgbox.cc/zh-hant/detail/quotlybot/) | 69萬 | 要做到這一點,請寫作響應消息 /q 支持: @ly\_oBot <sub>`表情包`</sub> |
 | [Stickers Bot](https://tgbox.cc/zh-hant/detail/stickers/) ✔️ | 67萬 | 創建Telegram貼紙,並通過這個機器人獲得您的貼紙的使用統計數據。 <sub>`免費` `表情包` `官方`</sub> |
-| [fStik — Stickers & Emoji](https://tgbox.cc/zh-hant/detail/fstikbot/) | 55萬 | 從照片,視頻,GIF創建貼紙和情感片.貼紙目錄和搜索。 |
+| [fStik — Stickers & Emoji](https://tgbox.cc/zh-hant/detail/fstikbot/) | 56萬 | 從照片,視頻,GIF創建貼紙和情感片.貼紙目錄和搜索。 |
 | [Sticker Downloader](https://tgbox.cc/zh-hant/detail/stickerdownloadbot/) | 3.4萬 | 下載 jpg、png 和 Webp 格式的任何電報貼紙,或整個貼紙包以 zip 形式。 <sub>`免費`</sub> |
 | [EmojiTitleBot \| Text from Emojis](https://tgbox.cc/zh-hant/detail/emojititlebot/) | 2.7萬 |  |
 | [Telegram Stickers to WhatsApp Transfer](https://tgbox.cc/zh-hant/detail/tgtowabot/) | 2.5萬 | 我可以將Telegram貼紙轉移到WhatsApp |
-| [Literally Me](https://tgbox.cc/zh-hant/detail/literalmebot/) | 1.7萬 | 發送一張照片 - 得到貼紙與你的臉在他們 頻道: @literal\_ly 支持: @literallyme\_support |
 | [Reaction & Comments](https://tgbox.cc/zh-hant/detail/reacombot/) | 1.7萬 | 我會添加對你的帖子在頻道上的反應,以及原生評論支持: @ly\_OBot Dev 博客: @LyBlog |
-| [Video to Gif Converter](https://tgbox.cc/zh-hant/detail/videotogifconverterbot/) | 1.5萬 | 這個機器人可以讓你把你的視頻轉換成GIF和更多! 聯繫我們: @VideoToGifConverterSupport |
+| [Literally Me](https://tgbox.cc/zh-hant/detail/literalmebot/) | 1.7萬 | 發送一張照片 - 得到貼紙與你的臉在他們 頻道: @literal\_ly 支持: @literallyme\_support |
+| [Video to Gif Converter](https://tgbox.cc/zh-hant/detail/videotogifconverterbot/) | 1.4萬 | 這個機器人可以讓你把你的視頻轉換成GIF和更多! 聯繫我們: @VideoToGifConverterSupport |
 | [Stickers Bot](https://tgbox.cc/zh-hant/detail/sticbot/) | 1.4萬 | 這個機器人可以幫助您創建貼紙包。新聞和支持: @BotBase |
 | [Modero](https://tgbox.cc/zh-hant/detail/easymoderbot/) | 1.2萬 | 最簡單和最有用的機器人與自定義情感符號調控聊天和論壇電報。 |
 | [QuotLy ★](https://tgbox.cc/zh-hant/detail/bakaquote_bot/) | 1.1萬 | 我可以從組中的消息創建貼紙引用。作者聯繫: @arisudesu\_contact\_bot |
@@ -1212,7 +1212,7 @@
 
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
-| [LuckyStar · Giveaway Bot](https://tgbox.cc/zh-hant/detail/myluckystar8_bot/) | 4.7萬 | 電報禮品,紅包和組工具 · @LuckyStar9988 · @MyLuckyStar6 · luckystargift.com |
+| [LuckyStar · Bot](https://tgbox.cc/zh-hant/detail/myluckystar8_bot/) | 4.7萬 | 電報禮品,紅包和組工具 · @LuckyStar9988 · @MyLuckyStar6 · luckystargift.com |
 | [Sub&Invite](https://tgbox.cc/zh-hant/detail/subinvitebot/) | 2萬 | 創建邀請和任務的比賽! 🇷🇺 @subinvite\_ru @subinvite\_en subinvitebot@gmail.com |
 | [LuckyDrawMaster](https://tgbox.cc/zh-hant/detail/luckydrawmasterbot/) | 1.2萬 | 免費,公平和有趣的繪圖工具 快速提高您的頻道和群組增長 |
 | [Telegram 抽獎助手](https://tgbox.cc/zh-hant/detail/cnlottery_bot/) | — | 方便好用、公平公正的 Telegram 群組抽獎工具。 抽獎活動導航 @Lottery\_home 抽獎活動索引 @cnLottery\_123 抽獎活動群組… <sub>`免費` `羊毛福利`</sub> |
@@ -1258,8 +1258,8 @@
 
 | 名稱 | 月活 | 簡介 |
 | --- | ---: | --- |
-| [Telemetrio](https://tgbox.cc/zh-hant/detail/telemetr_io_bot/) | 18萬 | 該機器人創建了一張新年賀卡,包含2023年的Telegram頻道統計數據,並授權您在Telemetr.io上。 |
-| [TGStat Bot](https://tgbox.cc/zh-hant/detail/tgstat_bot/) | 8.1萬 | 發送任何電報頻道的統計數據,聊天,出版物。 |
+| [Telemetrio](https://tgbox.cc/zh-hant/detail/telemetr_io_bot/) | 17萬 | 該機器人創建了一張新年賀卡,包含2023年的Telegram頻道統計數據,並授權您在Telemetr.io上。 |
+| [TGStat Bot](https://tgbox.cc/zh-hant/detail/tgstat_bot/) | 8.9萬 | 發送任何電報頻道的統計數據,聊天,出版物。 |
 | [AlphaForge 🌌 \| AI Quant](https://tgbox.cc/zh-hant/detail/alphaforgeai_bot/) | — | <sub>`AI智能體` `財經` `免費`</sub> |
 | [Channel Stats](https://tgbox.cc/zh-hant/detail/channelstatsbot/) | — |  |
 | [ChartX Signals](https://tgbox.cc/zh-hant/detail/chartx_signals_bot/) | — | 免費加密貨幣,外匯,黃金和石油信號 RSI · MACD · 新聞 · 警告 — 100% 免費 <sub>`財經`</sub> |
@@ -1282,7 +1282,7 @@
 | [Trojan on Solana](https://tgbox.cc/zh-hant/detail/solana_trojanbot/) ✔️ | 9.4萬 | 最快和最先進的連鎖交易機器人,旨在讓您完全控制。 <sub>`量化交易` `Solana`</sub> |
 | [Blum Trading Bot](https://tgbox.cc/zh-hant/detail/blumcryptotradingbot/) | 2.7萬 | Blum 交易機器人,布魯姆生態系統的一部分,用於閃電快速的鏈上交易 / 切割 memecoins 和新代幣 <sub>`交易所` `官方` `鏈上數據`</sub> |
 | [pepeboost\_sol\_bot](https://tgbox.cc/zh-hant/detail/pepeboost_sol_bot/) | 2萬 | 💰 退款高達30%,與複印交易,自動出售和限制訂單支持 跟隨我們: x.com/PepeBoost888 <sub>`量化交易` `Solana`</sub> |
-| [Maestro Pro](https://tgbox.cc/zh-hant/detail/maestrosniperbot/) | 1.8萬 | 支持 @MaestroSupport CMO @MaestroMarketer Outreaches @Kimo\_Maestro 跟隨我們! x.com/MaestroBots <sub>`量化交易`</sub> |
+| [Maestro Pro](https://tgbox.cc/zh-hant/detail/maestrosniperbot/) | 1.9萬 | 支持 @MaestroSupport CMO @MaestroMarketer Outreaches @Kimo\_Maestro 跟隨我們! x.com/MaestroBots <sub>`量化交易`</sub> |
 | [BONKbot](https://tgbox.cc/zh-hant/detail/bonkbot_bot/) | 1.3萬 | BONKbot 是您在 Solana 上交易的最快、最簡單的方式,無需妥協。 <sub>`量化交易` `Solana`</sub> |
 | [TAPNOR加密貨幣量化交易📶bot](https://tgbox.cc/zh-hant/detail/jasonbtccryptobot/) | 1.2萬 | 🔥TAPNOR QUANT 加密貨幣量化機器人，精準合約現貨策略發佈，量化信號。 點進來，幫你抓住行情，馬上賺錢盈利。🔥 <sub>`空投` `交易所` `鏈上數據`</sub> |
 | [Banana Gun Sniper Bot](https://tgbox.cc/zh-hant/detail/bananagunsniper_bot/) | — | https://bananagun.io https://docs.bananagun.io https://bananagun.io/電報… <sub>`量化交易`</sub> |
