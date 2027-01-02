@@ -4,38 +4,38 @@
 
 # Awesome Telegram [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated, auto-updated list of 658 public Telegram channels, groups and bots — with live member counts, recent posts and categories on [TGbox](https://tgbox.cc/en).
+A curated, auto-updated list of 660 public Telegram channels, groups and bots — with live member counts, recent posts and categories on [TGbox](https://tgbox.cc/en).
 
 [🌐 Website](https://tgbox.cc/en) · [📮 Submit yours](https://t.me/tgboxccbot?start=submit) · [🤝 Exchange links](https://t.me/tgboxccbot?start=links) · **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-[![Entries](https://img.shields.io/badge/Channels%20%2B%20Groups%20%2B%20Bots-1326-2AABEE?logo=telegram&logoColor=white)](https://tgbox.cc/en/)
-[![Updated](https://img.shields.io/badge/updated-2027--01--01-brightgreen)](https://github.com/TGrpg/awesome-telegram/actions/workflows/update.yml)
+[![Entries](https://img.shields.io/badge/Channels%20%2B%20Groups%20%2B%20Bots-1331-2AABEE?logo=telegram&logoColor=white)](https://tgbox.cc/en/)
+[![Updated](https://img.shields.io/badge/updated-2027--01--02-brightgreen)](https://github.com/TGrpg/awesome-telegram/actions/workflows/update.yml)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
 
 </div>
 
 > Every name below opens its page on **TGbox**, a free Telegram directory: subscriber counts and growth, recent posts, creation date, activity and similar channels, in English, Simplified and Traditional Chinese. It shows the largest entries of each category, regenerated every day so dead or banned entries drop out on their own; the full directory is on [TGbox](https://tgbox.cc/en).
 
-**446** channels · **248** groups · **632** bots · updated 2027-01-01
+**448** channels · **248** groups · **635** bots · updated 2027-01-02
 
 ## Contents
 
 - [🔥 Most popular](#popular)
 - [🆕 Recently added](#newest)
-- [Channels](#channel) (241)
+- [Channels](#channel) (243)
   - [Deals](#channel-deals) (17)
   - [Crypto & Web3](#channel-crypto) (16)
+  - [Software](#channel-software) (16)
   - [AI](#channel-ai) (15)
   - [Blogs](#channel-blog) (15)
   - [Fun](#channel-fun) (15)
   - [News](#channel-news) (15)
   - [Resources](#channel-resources) (15)
-  - [Software](#channel-software) (15)
   - [Development](#channel-tech) (15)
   - [VPN & Proxy](#channel-vpn) (15)
   - [Wallpapers & Images](#channel-wallpaper) (15)
+  - [Video & Music](#channel-video) (13)
   - [Games](#channel-games) (12)
-  - [Video & Music](#channel-video) (12)
   - [Books & Comics](#channel-books) (9)
   - [Life & Living](#channel-life) (9)
   - [Learning](#channel-learning) (8)
@@ -61,22 +61,22 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
   - [Jobs & Careers](#group-jobs) (4)
   - [Other](#group-other) (2)
 - [Bots](#bot) (244)
-  - [Crypto & Wallets](#bot-crypto) (16)
-  - [Games & Fun](#bot-games) (16)
+  - [Channel Tools](#bot-channel-tools) (16)
   - [Productivity](#bot-productivity) (16)
-  - [Utilities](#bot-tools) (16)
   - [AI Assistants](#bot-ai) (15)
-  - [Channel Tools](#bot-channel-tools) (15)
+  - [Crypto & Wallets](#bot-crypto) (15)
   - [Files & Storage](#bot-files) (15)
+  - [Games & Fun](#bot-games) (15)
+  - [Giveaways](#bot-giveaway) (15)
   - [Group Admin](#bot-group-admin) (15)
   - [Media Download](#bot-media) (15)
   - [RSS & Feeds](#bot-rss) (15)
   - [Search](#bot-search) (15)
   - [Stickers & Emoji](#bot-stickers) (15)
-  - [Giveaways](#bot-giveaway) (14)
+  - [Utilities](#bot-tools) (15)
   - [Messaging](#bot-messaging) (14)
   - [Analytics](#bot-analytics) (12)
-  - [Trading Bots](#bot-trading) (11)
+  - [Trading Bots](#bot-trading) (12)
   - [Translation](#bot-translate) (9)
 - [How this list works](#how)
 - [Add or report an entry](#contribute)
@@ -92,7 +92,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Telegram Tips](https://tgbox.cc/en/detail/telegramtips/) ✔️ | channel · Software | 10.4M | Telegram stands for freedom and privacy and has many easy… |
 | [Pavel Durov](https://tgbox.cc/en/detail/durov/) ✔️ | channel · Blogs | 9.6M | Founder/CEO/Owner of Telegram. Founder of TON/Gram.… |
 | [Telegram News](https://tgbox.cc/en/detail/telegram/) ✔️ | channel · News | 8.9M | The official Telegram on Telegram. Much recursion. Very… |
-| [Premium Bot](https://tgbox.cc/en/detail/premiumbot/) ✔️ | bot · Utilities | 8.3M | This bot lets you subscribe to Telegram Premium or buy… |
+| [Premium Bot](https://tgbox.cc/en/detail/premiumbot/) ✔️ | bot · Utilities | 8.6M | This bot lets you subscribe to Telegram Premium or buy… |
 | [BotFather](https://tgbox.cc/en/detail/botfather/) ✔️ | bot · Utilities | 7.9M | BotFather is the one bot to rule them all. Use it to create… |
 | [Notcoin Community](https://tgbox.cc/en/detail/notcoin/) ✔️ | channel · Crypto & Web3 | 7.2M | notcoin.org |
 | [快搜🔍资源搜索@kuai](https://tgbox.cc/en/detail/kuai/) | bot · Search | 7M | Find cool stuff all in one bot! Robot: @kuai @kuaiaa… |
@@ -105,16 +105,16 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Category | Listed | About |
 | --- | --- | ---: | --- |
+| [TeleGiveaways \| TG Premium & Stars…](https://tgbox.cc/en/detail/telegiveawaysappbot/) | bot · Giveaways | 2027-01-01 | 🎁 Discover Telegram Premium & Stars giveaways. Your next… |
+| [舍利子定制机器人](https://tgbox.cc/en/detail/shelizibot/) | channel · Software | 2027-01-01 | Technology is mission, follow robot custom development :… |
+| [GramFI Polymarket Bot](https://tgbox.cc/en/detail/gramfi_polymarket_bot/) | bot · Trading Bots | 2027-01-01 | Copy Polymarket's best traders in Telegram. Start with $100… |
+| [SMRemix Exchange \| تبادل موزیک](https://tgbox.cc/en/detail/smremixexchangebot/) | bot · Channel Tools | 2027-01-01 | 🤖 Muse AI، ایجنت رسمی محمد جواد احمدی \| 🎧 تبادل:… |
+| [💥💥DJ Solar music💥💥](https://tgbox.cc/en/detail/salarnaserydjsolar/) | channel · Video & Music | 2027-01-01 | Instagram: @salar\_nasery\_music |
 | [Магазин женской одежды ❤️ Дропшиппинг…](https://tgbox.cc/en/detail/magazinodezhdy/) | channel · Deals | 2026-12-25 | Заказ: @magazinodegdy Украина и Европа ✅ En:… |
 | [Зацени! 📦 Распаковки • Обзоры • Тест…](https://tgbox.cc/en/detail/zacenil/) | channel · Deals | 2026-12-25 | 🔎 Детальные обзоры техники, одежды, гаджетов и мелочей для… |
 | [ChartX Signals](https://tgbox.cc/en/detail/chartx_signals_bot/) | bot · Analytics | 2026-12-25 | Free crypto, forex, gold & oil signals 📊 RSI · MACD · News… |
 | [CRYPTO PROOF](https://tgbox.cc/en/detail/crypto_proof_1/) | channel · Crypto & Web3 | 2026-12-20 | Crypto trader since 7 years ago Real signals. Real results.… |
 | [VoxDone — Voice Note to Reply](https://tgbox.cc/en/detail/voxdonebot/) | bot · Productivity | 2026-12-15 | Voice note to transcript, key requests, deadlines and an… |
-| [OTP Store · виртуальные номера](https://tgbox.cc/en/detail/digitstorehq_bot/) | bot · Utilities | 2026-12-15 | Виртуальные номера для регистраций. 805 сервисов, 13 309… |
-| [Kabal \| Solana Wallet Tracker](https://tgbox.cc/en/detail/kabalmarketsbot/) | bot · Crypto & Wallets | 2026-12-13 | Track 20 Solana wallets free. Live alerts when the wallets… |
-| [FARM CLICKER](https://tgbox.cc/en/detail/clicker_farm_bot/) | bot · Games & Fun | 2026-12-12 | Idle farm game you play inside Telegram 🌾 Animals, fields,… |
-| [FARM CLICKER](https://tgbox.cc/en/detail/clicker_farm/) | group · Games | 2026-12-12 | 🌾 Farm Clicker: BUDAI — idle farm game on Telegram. Grow… |
-| [FARM CLICKER CHANNEL](https://tgbox.cc/en/detail/clickerfarm/) | channel · Games | 2026-12-12 | Farm Clicker Game Channel PLAY: https://t.me/clicker\_farm\_bo… |
 
 <a id="channel"></a>
 
@@ -167,7 +167,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [CoinMarketCap Announcements](https://tgbox.cc/en/detail/coinmarketcapannouncements/) ✔️ | 228.6K | Official CMC Telegram Channel: Updates, News, and Events! Build with CMC (API, AI,… |
 | [Wu Blockchain News](https://tgbox.cc/en/detail/wublockchainenglish/) | 198.1K | WuBlockchain’s only official Telegram account Colin Wu, Reporter Important Crypto News… <sub>`Finance`</sub> |
 | [TON Status](https://tgbox.cc/en/detail/tonstatus/) ✔️ | 146.2K | Technical notifications and up-to-date requests for action for TON validators, developers… <sub>`TON`</sub> |
-| [ȺɌŦĦUɌ'$ 𝖔𝖋𝖋𝖎𝖈𝖎𝖆𝖑 𝖚𝖕𝕯𝖆𝖙𝖊𝖘 W∆♏️ov£ment…](https://tgbox.cc/en/detail/monetaryofficial67/) | 130K | Owner/Advert--- @ArthursOfficial Trader📊 influencer Articles vs Incredible 🔗 Insights for… <sub>`Airdrops` `Finance` `Free`</sub> |
+| [ȺɌŦĦUɌ'$ 𝖔𝖋𝖋𝖎𝖈𝖎𝖆𝖑 𝖚𝖕𝕯𝖆𝖙𝖊𝖘](https://tgbox.cc/en/detail/monetaryofficial67/) | 108.8K | Owner/Advert--- @ArthursOfficial Trader📊 influencer Articles vs Incredible 🔗 Insights for… <sub>`Airdrops` `Finance` `Free`</sub> |
 | [方程式新闻 EquationNews](https://tgbox.cc/en/detail/bwenews/) | 73.4K | Real-time crypto intelligence, engineered for speed. Built for traders. 🔗… |
 | [欧易OKX公告](https://tgbox.cc/en/detail/okxannouncements_cn/) ✔️ | 44.5K | Please note that certain product services or promotional activities are not applicable to… <sub>`Exchanges` `Official`</sub> |
 | [Glassnode](https://tgbox.cc/en/detail/glassnode/) | 43.9K | Institutional Data and Market Intelligence for Digital Assets. https://studio.glassnode.co… <sub>`On-chain Data` `Quant Trading`</sub> |
@@ -187,6 +187,39 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 [All crypto & web3 on TGbox →](https://tgbox.cc/en/channel/crypto/)
 
+<a id="channel-software"></a>
+
+### Software
+
+| Name | Subscribers | About |
+| --- | ---: | --- |
+| [Telegram Tips](https://tgbox.cc/en/detail/telegramtips/) ✔️ | 10.4M | Telegram stands for freedom and privacy and has many easy to use features. <sub>`Free` `Official`</sub> |
+| [Telegram Premium](https://tgbox.cc/en/detail/premium/) ✔️ | 6.1M | Telegram Premium – a subscription that unlocks dozens of exclusive features. <sub>`Official`</sub> |
+| [نصائح تيليجرام](https://tgbox.cc/en/detail/telegramtipsar/) ✔️ | 1.5M | يرمز تيليجرام إلى الحريّة والخصوصيّة ويحوي العديد من المزايا سهلة الاستخدام. <sub>`Free` `Official`</sub> |
+| [Tips de Telegram](https://tgbox.cc/en/detail/telegramtipses/) ✔️ | 1.4M | Telegram es sinónimo de libertad y privacidad y tiene muchas funciones fáciles de usar. <sub>`Free` `Official`</sub> |
+| [Dicas do Telegram](https://tgbox.cc/en/detail/telegramtipsbr/) ✔️ | 647.5K | Telegram é sinônimo de liberdade e privacidade, e tem várias funcionalidades fáceis de… <sub>`Free` `Official`</sub> |
+| [Astuces Telegram](https://tgbox.cc/en/detail/telegramtipsfr/) ✔️ | 631.4K | Telegram est synonyme de liberté, de respect de la vie privée et offre de nombreuses… <sub>`Free` `Official`</sub> |
+| [قابلیت‌های تلگرام](https://tgbox.cc/en/detail/telegramtipsfa/) ✔️ | 624.5K | تلگرام متکی بر آزادی و حریم خصوصی بوده و ویژگی‌های کاربر پسند و متنوع بسیاری دارد. <sub>`Free` `Official`</sub> |
+| [AyuGram Releases](https://tgbox.cc/en/detail/ayugramreleases/) | 440K | Official AyuGram builds channel for all platforms. @ayugram, @ayugramchat, @ayugramfaq <sub>`Open Source`</sub> |
+| [Tips Telegram](https://tgbox.cc/en/detail/telegramtipsid/) ✔️ | 409.3K | Telegram adalah sebuah ide tentang kebebasan dan privasi, memiliki banyak fitur yang… <sub>`Free` `Official`</sub> |
+| [Telegram APKs for Android](https://tgbox.cc/en/detail/tandroidapk/) ✔️ | 264.8K | Official channel for Telegram Android APKs. You can also download them here:… <sub>`Android` `Free` `Official`</sub> |
+| [Telegram İpuçları](https://tgbox.cc/en/detail/telegramtipstr/) ✔️ | 217.9K | Telegram; özgürlük ve gizlilik anlamına gelir ve kullanımı kolay birçok özelliğe sahiptir. <sub>`Free` `Official`</sub> |
+| [Suggerimenti di Telegram](https://tgbox.cc/en/detail/telegramtipsit/) ✔️ | 179.9K | Telegram è sinonimo di libertà e privacy e ha molte funzionalità facili da usare. <sub>`Free` `Official`</sub> |
+| [exteraGram](https://tgbox.cc/en/detail/exteragram/) | 127.8K | Website: exteraGram.app APKs: @exteraReleases Beta: @exteraGramCI FAQ: @exteraFAQ Forum:… <sub>`Android`</sub> |
+| [Widget🏂软件工具资源分享](https://tgbox.cc/en/detail/widgetchannel/) | 115K | Contact/Advertising cooperation @WidgetPlusBot Recently someone pretended to be… <sub>`Free`</sub> |
+| [ReVanced](https://tgbox.cc/en/detail/app_revanced/) | 113.4K | Continuing the legacy of Vanced at https://revanced.app ReVanced topics:… <sub>`Android` `Free` `Open Source`</sub> |
+
+<details>
+<summary>Show 1 more</summary>
+
+| Name | Subscribers | About |
+| --- | ---: | --- |
+| [舍利子定制机器人](https://tgbox.cc/en/detail/shelizibot/) | 955 | Technology is mission, follow robot custom development : @baobgf\_bot <sub>`Android` `iOS` `Official`</sub> |
+
+</details>
+
+[All software on TGbox →](https://tgbox.cc/en/channel/software/)
+
 <a id="channel-ai"></a>
 
 ### AI
@@ -194,8 +227,8 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | Name | Subscribers | About |
 | --- | ---: | --- |
 | [Cocoon](https://tgbox.cc/en/detail/cocoon/) ✔️ | 167.2K | <sub>`LLMs` `Official`</sub> |
-| [Techno-Tricksters](https://tgbox.cc/en/detail/technotricksters/) | 49.2K | Innovations 🚀, AI 🤖 & Rock'n'Roll 🎸 For collaboration, ping @techno\_trickster 🤝 <sub>`AI Agents` `LLMs`</sub> |
-| [AI探索指南](https://tgbox.cc/en/detail/aigc1024/) | 38.1K | About AIGC Artificial Intelligence, Thinking, Knowledge Expansion, Capacity Enhancement,… <sub>`ChatGPT`</sub> |
+| [Techno-Tricksters](https://tgbox.cc/en/detail/technotricksters/) | 49.3K | Innovations 🚀, AI 🤖 & Rock'n'Roll 🎸 For collaboration, ping @techno\_trickster 🤝 <sub>`AI Agents` `LLMs`</sub> |
+| [AI探索指南](https://tgbox.cc/en/detail/aigc1024/) | 38.2K | About AIGC Artificial Intelligence, Thinking, Knowledge Expansion, Capacity Enhancement,… <sub>`ChatGPT`</sub> |
 | [Data Science by ODS.ai 🦜](https://tgbox.cc/en/detail/opendatascience/) | 37.6K | First Telegram Data Science channel. Covering all technical and popular staff about… <sub>`LLMs`</sub> |
 | [AI中文社区](https://tgbox.cc/en/detail/lpttech/) | 35.5K | AI year, human decade ️ Post @FreonLiquid Channel https://t.me/LptTech Discord… <sub>`LLMs`</sub> |
 | [Ppure store updates](https://tgbox.cc/en/detail/ppurestore/) | 32.5K | <sub>`AI Agents` `Free`</sub> |
@@ -266,9 +299,9 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | Name | Subscribers | About |
 | --- | ---: | --- |
 | [Telegram News](https://tgbox.cc/en/detail/telegram/) ✔️ | 8.9M | The official Telegram on Telegram. Much recursion. Very Telegram. Wow. <sub>`Official`</sub> |
-| [在花🎗️科技圈🎄](https://tgbox.cc/en/detail/zaihuapd/) | 295.5K | Share technology, AI, digital, Internet and cutting-edge information to share insights… <sub>`Daily Digest`</sub> |
+| [在花🎗️科技圈🎄](https://tgbox.cc/en/detail/zaihuanews/) | 295.6K | Share technology, AI, digital, Internet and cutting-edge information to share insights… <sub>`Daily Digest`</sub> |
+| [在花🎗️科技圈🎄](https://tgbox.cc/en/detail/zaihuapd/) | 295.6K | Share technology, AI, digital, Internet and cutting-edge information to share insights… <sub>`Daily Digest`</sub> |
 | [在花🎗️科技圈🎄](https://tgbox.cc/en/detail/testflightcn/) | 295.4K | Share technology, AI, digital, Internet and cutting-edge information to share insights… <sub>`Daily Digest` `Gadgets`</sub> |
-| [在花🎗️科技圈🎄](https://tgbox.cc/en/detail/zaihuanews/) | 295K | Share technology, AI, digital, Internet and cutting-edge information to share insights… <sub>`Daily Digest`</sub> |
 | [风向旗参考快讯](https://tgbox.cc/en/detail/xhqcankao/) | 170.7K | You can find out more about this blog and find out more about this blog and find out more… <sub>`Gadgets` `Hosting & VPS`</sub> |
 | [竹新社](https://tgbox.cc/en/detail/tnews365/) | 168.2K | 7×24 compiles instant news reports from domestic and foreign media on a regular basis.… <sub>`Daily Digest`</sub> |
 | [Noticias de Telegram](https://tgbox.cc/en/detail/telegrames/) ✔️ | 144.8K | Canal oficial de noticias de Telegram en español. <sub>`Official`</sub> |
@@ -300,36 +333,12 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [LIHAI 分享](https://tgbox.cc/en/detail/lihaiba/) | 39.5K | A shared channel, in the channel first look at the top, from time to time unquantitative… |
 | [优质信息收藏夹](https://tgbox.cc/en/detail/chunse1024/) | 29.5K | Share high-quality content/information/software/plugins/websites, etc. Share fun and… |
 | [Zapro Notice](https://tgbox.cc/en/detail/zaproshare/) | 28.4K | Daily Selection: Utilities for 4K Video Screenshot Screenshot Efficiency Tools for… <sub>`Free`</sub> |
-| [好软分享·资源频道](https://tgbox.cc/en/detail/haoruanfenxiangresources/) | 24.9K | Main channel: @haoruanfenxiang Share: @haoruanfenxianglist Share:… <sub>`Free`</sub> |
+| [好软分享·资源频道](https://tgbox.cc/en/detail/haoruanfenxiangresources/) | 25K | Main channel: @haoruanfenxiang Share: @haoruanfenxianglist Share:… <sub>`Free`</sub> |
 | [Odyssey+](https://tgbox.cc/en/detail/odysseyplus/) | 24.5K | Eating guide:https://odysseyplus.notion.site Resource push:t.me/odysseyfeed Channel… |
-| [书墨资源](https://tgbox.cc/en/detail/shumozy/) | 21.9K | Inkscape resources, learning materials, various software, life encyclopedia, taste of the… |
+| [书墨资源](https://tgbox.cc/en/detail/shumozy/) | 22K | Inkscape resources, learning materials, various software, life encyclopedia, taste of the… |
 | [优质「资源」收藏夹](https://tgbox.cc/en/detail/meiriyishu/) | 16.1K | Collect high-quality material to help you access high-quality resources. Resource… |
 
 [All resources on TGbox →](https://tgbox.cc/en/channel/resources/)
-
-<a id="channel-software"></a>
-
-### Software
-
-| Name | Subscribers | About |
-| --- | ---: | --- |
-| [Telegram Tips](https://tgbox.cc/en/detail/telegramtips/) ✔️ | 10.4M | Telegram stands for freedom and privacy and has many easy to use features. <sub>`Free` `Official`</sub> |
-| [Telegram Premium](https://tgbox.cc/en/detail/premium/) ✔️ | 6.1M | Telegram Premium – a subscription that unlocks dozens of exclusive features. <sub>`Official`</sub> |
-| [نصائح تيليجرام](https://tgbox.cc/en/detail/telegramtipsar/) ✔️ | 1.5M | يرمز تيليجرام إلى الحريّة والخصوصيّة ويحوي العديد من المزايا سهلة الاستخدام. <sub>`Free` `Official`</sub> |
-| [Tips de Telegram](https://tgbox.cc/en/detail/telegramtipses/) ✔️ | 1.4M | Telegram es sinónimo de libertad y privacidad y tiene muchas funciones fáciles de usar. <sub>`Free` `Official`</sub> |
-| [Dicas do Telegram](https://tgbox.cc/en/detail/telegramtipsbr/) ✔️ | 647.5K | Telegram é sinônimo de liberdade e privacidade, e tem várias funcionalidades fáceis de… <sub>`Free` `Official`</sub> |
-| [Astuces Telegram](https://tgbox.cc/en/detail/telegramtipsfr/) ✔️ | 631.4K | Telegram est synonyme de liberté, de respect de la vie privée et offre de nombreuses… <sub>`Free` `Official`</sub> |
-| [قابلیت‌های تلگرام](https://tgbox.cc/en/detail/telegramtipsfa/) ✔️ | 624.5K | تلگرام متکی بر آزادی و حریم خصوصی بوده و ویژگی‌های کاربر پسند و متنوع بسیاری دارد. <sub>`Free` `Official`</sub> |
-| [AyuGram Releases](https://tgbox.cc/en/detail/ayugramreleases/) | 440K | Official AyuGram builds channel for all platforms. @ayugram, @ayugramchat, @ayugramfaq <sub>`Open Source`</sub> |
-| [Tips Telegram](https://tgbox.cc/en/detail/telegramtipsid/) ✔️ | 409.3K | Telegram adalah sebuah ide tentang kebebasan dan privasi, memiliki banyak fitur yang… <sub>`Free` `Official`</sub> |
-| [Telegram APKs for Android](https://tgbox.cc/en/detail/tandroidapk/) ✔️ | 264.8K | Official channel for Telegram Android APKs. You can also download them here:… <sub>`Android` `Free` `Official`</sub> |
-| [Telegram İpuçları](https://tgbox.cc/en/detail/telegramtipstr/) ✔️ | 217.9K | Telegram; özgürlük ve gizlilik anlamına gelir ve kullanımı kolay birçok özelliğe sahiptir. <sub>`Free` `Official`</sub> |
-| [Suggerimenti di Telegram](https://tgbox.cc/en/detail/telegramtipsit/) ✔️ | 179.9K | Telegram è sinonimo di libertà e privacy e ha molte funzionalità facili da usare. <sub>`Free` `Official`</sub> |
-| [exteraGram](https://tgbox.cc/en/detail/exteragram/) | 127.8K | Website: exteraGram.app APKs: @exteraReleases Beta: @exteraGramCI FAQ: @exteraFAQ Forum:… <sub>`Android`</sub> |
-| [Widget🏂软件工具资源分享](https://tgbox.cc/en/detail/widgetchannel/) | 115K | Contact/Advertising cooperation @WidgetPlusBot Recently someone pretended to be… <sub>`Free`</sub> |
-| [ReVanced](https://tgbox.cc/en/detail/app_revanced/) | 113.6K | Continuing the legacy of Vanced at https://revanced.app ReVanced topics:… <sub>`Android` `Free` `Open Source`</sub> |
-
-[All software on TGbox →](https://tgbox.cc/en/channel/software/)
 
 <a id="channel-tech"></a>
 
@@ -351,7 +360,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [科技爱好者周刊](https://tgbox.cc/en/detail/scitech_fans/) | 15.1K | Record weekly technical content worth sharing, released on Friday. This channel is… <sub>`Programming`</sub> |
 | [Android Developers](https://tgbox.cc/en/detail/androiddeveu/) | 14.8K | Welcome to the community for Android developers of all levels! Here, we share the latest… <sub>`Android` `Programming`</sub> |
 | [Bug Bounty Channel](https://tgbox.cc/en/detail/bug_bounty_channel/) | 14.6K | All bug bounties here. <sub>`Security`</sub> |
-| [GitHub Trends](https://tgbox.cc/en/detail/githubtrending/) | 13.1K | See what the GitHub community is most excited about today. A bot automatically fetches… <sub>`Open Source` `Programming`</sub> |
+| [GitHub Trends](https://tgbox.cc/en/detail/githubtrending/) | 13.2K | See what the GitHub community is most excited about today. A bot automatically fetches… <sub>`Open Source` `Programming`</sub> |
 
 [All development on TGbox →](https://tgbox.cc/en/channel/tech/)
 
@@ -393,8 +402,8 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [公诸同好 \| 二次元美图分享 🅥](https://tgbox.cc/en/detail/gongzhutonghao/) | 39.5K | High-quality animated & secondary (secondary) & illustrated work sharing discussion group… <sub>`Anime`</sub> |
 | [SomeACG \| 每日少女壁纸 🎄](https://tgbox.cc/en/detail/someacg/) | 37.7K | Please come a wallpaper today? here is the highest quality ACG wallpaper channel all TG!… <sub>`Anime`</sub> |
 | [绝对萌域](https://tgbox.cc/en/detail/moeisland/) | 21.8K | O❤️O may be repeated Try to be the latest snapshot Discovered AI maps will be tagged New… <sub>`Anime`</sub> |
-| [明星追追追](https://tgbox.cc/en/detail/mxzuiz/) | 21.4K | ✅ Content: Latest women's events information / red carpet routers live video / straight… <sub>`Cloud Drive` `Movies` `Music`</sub> |
-| [國家地理雜誌 中文版](https://tgbox.cc/en/detail/natgeomedia/) | 14.9K | Hi explorers, explore the world with national geography! official website of National… <sub>`Photography` `Science`</sub> |
+| [明星追追追](https://tgbox.cc/en/detail/mxzuiz/) | 21.6K | ✅ Content: Latest women's events information / red carpet routers live video / straight… <sub>`Cloud Drive` `Movies` `Music`</sub> |
+| [國家地理雜誌 中文版](https://tgbox.cc/en/detail/natgeomedia/) | 15K | Hi explorers, explore the world with national geography! official website of National… <sub>`Photography` `Science`</sub> |
 | [\[Pixiv\]wallpaper\| 高质量插画壁纸](https://tgbox.cc/en/detail/pixivshare/) | 14.1K | A channel dedicated to sharing various pixiv works\~ ------ friendship… <sub>`Anime`</sub> |
 | [Cyunreiの插画收藏夹](https://tgbox.cc/en/detail/cyunreicollection/) | 8K | <sub>`Anime` `Design`</sub> |
 | [🖼ANIME Wallpaper](https://tgbox.cc/en/detail/acgwallpaper/) | 6.2K | 壁纸 Wallpaper 每天更新一次 Update daily 其他频道 Other channels： @bravo\_hentai @nskjdnfnfnj… <sub>`Anime`</sub> |
@@ -402,6 +411,28 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [明星写真 偶像画册](https://tgbox.cc/en/detail/mxxzovo/) | 1.2K | Some content is sourced from the internet and is for learning, communication, or… <sub>`E-books` `Free` `Movies`</sub> |
 
 [All wallpapers & images on TGbox →](https://tgbox.cc/en/channel/wallpaper/)
+
+<a id="channel-video"></a>
+
+### Video & Music
+
+| Name | Subscribers | About |
+| --- | ---: | --- |
+| [阿里、夸克、百度网盘4K影视资源](https://tgbox.cc/en/detail/aliyun_4k_movies/) | 222.5K | Welcome to the 4K video channel, channel management is for film enthusiasts, mainly… <sub>`Cloud Drive` `Movies` `TV Series`</sub> |
+| [4K影视屋(分屋）-蓝光无损电影](https://tgbox.cc/en/detail/dianying4k/) | 89.3K | Advertising recommendations @pinuo\_bot <sub>`Movies`</sub> |
+| [懒狗集中营-115/阿里/百度/迅雷/夸克 影视分享 阿里云盘百度网盘115网盘…](https://tgbox.cc/en/detail/vip115hot/) | 54.9K | ✨ Recommended Posting and Advertising @pinuo\_bot <sub>`Cloud Drive` `Movies`</sub> |
+| [115影视资源分享频道](https://tgbox.cc/en/detail/qukanmovie/) | 35.3K | <sub>`Cloud Drive` `Movies`</sub> |
+| [爷青回动画分享频道](https://tgbox.cc/en/detail/yeqingjie_gjg666/) | 22.4K | My childhood memories will forever remain in my mind a small piece of land, and what I… <sub>`Anime`</sub> |
+| [高画质动漫分享 Anime share \[超级牛马版\]](https://tgbox.cc/en/detail/yxhmd/) | 20.9K | Receive high quality BDrip \# Anime \# Anime Channel \# Anime \# Second Dimension Comic… <sub>`Anime`</sub> |
+| [抖音AI动漫Ai短剧视频](https://tgbox.cc/en/detail/tamanila/) | 16K | <sub>`Short Drama`</sub> |
+| [和盘托出·百度夸克](https://tgbox.cc/en/detail/kkwpzy/) | 13.3K | Daily sharing of high-quality resources such as movies, dramas, soundtracks, etc.,… <sub>`Cloud Drive` `Movies` `TV Series`</sub> |
+| [观影视界\[GyWEB\]](https://tgbox.cc/en/detail/wfysfx03/) | 8K | Updates every day to the world’s latest 4K high-definition, high-definition, series,… <sub>`Movies` `TV Series`</sub> |
+| [XV520免费音乐频道](https://tgbox.cc/en/detail/xv520/) | 4.7K | Combine the Internet for free music Software Free download free free music , high quality… <sub>`Android` `Free` `Music`</sub> |
+| [热门影视片库](https://tgbox.cc/en/detail/dakaxiu_movie/) | 1.7K | Continuously update popular films, classic films and high-quality video content, arrange… <sub>`Movies` `Short Drama` `TV Series`</sub> |
+| [💥💥DJ Solar music💥💥](https://tgbox.cc/en/detail/salarnaserydjsolar/) | 433 | Instagram: @salar\_nasery\_music <sub>`Music`</sub> |
+| [Meesaya Murukku 2 Tamil Download](https://tgbox.cc/en/detail/meesayamurukku2tamil/) | 22 | Meesaya Murukku 2 Tamil Download <sub>`Movies`</sub> |
+
+[All video & music on TGbox →](https://tgbox.cc/en/channel/video/)
 
 <a id="channel-games"></a>
 
@@ -420,30 +451,9 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Ingress 中文](https://tgbox.cc/en/detail/ingresschinese/) | 4.6K | The world is not as you see it. |
 | [追尾游戏热点](https://tgbox.cc/en/detail/vwyxrd/) | 4.3K | It’s great to be able to chat and play games! Send one like news, the game is main, share… |
 | [PlayStation 新闻转发](https://tgbox.cc/en/detail/playstationnewssss/) | 3.4K | Group chat: @PlayStationXXXX https://playstation.hwaet.workers.dev |
-| [单机游戏合集 · 免联网APK](https://tgbox.cc/en/detail/danji_game/) | 80 | New Android Single / Handheld APK, other PC Endgame 330+ items in the library, free of… <sub>`Android` `Free` `Windows`</sub> |
+| [单机游戏合集 · 免联网APK](https://tgbox.cc/en/detail/danji_game/) | 81 | New Android Single / Handheld APK, other PC Endgame 330+ items in the library, free of… <sub>`Android` `Free` `Windows`</sub> |
 
 [All games on TGbox →](https://tgbox.cc/en/channel/games/)
-
-<a id="channel-video"></a>
-
-### Video & Music
-
-| Name | Subscribers | About |
-| --- | ---: | --- |
-| [阿里、夸克、百度网盘4K影视资源](https://tgbox.cc/en/detail/aliyun_4k_movies/) | 222.5K | Welcome to the 4K video channel, channel management is for film enthusiasts, mainly… <sub>`Cloud Drive` `Movies` `TV Series`</sub> |
-| [4K影视屋(分屋）-蓝光无损电影](https://tgbox.cc/en/detail/dianying4k/) | 89.3K | Advertising recommendations @pinuo\_bot <sub>`Movies`</sub> |
-| [懒狗集中营-115/阿里/百度/迅雷/夸克 影视分享 阿里云盘百度网盘115网盘…](https://tgbox.cc/en/detail/vip115hot/) | 54.9K | ✨ Recommended Posting and Advertising @pinuo\_bot <sub>`Cloud Drive` `Movies`</sub> |
-| [115影视资源分享频道](https://tgbox.cc/en/detail/qukanmovie/) | 35.3K | <sub>`Cloud Drive` `Movies`</sub> |
-| [爷青回动画分享频道](https://tgbox.cc/en/detail/yeqingjie_gjg666/) | 22.4K | My childhood memories will forever remain in my mind a small piece of land, and what I… <sub>`Anime`</sub> |
-| [高画质动漫分享 Anime share \[超级牛马版\]](https://tgbox.cc/en/detail/yxhmd/) | 20.9K | Receive high quality BDrip \# Anime \# Anime Channel \# Anime \# Second Dimension Comic… <sub>`Anime`</sub> |
-| [抖音AI动漫Ai短剧视频](https://tgbox.cc/en/detail/tamanila/) | 16K | <sub>`Short Drama`</sub> |
-| [和盘托出·百度夸克](https://tgbox.cc/en/detail/kkwpzy/) | 13.3K | Daily sharing of high-quality resources such as movies, dramas, soundtracks, etc.,… <sub>`Cloud Drive` `Movies` `TV Series`</sub> |
-| [观影视界\[GyWEB\]](https://tgbox.cc/en/detail/wfysfx03/) | 8K | Updates every day to the world’s latest 4K high-definition, high-definition, series,… <sub>`Movies` `TV Series`</sub> |
-| [XV520免费音乐频道](https://tgbox.cc/en/detail/xv520/) | 4.9K | Combine the Internet for free music Software Free download free free music , high quality… <sub>`Android` `Free` `Music`</sub> |
-| [热门影视片库](https://tgbox.cc/en/detail/dakaxiu_movie/) | 1.7K | Continuously update popular films, classic films and high-quality video content, arrange… <sub>`Movies` `Short Drama` `TV Series`</sub> |
-| [Meesaya Murukku 2 Tamil Download](https://tgbox.cc/en/detail/meesayamurukku2tamil/) | 22 | Meesaya Murukku 2 Tamil Download <sub>`Movies`</sub> |
-
-[All video & music on TGbox →](https://tgbox.cc/en/channel/video/)
 
 <a id="channel-books"></a>
 
@@ -454,7 +464,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [电子书/听书/期刊/课程资源](https://tgbox.cc/en/detail/sharebooks4you/) | 134.9K | Business @msgmenow\_bot Search @sharing\_books4u Navigation https://t.me/sharebooks4you/7 <sub>`E-books`</sub> |
 | [Legado｜开源阅读｜频道](https://tgbox.cc/en/detail/legado_channels/) | 92.9K | You can post newspapers on your channel, read APKs, book sources, subject fonts, and some… <sub>`Android` `E-books` `Open Source`</sub> |
 | [小声读书 🙈](https://tgbox.cc/en/detail/weekly_books/) | 38.2K | In the noisy wave of AI, we choose to go back to the simplest logic of growth: by reading… <sub>`E-books`</sub> |
-| [日更100 刺猬猫菠萝包起点飞卢小说有声书txt分享](https://tgbox.cc/en/detail/xkjdz55/) | 31.1K | Resources come from the net, infringement will find me deleted <sub>`E-books`</sub> |
+| [日更100 刺猬猫菠萝包起点飞卢小说有声书txt分享](https://tgbox.cc/en/detail/xkjdz55/) | 31.5K | Resources come from the net, infringement will find me deleted <sub>`E-books`</sub> |
 | [Lemaned的宝藏书屋（轻小说书库）](https://tgbox.cc/en/detail/lemaned1314/) | 23.1K | Share some interesting little novels. <sub>`Anime` `E-books`</sub> |
 | [Λ-Reading ♡](https://tgbox.cc/en/detail/goreading/) | 14.8K | The main content of this channel is: 1. book and reading \# book extracts \# book… <sub>`E-books`</sub> |
 | [图书杂志资源免费分享](https://tgbox.cc/en/detail/kkfxzy/) | 11.1K | This channel is dedicated to sharing magazine resources, exchange projects, daily free… <sub>`E-books` `Free`</sub> |
@@ -477,7 +487,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [每日摄影观察](https://tgbox.cc/en/detail/cnphotog_collect/) | 6.8K | A non-serious photography channel group: @cnphotog <sub>`Photography`</sub> |
 | [树洞](https://tgbox.cc/en/detail/atreehole/) | 5K |  |
 | [Women's Clothes Shops and Showrooms](https://tgbox.cc/en/detail/womensshowrooms/) | 248 | 💗 Women's clothing all over Europe ✅ For orders @magazinodegdy ✅ RU: @rasprodagi\_com ✅… |
-| [dvw4twss9ggnbh](https://tgbox.cc/en/detail/dvw4twss9ggnbh/) | 1 | <sub>`Daily Digest`</sub> |
+| [dvw4twss9ggnbh](https://tgbox.cc/en/detail/dvw4twss9ggnbh/) | 124 | <sub>`Daily Digest`</sub> |
 
 [All life & living on TGbox →](https://tgbox.cc/en/channel/life/)
 
@@ -489,7 +499,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | --- | ---: | --- |
 | [你不知道的冷知识](https://tgbox.cc/en/detail/knowledge1024/) | 19.8K | Cold Knowledge Sharing Interesting, Funny, Useful, Unnecessary Knowledge Introducing… <sub>`Science`</sub> |
 | [看新闻 学英语 双语新闻](https://tgbox.cc/en/detail/shuangyunews_rss/) | 16.4K | \[RSS full subscription real-time update\] News @zhihuribao\_rss New York Times… |
-| [来一点医学科学前沿🤯🤯🥹🥹](https://tgbox.cc/en/detail/cnsmydream/) | 15.4K | See what the top biomedical giants did when they touched the fish. Message channel… <sub>`Science`</sub> |
+| [来一点医学科学前沿🤯🤯🥹🥹](https://tgbox.cc/en/detail/cnsmydream/) | 15.5K | See what the top biomedical giants did when they touched the fish. Message channel… <sub>`Science`</sub> |
 | [Scriptable教学](https://tgbox.cc/en/detail/scriptablejs/) | 11.6K | Regularly updating teaching videos <sub>`iOS`</sub> |
 | [网络技术文章分享](https://tgbox.cc/en/detail/wzxylh/) | 9.8K | Provide a variety of detailed web technical tutorials including software, articles, pdf.… <sub>`Programming`</sub> |
 | [网络安全笔记](https://tgbox.cc/en/detail/tsecrecord/) | 8.4K | Starting from scratch, continuous accumulation, open sharing, joint growth (cyber… <sub>`Open Source` `Programming` `Security`</sub> |
@@ -507,7 +517,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [阿里云盘发布频道](https://tgbox.cc/en/detail/sharealiyun/) | 195.4K | Harmonious and loving Ali Cloud Sharing Channel, where everyone can share the resources… <sub>`Cloud Drive`</sub> |
 | [Google Drive 资源 \| New @gdurl](https://tgbox.cc/en/detail/gdsharing/) | 122.8K | Here is channel for Google Drive free resource -- to share resources to the channel, send… <sub>`Cloud Drive` `Movies`</sub> |
 | [海外影视资源频道(夸克、阿里、百度)](https://tgbox.cc/en/detail/netdisk_movies/) | 43.3K | This channel for Ali Cloud, Quark Network, and Centaure Network Channel, releases popular… <sub>`Cloud Drive` `Movies`</sub> |
-| [LIHAICloud](https://tgbox.cc/en/detail/lihaicloud/) | 34.2K | @lihaiba cloud archive, resources for collection, such as violating your rights contact… <sub>`Cloud Drive`</sub> |
+| [LIHAICloud](https://tgbox.cc/en/detail/lihaicloud/) | 34.3K | @lihaiba cloud archive, resources for collection, such as violating your rights contact… <sub>`Cloud Drive`</sub> |
 | [精选网盘资源](https://tgbox.cc/en/detail/jxwpzy/) | 24.9K | Daily selection of Quark Webdisc, Century Webdisc popular resources to share. Cover… <sub>`Cloud Drive` `E-books` `Open Source`</sub> |
 | [夸克网盘资源收藏夹](https://tgbox.cc/en/detail/quarkfree/) | 24.6K | Collaboration @ygwpBot Anti-Wrinkle ygwp.cc \# short series \# screening short series \# TV… <sub>`Cloud Drive` `Short Drama`</sub> |
 | [阿里发布影子频道](https://tgbox.cc/en/detail/sharealiyun00/) | 3.2K | <sub>`Cloud Drive`</sub> |
@@ -578,7 +588,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | --- | ---: | --- |
 | [ChatGPT AI](https://tgbox.cc/en/detail/gpt_user/) | 9.6K | ChatGPT uses AI robots to communicate <sub>`ChatGPT`</sub> |
 | [AI星球中文资源群](https://tgbox.cc/en/detail/chatgpt003/) | 9.3K | Ai Planet Chinese Channel 🇳 Artificial Intelligence Travel Guide ChatGPT Gmini Claude… <sub>`LLMs`</sub> |
-| [Claude Code中文社区](https://tgbox.cc/en/detail/claudecode_cn/) | 8.1K | <sub>`AI Coding` `LLMs`</sub> |
+| [Claude Code中文社区](https://tgbox.cc/en/detail/claudecode_cn/) | 8.2K | <sub>`AI Coding` `LLMs`</sub> |
 | [CLIProxyAPI交流群](https://tgbox.cc/en/detail/cliproxyapi/) | 7.3K | <sub>`AI Coding` `API Relay` `Open Source`</sub> |
 | [OpenClaw 中文社区](https://tgbox.cc/en/detail/openclaw_group/) | 7.1K | This group is a free OpenClaw Chinese community, for technical learning exchange;… <sub>`AI Agents`</sub> |
 | [Packycode Chat](https://tgbox.cc/en/detail/packycode/) | 5.8K | PackyCode website: www.packycode.ai Status monitoring: check.linux.do/group/Packy Use… <sub>`AI Coding` `API Relay`</sub> |
@@ -603,7 +613,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [欧易OKX官方中文群](https://tgbox.cc/en/detail/okxgroup_cn/) ✔️ | 265.4K | OKX announcement channel: https://t.me/OKXAnnouncements\_CN Discord Chinese community:… <sub>`Exchanges`</sub> |
 | [Telegram 中文社群 🅥](https://tgbox.cc/en/detail/tgcnx/) | 138.4K | Telegram Chinese/Chinese/Knowledge/Tutorial, Technology, Airports, Scientific Internet...… |
 | [电报人:认识世界,认识社会,认识你自己](https://tgbox.cc/en/detail/three001/) | 55.9K | Group Purpose: Information Sharing, Knowing the World, Strengthening Yourself Group Rules… |
-| [🔎 同心出海支付-官网 www.tongxinchuhai.vip 担保 公群…](https://tgbox.cc/en/detail/junzhang01/) | 45.8K | Tongxinchuhai.vip Communication Community: @zzz555 Tongxingongqun Supply Information:… <sub>`Finance`</sub> |
+| [🔎 同心出海支付-官网 www.tongxinchuhai.vip 担保 公群…](https://tgbox.cc/en/detail/junzhang01/) | 45.3K | Tongxinchuhai.vip Communication Community: @zzz555 Tongxingongqun Supply Information:… <sub>`Finance`</sub> |
 | [Telegram 中文社区 🅥](https://tgbox.cc/en/detail/tgzhcn/) | 38.1K | Telegram Chinese/Chinese/Knowledge/Tutorial, Technology, Airports, Scientific Internet...… |
 | [Telegram Party](https://tgbox.cc/en/detail/publictestgroup/) | 27.5K | Welcome to the party! 😌 Be nice 🚫 Don't invite bots or post ads, NSFW or copyrighted… <sub>`Official`</sub> |
 | [Bybit 华语交流群](https://tgbox.cc/en/detail/bybitzh/) ✔️ | 26.7K | Official announcement channel👉 https://t.me/bybit\_announcement\_ZH ❗️ Important Reminder:… <sub>`Exchanges`</sub> |
@@ -614,7 +624,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Telegram 新手帮助](https://tgbox.cc/en/detail/newbie_chat/) | 9.7K | The Telegram New Guide channel @Newbie\_Guide affiliate group is mainly used for channel… |
 | [The Forum](https://tgbox.cc/en/detail/theforum/) | 8.8K | <sub>`Official`</sub> |
 | [逗比据地根](https://tgbox.cc/en/detail/doubi/) | 8.5K | Please follow the following group rules: - Banned screenshots - Banned rumors - Banned… |
-| [在花小茶馆🍵 🎄](https://tgbox.cc/en/detail/zaihuachat/) | 8.2K | Science and Technology Circle Post: @zaihuabot 【Not Talking About State】 Many Share •… <sub>`Gadgets`</sub> |
+| [在花小茶馆🍵 🎄](https://tgbox.cc/en/detail/zaihuachat/) | 8.3K | Science and Technology Circle Post: @zaihuabot 【Not Talking About State】 Many Share •… <sub>`Gadgets`</sub> |
 
 [All chat on TGbox →](https://tgbox.cc/en/group/chat/)
 
@@ -631,7 +641,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Toncoin Chat](https://tgbox.cc/en/detail/toncoin_chat/) | 40.8K | TON = $1.65 @Toncoin channel chat. A community dedicated to TON discussions. Official… <sub>`TON`</sub> |
 | [Lookonchain](https://tgbox.cc/en/detail/lookonchain/) ✔️ | 36.6K | Please contact @lookonchainsupport if you have any questions. We will never DM you first!… <sub>`On-chain Data`</sub> |
 | [💎GMGN Degen Group - Official](https://tgbox.cc/en/detail/gmgnai/) | 23.3K | Discover MEME Trading in seconds 🚀 Follow Smart Money to earn!💰 DM @AleXX\_094 to collab -… <sub>`Quant Trading` `Solana`</sub> |
-| [币安API中文群](https://tgbox.cc/en/detail/binance_api_chinese/) | 20.8K | This group only discusses Bitcoin API and directly related program design topics. Do not… <sub>`Exchanges` `Official`</sub> |
+| [币安API中文群](https://tgbox.cc/en/detail/binance_api_chinese/) | 20.9K | This group only discusses Bitcoin API and directly related program design topics. Do not… <sub>`Exchanges` `Official`</sub> |
 | [Coingecko](https://tgbox.cc/en/detail/coingecko/) ✔️ | 18.8K | Official Coingecko Telegram Group |
 | [BlockTempo 官方討論群 - 動區動趨，由社群而生的區塊鏈媒體](https://tgbox.cc/en/detail/blocktempo/) | 16.8K |  |
 | [TRON China 03](https://tgbox.cc/en/detail/tronnetworkcn03/) | 15.4K | ❤️ Welcome to the official Chinese community TRON: tron.network trondao.org official… <sub>`Official`</sub> |
@@ -662,7 +672,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [青桔ACG](https://tgbox.cc/en/detail/qingjuacg_chat/) | 4K | This group is an affiliate group of "Naranja ACG" channel: @QingjuACG Naranja network:… <sub>`Anime`</sub> |
 | [体育爱好者\|足球\|篮球\|NBA\|CBA\|交流](https://tgbox.cc/en/detail/tiyu365/) | 3.6K | Sports enthusiasts, football, basketball, NBA, CBA, exchanges All advertising /… <sub>`Sports`</sub> |
 | [网易云音乐](https://tgbox.cc/en/detail/yuncun/) | 3.4K | No music, no life. Music makes people happy, and music is also a cure for sadness. <sub>`Music`</sub> |
-| [WallStreetBets华尔街中文官方交流群](https://tgbox.cc/en/detail/wsbetszh/) | 2.5K | WallStreetBets Twitter: https://twitter.com/wallstreetbets & https://www.twitter.com/WSBMa… <sub>`Finance`</sub> |
+| [WallStreetBets华尔街中文官方交流群](https://tgbox.cc/en/detail/wsbetszh/) | 2.4K | WallStreetBets Twitter: https://twitter.com/wallstreetbets & https://www.twitter.com/WSBMa… <sub>`Finance`</sub> |
 
 [All interests on TGbox →](https://tgbox.cc/en/group/interest/)
 
@@ -678,7 +688,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [iOS 越狱](https://tgbox.cc/en/detail/ios_jailbreaking/) | 10.6K | The exchange of players. |
 | [Miao Project](https://tgbox.cc/en/detail/miaoproject/) | 8.7K | Bilibili for tvOS update push channel:https://t.me/miaorelease The main discussion /… <sub>`Open Source`</sub> |
 | [GBox官方交流群](https://tgbox.cc/en/detail/gboxtg/) | 6.1K | GBox is a free-to-escape tool for giving IPA signatures, with IPA plugins, IPA install… |
-| [Telegram iOS Talk](https://tgbox.cc/en/detail/telegramiostalk/) | 4.4K | 🤠 Everyone is welcome to ask and answer 😌 Please be nice 🗣 Let's use English so everyone… <sub>`iOS`</sub> |
+| [Telegram iOS Talk](https://tgbox.cc/en/detail/telegramiostalk/) | 4.5K | 🤠 Everyone is welcome to ask and answer 😌 Please be nice 🗣 Let's use English so everyone… <sub>`iOS`</sub> |
 | [Swiftgram Chat](https://tgbox.cc/en/detail/swiftgramchat/) | 3.6K | Discuss Swiftgram in English News - @swiftgram Beta - @SGBetaSlots Source Code and More -… |
 | [台灣蘋果同好交流群](https://tgbox.cc/en/detail/taiwanapplefans/) | 3.6K | ️ News & Mind ️ Hardware & Software ️ Nearby & Accessories ️ Joint & Promotion ️ Loser &… |
 | [Pharos Pro For Apple](https://tgbox.cc/en/detail/shadow_x_user_support/) | 3.4K | 软件通知频道 https://t.me/Pharos\_x\_Announcements \* https://itunes.apple.com/app/pharos-pro/id145… <sub>`iOS`</sub> |
@@ -706,7 +716,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Appinn Talk 💧 小众软件](https://tgbox.cc/en/detail/appinn/) | 8.3K | Appinn.com This group link: https://t.me/appinn New news channel: https://t.me/appinnfeed… <sub>`Free`</sub> |
 | [Adblock🎃 群组 🅥 🌟🌈🌝🐳🍗🏳️‍🌈](https://tgbox.cc/en/detail/adblock4limbo/) | 7.5K | ✅ Go to the web advertising tutorial reference https://t.me/Adblock4limbo/21 Newcomers… |
 | [Zapro · 2027](https://tgbox.cc/en/detail/zaprobest/) | 7.2K | Home / Blog / Blog / Blog / Blog / Blog / Blog / Blog / Blog / Blog / Blog / Blog / Blog… |
-| [软件工具交流群](https://tgbox.cc/en/detail/widgettalk/) | 6.6K | Unblock @WidgetPlusBot Efficiency Tools, Software Review, Resource Sharing, Everything… |
+| [软件工具交流群](https://tgbox.cc/en/detail/widgettalk/) | 6.5K | Unblock @WidgetPlusBot Efficiency Tools, Software Review, Resource Sharing, Everything… |
 | [Legado Beta](https://tgbox.cc/en/detail/beta_legado/) | 6.2K | Beta Release Notification Channel: @Legado\_Beta Release Discussion Group: @Beta\_Legado <sub>`Android` `E-books` `Open Source`</sub> |
 | [小众 App 交流群](https://tgbox.cc/en/detail/appfoundgroup/) | 5.8K |  |
 | [APPDO 数字交流群](https://tgbox.cc/en/detail/appdododo/) | 4.5K | Post/Promoting/Channel Unlock: @appdo\_bot 🏻 Blog https://japan.typlog.io/ 📷 Emerging… |
@@ -720,18 +730,18 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Members | About |
 | --- | ---: | --- |
-| [BDD@Tech](https://tgbox.cc/en/detail/bigdongdonggroup/) | 38.8K | Banned any political content & NSFW content & attacks insulting others will be… |
+| [BDD@Tech](https://tgbox.cc/en/detail/bigdongdonggroup/) | 38.7K | Banned any political content & NSFW content & attacks insulting others will be… |
 | [Telegram Bot Talk](https://tgbox.cc/en/detail/bottalk/) | 27.4K | Welcome to Bot Talk! 😌 Be nice 🗣 Please use English so everyone can participate 🤖 Keep… <sub>`Official` `Programming`</sub> |
-| [折腾啥](https://tgbox.cc/en/detail/zhetengsha_group/) | 24.2K | Power Users/Automators toss/discuss/share various open-source tools/scripts/automated… <sub>`Open Source`</sub> |
+| [折腾啥](https://tgbox.cc/en/detail/zhetengsha_group/) | 24.5K | Power Users/Automators toss/discuss/share various open-source tools/scripts/automated… <sub>`Open Source`</sub> |
 | [Python 中文交流群](https://tgbox.cc/en/detail/pythonzh/) | 21.7K | Joining means agreeing to comply with: 1. Strictly prohibited: advertising/recruitment,… <sub>`Programming`</sub> |
 | [V2EX 交流群](https://tgbox.cc/en/detail/v2expro/) | 18.6K | AI, programmers, sharing creation, questions and answers, networks, life <sub>`Programming`</sub> |
 | [RouterGroup\|软路由\|硬路由\|外贸电视](https://tgbox.cc/en/detail/ruanlu/) | 17.5K | Channel: https://t.me/routergroup Top: https://t.me/ruanlu/6608 |
-| [Telegram Contests](https://tgbox.cc/en/detail/contests/) ✔️ | 14.1K | This group is intended for discussions of coding and design competitions held by… <sub>`Official` `Programming`</sub> |
+| [Telegram Contests](https://tgbox.cc/en/detail/contests/) ✔️ | 14.3K | This group is intended for discussions of coding and design competitions held by… <sub>`Official` `Programming`</sub> |
 | [Data Science,ML & AI Nugget Chats](https://tgbox.cc/en/detail/datasciencechats/) | 12.9K | Discussion community for DS, ML, IOT, AI, DEEP LEARNING and much more from Main Channel… <sub>`Programming`</sub> |
 | [RSSHub - Everything is RSSible](https://tgbox.cc/en/detail/rsshub/) | 12.3K | Channel: @awesomeRSSHub Repo: https://github.com/DIYgod/RSSHub Docs:… <sub>`Open Source`</sub> |
 | [Synology/黑群晖用户群](https://tgbox.cc/en/detail/nasfan/) | 11.1K | For more tutorials please visit the forum https://www.openos.org <sub>`Linux`</sub> |
 | [Docker](https://tgbox.cc/en/detail/dockertutorial/) | 8.8K | Docker 学习\|交流\|分享 Docker \| Moby \| Docker Compose \| Docker Swarm \| Kubernetes (k8s)\| Go… <sub>`Linux`</sub> |
-| [python 自学交流](https://tgbox.cc/en/detail/p_y_t_h_o_n/) | 8.6K | Learning, sharing and growing <sub>`Programming`</sub> |
+| [python 自学交流](https://tgbox.cc/en/detail/p_y_t_h_o_n/) | 8.7K | Learning, sharing and growing <sub>`Programming`</sub> |
 | [Java 编程语言](https://tgbox.cc/en/detail/javaer/) | 8.5K | Java is an object-oriented programming language, not the JAV group (SFW)… <sub>`Programming`</sub> |
 | [NewlearnerのIT社群](https://tgbox.cc/en/detail/newlearnergroup/) | 8.4K | 【Note】Grouping:https://t.me/NewlearnerChannel/16099 Main Topics: IT topics, including but… <sub>`Open Source`</sub> |
 | [TDLib chat](https://tgbox.cc/en/detail/tdlibchat/) | 8.3K | <sub>`Official` `Programming`</sub> |
@@ -749,7 +759,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Loon-0x00](https://tgbox.cc/en/detail/loon0x00/) | 45.8K | This is Loon's official group Official website https://nsloon.app/ Official channel… <sub>`iOS`</sub> |
 | [Official Geph Users \| 迷霧通官方用戶群](https://tgbox.cc/en/detail/gephusers/) | 40.1K | Announcements Notification channels https://t.me/gephannounce Group rules cluster rules… |
 | [Clash Verge Rev](https://tgbox.cc/en/detail/clash_verge_rev/) | 39.5K | Clash Verge Rev free open source❤️ Congratulations to the wicked purchased elsewhere👍… <sub>`Open Source`</sub> |
-| [Stash](https://tgbox.cc/en/detail/stashfans/) | 26.9K | Stash official discussion group. Stash is the best choice for Clash rules on iOS… <sub>`iOS` `Official`</sub> |
+| [Stash](https://tgbox.cc/en/detail/stashfans/) | 27K | Stash official discussion group. Stash is the best choice for Clash rules on iOS… <sub>`iOS` `Official`</sub> |
 | [v2rayN&G](https://tgbox.cc/en/detail/v2rayn/) | 25.9K | v2rayN&G discussion group, content-only tool for the use of related topics, prohibits any… <sub>`Open Source`</sub> |
 | [Surge 交流](https://tgbox.cc/en/detail/loveapps/) | 24.9K | Surge uses communication sharing (limited version!) This group theme includes but is not… <sub>`iOS`</sub> |
 | [Project X](https://tgbox.cc/en/detail/projectxray/) | 16K | Project X group chat,Channel @projectXtls https://github.com/XTLS group can be easily… <sub>`Open Source`</sub> |
@@ -768,19 +778,19 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Members | About |
 | --- | ---: | --- |
-| [北京](https://tgbox.cc/en/detail/beijingz/) | 58.4K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
-| [泉城济南电报总群 🅥](https://tgbox.cc/en/detail/jinan_tg/) | 40.6K | ❗️ The group banned ads, the advertisement must ban! banned all illegal crimes The group… |
-| [深圳](https://tgbox.cc/en/detail/shenzhenz/) | 16.2K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
+| [北京](https://tgbox.cc/en/detail/beijingz/) | 59K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
+| [泉城济南电报总群 🅥](https://tgbox.cc/en/detail/jinan_tg/) | 40.8K | ❗️ The group banned ads, the advertisement must ban! banned all illegal crimes The group… |
+| [深圳](https://tgbox.cc/en/detail/shenzhenz/) | 16.5K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
 | [广州](https://tgbox.cc/en/detail/guangzhouz/) | 11.4K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
-| [上海](https://tgbox.cc/en/detail/shanghaiz/) | 10.5K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
+| [上海](https://tgbox.cc/en/detail/shanghaiz/) | 10.6K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
 | [西安电报群](https://tgbox.cc/en/detail/xiancity/) | 7.2K | This group is used to discuss topics related to Xi'an's clothing and food housing, and… |
 | [臺灣群＊](https://tgbox.cc/en/detail/formosataiwan/) | 5.2K | Free chat rooms for Taiwanese, welcome friends from Taiwan to participate. From food to… |
 | [东京IT技术者交流群](https://tgbox.cc/en/detail/tokyoit/) | 4.8K | TokyoIT discussion group |
 | [武汉](https://tgbox.cc/en/detail/wuhanz/) | 4.5K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
 | [中国 China](https://tgbox.cc/en/detail/cnchinese/) | 3.6K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
 | [杭州](https://tgbox.cc/en/detail/hangzhouz/) | 2K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
-| [海外华人聚乐部✨](https://tgbox.cc/en/detail/g3226/) | 1.6K | Welcome to join \[Overseas Chinese Gathering\]!We gather high-quality Chinese resources… <sub>`Airdrops` `Free` `Freebies`</sub> |
 | [重庆](https://tgbox.cc/en/detail/chongqingz/) | 1.6K | Prohibit the spread of rumors/piracy Prohibit the stripping/blasphemy/personal assault… |
+| [海外华人聚乐部✨](https://tgbox.cc/en/detail/g3226/) | 1.6K | Welcome to join \[Overseas Chinese Gathering\]!We gather high-quality Chinese resources… <sub>`Airdrops` `Free` `Freebies`</sub> |
 | [太冷了东京 Chat](https://tgbox.cc/en/detail/japanchats/) | 1K | Disclosure/Business/Any Other Contact: @appdo\_bot Low-Quality Discussions Avoidance… |
 
 [All local & regional on TGbox →](https://tgbox.cc/en/group/local/)
@@ -793,9 +803,9 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | --- | ---: | --- |
 | [电子书/听书/期刊杂志/课程分享](https://tgbox.cc/en/detail/sharing_books4u/) | 49.1K | Business @msgmenow\_bot Search book @sharing\_books4u Navigation https://t.me/sharebooks4you… <sub>`E-books`</sub> |
 | [wikipedia-zh](https://tgbox.cc/en/detail/wikipedia_zh_n/) | 21.5K | This group is a Chinese Wikipedia chat room, which mainly discusses Wikipedia. There are… |
-| [小声读书 ☘️](https://tgbox.cc/en/detail/what_youread/) | 13.7K | Just AI and Read |
+| [小声读书 ☘️](https://tgbox.cc/en/detail/what_youread/) | 13.8K | Just AI and Read |
 | [早起读书 网盘 资源共享](https://tgbox.cc/en/detail/ideahub_ml/) | 11K | \[RSS full subscription real-time update\] News @zhihuribao\_rss New York Times… <sub>`E-books`</sub> |
-| [读舍 - 享受阅读时光](https://tgbox.cc/en/detail/shufm/) | 8.2K | Reading room: enjoy reading time, talk about reading Website: https://shu.fm Channel:… |
+| [读舍 - 享受阅读时光](https://tgbox.cc/en/detail/shufm/) | 8.1K | Reading room: enjoy reading time, talk about reading Website: https://shu.fm Channel:… |
 | [杂志｜考研｜考公｜互助群](https://tgbox.cc/en/detail/waikan2023/) | 7.8K | National journals, various exams, interest journals! |
 | [读书分享](https://tgbox.cc/en/detail/dushufenxiang_chat/) | 5.8K | Group Rules: 1.Please communicate with friends, discuss as much focus as you can and… |
 | [\[好读\] ReadFine交流总群](https://tgbox.cc/en/detail/readfinechat/) | 5.7K | Channel @Readfine Communications Group @ReadfineChat is good for reading and provides an… <sub>`E-books`</sub> |
@@ -831,12 +841,12 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Members | About |
 | --- | ---: | --- |
-| [\[Official\] The Sandbox](https://tgbox.cc/en/detail/sandboxgame/) | 26K | ❌SANDBOX TEAM WILL NEVER PM YOU FIRST OR ASK FOR MONEY❌ Official Group for The Sandbox, a… <sub>`Official`</sub> |
-| [FARM CLICKER](https://tgbox.cc/en/detail/clicker_farm/) | 16.1K | 🌾 Farm Clicker: BUDAI — idle farm game on Telegram. Grow your farm, rank up and compete… |
-| [NS Xbox PS PC游戏闲聊](https://tgbox.cc/en/detail/nintendoswitchcn/) | 3.8K | We come together with the game The group does not welcome any ads, focused on the NS… |
+| [\[Official\] The Sandbox](https://tgbox.cc/en/detail/sandboxgame/) | 25.9K | ❌SANDBOX TEAM WILL NEVER PM YOU FIRST OR ASK FOR MONEY❌ Official Group for The Sandbox, a… <sub>`Official`</sub> |
+| [FARM CLICKER](https://tgbox.cc/en/detail/clicker_farm/) | 16K | 🌾 Farm Clicker: BUDAI — idle farm game on Telegram. Grow your farm, rank up and compete… |
+| [NS Xbox PS PC游戏闲聊](https://tgbox.cc/en/detail/nintendoswitchcn/) | 3.7K | We come together with the game The group does not welcome any ads, focused on the NS… |
 | [\#archlinux-cn-game](https://tgbox.cc/en/detail/archlinuxcn_game/) | 1.3K | Welcome to the ArchLinuxCN community game channel. You need to join @archlinuxcn\_group… <sub>`Linux`</sub> |
-| [wikipedia-zh-game](https://tgbox.cc/en/detail/wikipedia_zh_game/) | 822 | There are games: Wolfman Kill, Avalon, Uno, 1A2B, Detective Missions, Screen Four Chess,… |
-| [聊与追尾游戏热点](https://tgbox.cc/en/detail/steamtg/) | 803 | Everything is possible! It’s great that you can chat the game! Hold on to friendly and… |
+| [wikipedia-zh-game](https://tgbox.cc/en/detail/wikipedia_zh_game/) | 823 | There are games: Wolfman Kill, Avalon, Uno, 1A2B, Detective Missions, Screen Four Chess,… |
+| [聊与追尾游戏热点](https://tgbox.cc/en/detail/steamtg/) | 802 | Everything is possible! It's great that you can chat the game! + Reject any topics and… |
 
 [All games on TGbox →](https://tgbox.cc/en/group/games/)
 
@@ -882,162 +892,6 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 ## Bots
 
-<a id="bot-crypto"></a>
-
-### Crypto & Wallets
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [Crypto Bot](https://tgbox.cc/en/detail/cryptobot/) | 1.6M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. <sub>`Finance`</sub> |
-| [Crypto Bot](https://tgbox.cc/en/detail/send/) | 1.6M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. <sub>`Exchanges`</sub> |
-| [xRocket](https://tgbox.cc/en/detail/tonrocketbot/) ✔️ | 514.9K | \#1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot… <sub>`TON`</sub> |
-| [xRocket](https://tgbox.cc/en/detail/xrocket/) ✔️ | 514.9K | \#1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot… <sub>`TON`</sub> |
-| [Bitpapa](https://tgbox.cc/en/detail/bitpapa_bot/) ✔️ | 261.4K | Use @Bitpapa\_bot to buy, sell, store and pay with cryptocurrency directly in Telegram <sub>`Exchanges` `Official`</sub> |
-| [Okpay💰](https://tgbox.cc/en/detail/okpay/) | 186.7K | Easy crypto transactions, secure storage, mobile top-ups, & digital red envelopes.… <sub>`Finance`</sub> |
-| [HOT Wallet](https://tgbox.cc/en/detail/herewalletbot/) | 120.3K | Meet TON, Solana, NEAR & Ethereum within new generation Telegram crypto wallet. Updates:… <sub>`Official` `On-chain Data`</sub> |
-| [kkpay💰](https://tgbox.cc/en/detail/kkpay/) | 93.3K | kkpay is a Chinese market dedicated wallet created by @okay Group, more in line with… <sub>`Finance`</sub> |
-| [UXUY Wallet](https://tgbox.cc/en/detail/uxuybot/) | 90.4K | The first Self-Custody Multi-Chain Wallet based on Telegram, crafted by the @uxuycom team… <sub>`On-chain Data`</sub> |
-| [Bitget Wallet Lite](https://tgbox.cc/en/detail/bitgetwallet_tgbot/) ✔️ | 51.9K | Join 10M+ users to securely earn and transfer crypto on the TON blockchain Learn more… <sub>`TON`</sub> |
-| [Tonkeeper](https://tgbox.cc/en/detail/tonkeeper/) ✔️ | 38.4K | Tonkeeper bot is a wallet and a direct line to our support team. Ask us any question… <sub>`TON`</sub> |
-| [Rapira](https://tgbox.cc/en/detail/rapiranetbot/) | 30K | Official bot of the Rapira.net exchange 📢 Channel: @RapiraNews 🛟 Support:… <sub>`Exchanges`</sub> |
-| [Mpay](https://tgbox.cc/en/detail/mpaycardbot/) | 20.6K | 💸 Crypto Card backed by USDT for global spending! ✨ Channel: t.me/MpayCard ✨ X:… |
-| [AMLBot](https://tgbox.cc/en/detail/cryptoaml_bot/) | 16.4K | KYT / Wallet screening Protect your crypto funds from any dangers and effectively secure… <sub>`On-chain Data`</sub> |
-| [Cwallet Bot](https://tgbox.cc/en/detail/cwallet_com_bot/) | 14.1K | Unlock the Diverse Applications of Crypto in Web3.0 World. 🔗 cwallet.com 🌍 Channel:… <sub>`On-chain Data`</sub> |
-
-<details>
-<summary>Show 1 more</summary>
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [Kabal \| Solana Wallet Tracker](https://tgbox.cc/en/detail/kabalmarketsbot/) | — | Track 20 Solana wallets free. Live alerts when the wallets that create the markets buy… <sub>`Free` `On-chain Data` `Solana`</sub> |
-
-</details>
-
-[All crypto & wallets on TGbox →](https://tgbox.cc/en/bot/crypto/)
-
-<a id="bot-games"></a>
-
-### Games & Fun
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [Quiz Bot](https://tgbox.cc/en/detail/quizbot/) ✔️ | 1.6M | Create a quiz with several multiple choice questions and test your friends. <sub>`Free` `Official`</sub> |
-| [Gamee](https://tgbox.cc/en/detail/gamee/) ✔️ | 264.6K | 🎮 The biggest gaming platform on Telegram! 🔥 Join the community 👉 @gameechannel Perks,… <sub>`Free`</sub> |
-| [GameBot](https://tgbox.cc/en/detail/gamebot/) ✔️ | 213.4K | I'm a demo bot for the Telegram Gaming Platform. I can get you a few fun sample games to… <sub>`Free` `Official`</sub> |
-| [GameFactoryBot](https://tgbox.cc/en/detail/gamefactorybot/) | 125.6K | This bot creates online games that you can share and play with your friends. |
-| [Tic Tac Toe Bot](https://tgbox.cc/en/detail/xobot/) | 121.5K | Tic-Tac-Toe bot with singleplayer, multiplayer, 15 languages support and stats! @rombots |
-| [Werewolf Moderator \[☮\]](https://tgbox.cc/en/detail/werewolfbot/) | 54.7K | Werewolf Moderator bot - http://www.tgwerewolf.com for information Source:… <sub>`Open Source`</sub> |
-| [UNO Bot](https://tgbox.cc/en/detail/unobot/) | 46.4K | Play the UNO card game via inline commands <sub>`Free` `Open Source`</sub> |
-| [Draughts](https://tgbox.cc/en/detail/goplaybot/) | 35.4K | Draughts bot |
-| [Minroob Game مینروب](https://tgbox.cc/en/detail/minroobot/) | 28.4K | 💣Play the multiplayer version of the classic Minesweeper game on Telegram! 🛠Support:… |
-| [Alpaca Voice Changer](https://tgbox.cc/en/detail/voice_changer_bot/) | 25K | I can change the voice in your voice messages! |
-| [Chess Now](https://tgbox.cc/en/detail/chessnowbot/) | 24.8K | Engage in thrilling chess matches with friends, colleagues, or fellow group members… |
-| [Doodle Gator — Draw & Guess charades…](https://tgbox.cc/en/detail/doodlegatorbot/) | 21.6K | 🎨 Draw and guess quick sketches right in your Telegram group! En: @DoodleGator Ru:… |
-| [Bus Uncle](https://tgbox.cc/en/detail/sgbusunclebot/) | 14.7K | I tell you bus arrival time and how to go anywhere in Singapore |
-| [BlackWerewolf](https://tgbox.cc/en/detail/blackwerewolfbot/) | 14.5K | The second @blackwwrobot See @BlackWolfAnnouncements for information and updates. For… |
-| [The 2 Chairs](https://tgbox.cc/en/detail/the2chairs_bot/) | 12.8K | Subscribe: @the2chairs, @the2chairs\_ru Contact: @mr\_shields Feedback:… |
-
-<details>
-<summary>Show 1 more</summary>
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [FARM CLICKER](https://tgbox.cc/en/detail/clicker_farm_bot/) | — | Idle farm game you play inside Telegram 🌾 Animals, fields, a farm crew and weekly… |
-
-</details>
-
-[All games & fun on TGbox →](https://tgbox.cc/en/bot/games/)
-
-<a id="bot-productivity"></a>
-
-### Productivity
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [Fragment Auction Alerts](https://tgbox.cc/en/detail/fragment/) ✔️ | 350.6K | <sub>`Official`</sub> |
-| [OkSearch Bot](https://tgbox.cc/en/detail/oksearchbot/) | 140.8K | An amazing bot you can't refuse! |
-| [Gmail Bot](https://tgbox.cc/en/detail/gmailbot/) ✔️ | 40.1K | This bot is an email client that works right inside Telegram. Connect your Gmail account… <sub>`Free` `Official`</sub> |
-| [Calculator](https://tgbox.cc/en/detail/calculation_smart_bot/) | 28.3K | Bot that can calculate complex math with parentheses and operations, just write me a… |
-| [Skeddy](https://tgbox.cc/en/detail/skeddybot/) | 24.4K | Skeddy is a simple yet powerful reminder tool that can help you create and manage your… <sub>`Free`</sub> |
-| [Football Live Goals](https://tgbox.cc/en/detail/footylivebot/) | 20.6K | Receive real-time updates about live football matches. Demo: @PL\_live\_football… |
-| [打卡机器人 免费版](https://tgbox.cc/en/detail/ttjfree_bot/) | 19.5K | This robot is a free-shared version of the Card Robot for experience use. Features: Card,… <sub>`Free`</sub> |
-| [push.tg - Email & Alerts](https://tgbox.cc/en/detail/trafficrobot/) | 15.5K | Permanent email addresses that land in Telegram, plus one-curl Alerts for your servers.… |
-| [RMB](https://tgbox.cc/en/detail/remindmegabot/) | 13K | Бот работает на платформе HostiMan.ru 💬 Support 🇬🇧🇪🇸🇷🇺 → @RMBSupport ♾ Сервис учета… |
-| [Alert Bot](https://tgbox.cc/en/detail/alertbot/) | 12.9K | Use this bot to create simple alerts. <sub>`Free`</sub> |
-| [Pomodoro Bot](https://tgbox.cc/en/detail/pomodoro_timer_bot/) | 12.2K | Pomodoro timer. Feedback: @CaddisFly. Also, try @platon\_platon\_bot - text & video… <sub>`Free`</sub> |
-| [ExpenseBot](https://tgbox.cc/en/detail/expensebot/) | — | https://github.com/muety/telegram-expense-bot <sub>`Finance` `Open Source`</sub> |
-| [Gitlab](https://tgbox.cc/en/detail/gitlab_bot/) | — | Receive notifications from Gitlab(cloud and hosted version) and response to them quickly! <sub>`Programming`</sub> |
-| [Lift Log](https://tgbox.cc/en/detail/gymsetlogbot/) | — | Workout log and gym tracker: type 'bench 3x5 80'. Free: 30-day history. Pro: full… |
-| [IFTTT](https://tgbox.cc/en/detail/ifttt/) ✔️ | — | Link your Telegram groups or channels to more than 360 other services. |
-
-<details>
-<summary>Show 1 more</summary>
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [VoxDone — Voice Note to Reply](https://tgbox.cc/en/detail/voxdonebot/) | — | Voice note to transcript, key requests, deadlines and an editable reply. EN, ES, RU, AZ. |
-
-</details>
-
-[All productivity on TGbox →](https://tgbox.cc/en/bot/productivity/)
-
-<a id="bot-tools"></a>
-
-### Utilities
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [Spam Info Bot](https://tgbox.cc/en/detail/spambot/) ✔️ | 35.1M | The official Spam Info Bot by Telegram. Helps users with limited accounts regain the full… <sub>`Free` `Official` `Security`</sub> |
-| [Premium Bot](https://tgbox.cc/en/detail/premiumbot/) ✔️ | 8.3M | This bot lets you subscribe to Telegram Premium or buy subscription gifts for loved ones… <sub>`Official`</sub> |
-| [BotFather](https://tgbox.cc/en/detail/botfather/) ✔️ | 7.9M | BotFather is the one bot to rule them all. Use it to create new bot accounts and manage… <sub>`Free` `Official` `Programming`</sub> |
-| [User Info • Get ID • IDbot](https://tgbox.cc/en/detail/userinfobot/) | 613.6K | 🔍 Shows the user’s basic information @dostoyno by g.media <sub>`Free`</sub> |
-| [VoteBot](https://tgbox.cc/en/detail/vote/) | 144.8K | This bot will help you create polls and share them with friends. <sub>`Free` `Official`</sub> |
-| [Temp Mail ✉️ Official Bot](https://tgbox.cc/en/detail/tempmail_org_bot/) | 93.1K | The Official TempMail Bot. From creators of the Legendary and Top\#1 temporary email… |
-| [Fake Mail](https://tgbox.cc/en/detail/fakemailbot/) | 84.7K | Create hundreds of email address and receive unlimited mails everything just under… <sub>`Free`</sub> |
-| [IDbot • Userinfo](https://tgbox.cc/en/detail/id_bot/) | 75.2K | 🔍 Shows basic information about the user and the real registration date |
-| [Telegraph](https://tgbox.cc/en/detail/telegraph/) ✔️ | 72.1K | This bot can help you log in on Telegra.ph, manage your articles, and get page view… <sub>`Free` `Official`</sub> |
-| [Nicegram Hub: Search bot 🔎 Open to get…](https://tgbox.cc/en/detail/nicehubsearchbot/) | 64K | Find any Telegram channel easily! Open the bot and get your link ⚡️ |
-| [Previews](https://tgbox.cc/en/detail/previews/) ✔️ | 60.4K | Use this bot to leave feedback about webpage previews generated for Telegram's Instant… <sub>`Official`</sub> |
-| [Verify Bot](https://tgbox.cc/en/detail/verifybot/) ✔️ | 49.6K | This bot can help you verify a Telegram channel, public group or bot. <sub>`Official` `Security`</sub> |
-| [IDBot • Get ID • UserInfo • Узнать ID](https://tgbox.cc/en/detail/username_to_id_bot/) | 47.4K | Bot to get user, group and channel ids <sub>`Free`</sub> |
-| [Webpage Bot](https://tgbox.cc/en/detail/webpagebot/) | 47.3K | <sub>`Free`</sub> |
-| [Echo Maker \| Bot Maker](https://tgbox.cc/en/detail/mkfrbot/) | 44.3K | Create a Telegram bot without code. 40 free templates, free hosting, and an admin panel… |
-
-<details>
-<summary>Show 1 more</summary>
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [OTP Store · виртуальные номера](https://tgbox.cc/en/detail/digitstorehq_bot/) | — | Виртуальные номера для регистраций. 805 сервисов, 13 309 направлений, цены от 0,06 €.… |
-
-</details>
-
-[All utilities on TGbox →](https://tgbox.cc/en/bot/tools/)
-
-<a id="bot-ai"></a>
-
-### AI Assistants
-
-| Name | Monthly users | About |
-| --- | ---: | --- |
-| [ChatGPT \| Nano Banana \| Seedance](https://tgbox.cc/en/detail/gpt4telegrambot/) | 3M | The all-in-one AI bot: ChatGPT, Claude, Gemini, DeepSeek, Midjourney, etc. Join us:… <sub>`AI Art` `ChatGPT` `LLMs`</sub> |
-| [Mira](https://tgbox.cc/en/detail/mira_ibot/) ✔️ | 879K | Personal AI agent that turns conversations into actions. Channel @miramedia\_en Support… <sub>`AI Agents` `LLMs`</sub> |
-| [Syntx AI](https://tgbox.cc/en/detail/syntxaibot/) | 460.7K | The most powerful AI on TG: Seedance 2.5, Kling 3.0, VEO 3.1, Claude, GPT, Nano banana… <sub>`AI Art` `AI Video` `LLMs`</sub> |
-| [Neurogen - Nano Banana, Seedream, Kling…](https://tgbox.cc/en/detail/alltheliesbot/) | 68.5K | Create and share content with Nano Banana 2/Pro, Veo 3.1, Seedream 4.5, Seedance 2.0,… <sub>`AI Video`</sub> |
-| [Satu Digital](https://tgbox.cc/en/detail/satudigitalbot/) | 67.2K | 📢 Official Channel: @satu\_digital Join our official channel for hourly restock alerts,… <sub>`Free`</sub> |
-| [SHAZEN \| Ai Music Finder](https://tgbox.cc/en/detail/shazenbot/) | 64.4K | 🎶 Hum it, name it, or send a link Find any song fast DMCA: Shazenbot@gmail.com <sub>`Music`</sub> |
-| [Uniset AI • ChatGPT](https://tgbox.cc/en/detail/uniset/) | 59.7K | Bot with access to ChatGPT, Nano Banana, Seedance and other models. Site → uniset.ai… <sub>`AI Video` `ChatGPT` `LLMs`</sub> |
-| [Ppure Store Bot](https://tgbox.cc/en/detail/ppurestorebot/) | 39.7K | Free Muse AI Tokens And Account <sub>`AI Agents` `AI Art` `AI Coding`</sub> |
-| [Kandinsky](https://tgbox.cc/en/detail/kandinsky21_bot/) ✔️ | 34.5K | Kandinsky by Sber AI <sub>`Official`</sub> |
-| [Grok](https://tgbox.cc/en/detail/grokai/) ✔️ | 25.7K | Grok 3 is xAI's frontier language model. Now available for free to all Telegram Premium… <sub>`LLMs` `Official`</sub> |
-| [The Peach](https://tgbox.cc/en/detail/the_peach_admin_bot/) | 24K | Welcome to 🍑 Peach — discover, choose, and chat with AI characters. Support:… |
-| [Celestia](https://tgbox.cc/en/detail/ai_celestia_bot/) | 23.6K | Telegram first AI-powered group moderator with a powerful WebApp. News and Updates:… |
-| [VEO3 Video Generation](https://tgbox.cc/en/detail/veomaxbot/) | 18.8K | Creating Video with Sound via Google’s VEO3 Model help? @Kristiji <sub>`AI Video`</sub> |
-| [Blabber.live \[AI characters\]](https://tgbox.cc/en/detail/blabber_live_bot/) | 15.6K | A place where unique AI characters come to life Support: @lilith\_blabber \| Community:… |
-| [Perplexity](https://tgbox.cc/en/detail/askplexbot/) ✔️ | 15.2K | Ask Anything! <sub>`LLMs`</sub> |
-
-[All ai assistants on TGbox →](https://tgbox.cc/en/bot/ai/)
-
 <a id="bot-channel-tools"></a>
 
 ### Channel Tools
@@ -1056,11 +910,101 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [DiscussBot](https://tgbox.cc/en/detail/discussbot/) ✔️ | 29.7K | Make this bot an admin in your channel to add comment buttons to all posts. <sub>`Free` `Official`</sub> |
 | [Junction Bot](https://tgbox.cc/en/detail/junction_bot/) | 23.8K | 🤖 Automates your Telegram routine Message forwarding, digests and more 🌐 junctionbot.io… |
 | [React Bot](https://tgbox.cc/en/detail/reactbot/) | 19.9K | I can help you to create rich posts with reactions and comments in your channels. |
-| [Comments Bot](https://tgbox.cc/en/detail/commentsbot/) | 18.8K | I can help you to create posts with comments, share them to your channels or groups. <sub>`Free`</sub> |
+| [Comments Bot](https://tgbox.cc/en/detail/commentsbot/) | 17.8K | I can help you to create posts with comments, share them to your channels or groups. <sub>`Free`</sub> |
 | [Group Help Payments \| Donations \| GH](https://tgbox.cc/en/detail/ghdonatebot/) | 16.6K | GroupHelp official bot for purchasing paid features. 📣 @ghelp 🤖 @GroupHelpBot 🌐… |
-| [Xpress Post Bot](https://tgbox.cc/en/detail/xpress_postbot/) | 11.8K | I'm Channel Managing Bot Create Posts with Buttons for your Multiple Channels Schedule… |
+| [Xpress Post Bot](https://tgbox.cc/en/detail/xpress_postbot/) | 12.6K | I'm Channel Managing Bot Create Posts with Buttons for your Multiple Channels Schedule… |
+
+<details>
+<summary>Show 1 more</summary>
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [SMRemix Exchange \| تبادل موزیک](https://tgbox.cc/en/detail/smremixexchangebot/) | — | 🤖 Muse AI، ایجنت رسمی محمد جواد احمدی \| 🎧 تبادل: @SMRemixExchangeBot <sub>`Music`</sub> |
+
+</details>
 
 [All channel tools on TGbox →](https://tgbox.cc/en/bot/channel-tools/)
+
+<a id="bot-productivity"></a>
+
+### Productivity
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [Fragment Auction Alerts](https://tgbox.cc/en/detail/fragment/) ✔️ | 350.6K | <sub>`Official`</sub> |
+| [OkSearch Bot](https://tgbox.cc/en/detail/oksearchbot/) | 140.8K | An amazing bot you can't refuse! |
+| [Gmail Bot](https://tgbox.cc/en/detail/gmailbot/) ✔️ | 40.1K | This bot is an email client that works right inside Telegram. Connect your Gmail account… <sub>`Free` `Official`</sub> |
+| [Calculator](https://tgbox.cc/en/detail/calculation_smart_bot/) | 28.3K | Bot that can calculate complex math with parentheses and operations, just write me a… |
+| [Skeddy](https://tgbox.cc/en/detail/skeddybot/) | 24.4K | Skeddy is a simple yet powerful reminder tool that can help you create and manage your… <sub>`Free`</sub> |
+| [打卡机器人 免费版](https://tgbox.cc/en/detail/ttjfree_bot/) | 19.5K | This robot is a free-shared version of the Card Robot for experience use. Features: Card,… <sub>`Free`</sub> |
+| [Football Live Goals](https://tgbox.cc/en/detail/footylivebot/) | 19.2K | Receive real-time updates about live football matches. Demo: @PL\_live\_football… |
+| [push.tg - Email & Alerts](https://tgbox.cc/en/detail/trafficrobot/) | 15.5K | Permanent email addresses that land in Telegram, plus one-curl Alerts for your servers.… |
+| [RMB](https://tgbox.cc/en/detail/remindmegabot/) | 14K | Бот работает на платформе HostiMan.ru 💬 Support 🇬🇧🇪🇸🇷🇺 → @RMBSupport ♾ Сервис учета… |
+| [Alert Bot](https://tgbox.cc/en/detail/alertbot/) | 12.9K | Use this bot to create simple alerts. <sub>`Free`</sub> |
+| [Pomodoro Bot](https://tgbox.cc/en/detail/pomodoro_timer_bot/) | 12.2K | Pomodoro timer. Feedback: @CaddisFly. Also, try @platon\_platon\_bot - text & video… <sub>`Free`</sub> |
+| [ExpenseBot](https://tgbox.cc/en/detail/expensebot/) | — | https://github.com/muety/telegram-expense-bot <sub>`Finance` `Open Source`</sub> |
+| [Gitlab](https://tgbox.cc/en/detail/gitlab_bot/) | — | Receive notifications from Gitlab(cloud and hosted version) and response to them quickly! <sub>`Programming`</sub> |
+| [Lift Log](https://tgbox.cc/en/detail/gymsetlogbot/) | — | Workout log and gym tracker: type 'bench 3x5 80'. Free: 30-day history. Pro: full… |
+| [IFTTT](https://tgbox.cc/en/detail/ifttt/) ✔️ | — | Link your Telegram groups or channels to more than 360 other services. |
+
+<details>
+<summary>Show 1 more</summary>
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [VoxDone — Voice Note to Reply](https://tgbox.cc/en/detail/voxdonebot/) | — | Voice note to transcript, key requests, deadlines and an editable reply. EN, ES, RU, AZ. |
+
+</details>
+
+[All productivity on TGbox →](https://tgbox.cc/en/bot/productivity/)
+
+<a id="bot-ai"></a>
+
+### AI Assistants
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [ChatGPT \| Nano Banana \| Seedance](https://tgbox.cc/en/detail/gpt4telegrambot/) | 3M | The all-in-one AI bot: ChatGPT, Claude, Gemini, DeepSeek, Midjourney, etc. Join us:… <sub>`AI Art` `ChatGPT` `LLMs`</sub> |
+| [Mira](https://tgbox.cc/en/detail/mira_ibot/) ✔️ | 879K | Personal AI agent that turns conversations into actions. Channel @miramedia\_en Support… <sub>`AI Agents` `LLMs`</sub> |
+| [Syntx AI](https://tgbox.cc/en/detail/syntxaibot/) | 455.2K | The most powerful AI on TG: Seedance 2.5, Kling 3.0, VEO 3.1, Claude, GPT, Nano banana… <sub>`AI Art` `AI Video` `LLMs`</sub> |
+| [Neurogen - Nano Banana, Seedream, Kling…](https://tgbox.cc/en/detail/alltheliesbot/) | 69.5K | Create and share content with Nano Banana 2/Pro, Veo 3.1, Seedream 4.5, Seedance 2.0,… <sub>`AI Video`</sub> |
+| [Satu Digital](https://tgbox.cc/en/detail/satudigitalbot/) | 67.2K | 📢 Official Channel: @satu\_digital Join our official channel for hourly restock alerts,… <sub>`Free`</sub> |
+| [SHAZEN \| Ai Music Finder](https://tgbox.cc/en/detail/shazenbot/) | 64.4K | 🎶 Hum it, name it, or send a link Find any song fast DMCA: Shazenbot@gmail.com <sub>`Music`</sub> |
+| [Uniset AI • ChatGPT](https://tgbox.cc/en/detail/uniset/) | 59.7K | Bot with access to ChatGPT, Nano Banana, Seedance and other models. Site → uniset.ai… <sub>`AI Video` `ChatGPT` `LLMs`</sub> |
+| [Ppure Store Bot](https://tgbox.cc/en/detail/ppurestorebot/) | 38.9K | Free Muse AI Tokens And Account <sub>`AI Agents` `AI Art` `AI Coding`</sub> |
+| [Kandinsky](https://tgbox.cc/en/detail/kandinsky21_bot/) ✔️ | 35.3K | Kandinsky by Sber AI <sub>`Official`</sub> |
+| [Grok](https://tgbox.cc/en/detail/grokai/) ✔️ | 25.7K | Grok 3 is xAI's frontier language model. Now available for free to all Telegram Premium… <sub>`LLMs` `Official`</sub> |
+| [The Peach](https://tgbox.cc/en/detail/the_peach_admin_bot/) | 24K | Welcome to 🍑 Peach — discover, choose, and chat with AI characters. Support:… |
+| [Celestia](https://tgbox.cc/en/detail/ai_celestia_bot/) | 23K | Telegram first AI-powered group moderator with a powerful WebApp. News and Updates:… |
+| [VEO3 Video Generation](https://tgbox.cc/en/detail/veomaxbot/) | 18.8K | Creating Video with Sound via Google’s VEO3 Model help? @Kristiji <sub>`AI Video`</sub> |
+| [Blabber.live \[AI characters\]](https://tgbox.cc/en/detail/blabber_live_bot/) | 15.2K | A place where unique AI characters come to life Support: @lilith\_blabber \| Community:… |
+| [Perplexity](https://tgbox.cc/en/detail/askplexbot/) ✔️ | 15.2K | Ask Anything! <sub>`LLMs`</sub> |
+
+[All ai assistants on TGbox →](https://tgbox.cc/en/bot/ai/)
+
+<a id="bot-crypto"></a>
+
+### Crypto & Wallets
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [Crypto Bot](https://tgbox.cc/en/detail/cryptobot/) | 1.6M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. <sub>`Finance`</sub> |
+| [Crypto Bot](https://tgbox.cc/en/detail/send/) | 1.6M | Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. <sub>`Exchanges`</sub> |
+| [xRocket](https://tgbox.cc/en/detail/tonrocketbot/) ✔️ | 514.9K | \#1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot… <sub>`TON`</sub> |
+| [xRocket](https://tgbox.cc/en/detail/xrocket/) ✔️ | 503.5K | \#1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot… <sub>`TON`</sub> |
+| [Okpay💰](https://tgbox.cc/en/detail/okpay/) | 190K | Easy crypto transactions, secure storage, mobile top-ups, & digital red envelopes.… <sub>`Finance`</sub> |
+| [Bitpapa](https://tgbox.cc/en/detail/bitpapa_bot/) ✔️ | 180.3K | Use @Bitpapa\_bot to buy, sell, store and pay with cryptocurrency directly in Telegram <sub>`Exchanges` `Official`</sub> |
+| [HOT Wallet](https://tgbox.cc/en/detail/herewalletbot/) | 116.6K | Meet TON, Solana, NEAR & Ethereum within new generation Telegram crypto wallet. Updates:… <sub>`Official` `On-chain Data`</sub> |
+| [kkpay💰](https://tgbox.cc/en/detail/kkpay/) | 94.9K | kkpay is a Chinese market dedicated wallet created by @okay Group, more in line with… <sub>`Finance`</sub> |
+| [UXUY Wallet](https://tgbox.cc/en/detail/uxuybot/) | 90.4K | The first Self-Custody Multi-Chain Wallet based on Telegram, crafted by the @uxuycom team… <sub>`On-chain Data`</sub> |
+| [Bitget Wallet Lite](https://tgbox.cc/en/detail/bitgetwallet_tgbot/) ✔️ | 51.9K | Join 10M+ users to securely earn and transfer crypto on the TON blockchain Learn more… <sub>`TON`</sub> |
+| [Tonkeeper](https://tgbox.cc/en/detail/tonkeeper/) ✔️ | 38.4K | Tonkeeper bot is a wallet and a direct line to our support team. Ask us any question… <sub>`TON`</sub> |
+| [Rapira](https://tgbox.cc/en/detail/rapiranetbot/) | 30K | Official bot of the Rapira.net exchange 📢 Channel: @RapiraNews 🛟 Support:… <sub>`Exchanges`</sub> |
+| [Mpay](https://tgbox.cc/en/detail/mpaycardbot/) | 20.6K | 💸 Crypto Card backed by USDT for global spending! ✨ Channel: t.me/MpayCard ✨ X:… |
+| [AMLBot](https://tgbox.cc/en/detail/cryptoaml_bot/) | 16.4K | KYT / Wallet screening Protect your crypto funds from any dangers and effectively secure… <sub>`On-chain Data`</sub> |
+| [Cwallet Bot](https://tgbox.cc/en/detail/cwallet_com_bot/) | 14.1K | Unlock the Diverse Applications of Crypto in Web3.0 World. 🔗 cwallet.com 🌍 Channel:… <sub>`On-chain Data`</sub> |
+
+[All crypto & wallets on TGbox →](https://tgbox.cc/en/bot/crypto/)
 
 <a id="bot-files"></a>
 
@@ -1069,12 +1013,12 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | Name | Monthly users | About |
 | --- | ---: | --- |
 | [NSW Torrent Library](https://tgbox.cc/en/detail/switch_library_bot/) | 168.1K | All our projects: https://nswtl.info Our chat: https://t.me/NSW\_TorrentLibrary\_2 Click… |
-| [File Converter](https://tgbox.cc/en/detail/newfileconverterbot/) | 62.9K | This bot allows to convert files from one format to another easily. It works with images,… <sub>`Cloud Drive` `Free`</sub> |
+| [File Converter](https://tgbox.cc/en/detail/newfileconverterbot/) | 63.9K | This bot allows to convert files from one format to another easily. It works with images,… <sub>`Cloud Drive` `Free`</sub> |
 | [Voice Remover \| AI Vocal Remover](https://tgbox.cc/en/detail/voice_remover_bot/) | 33.5K | 🎙 Voice Remover Bot - separate vocals and music in any song, remove noise from recordings. <sub>`Music`</sub> |
-| [Save Youtube Video Bot](https://tgbox.cc/en/detail/savevybot/) | 27K | @savevybot Download file/video/audio. Shazam and Search Music. Support: @pony\_bots <sub>`Music`</sub> |
-| [Save to PikPak](https://tgbox.cc/en/detail/pikpak_bot/) | 24.9K | Fast 🚀and safely 🔒collect files from Telegram with up to 10TB Private Cloud. Full support… |
+| [Save Youtube Video Bot](https://tgbox.cc/en/detail/savevybot/) | 27.3K | @savevybot Download file/video/audio. Shazam and Search Music. Support: @pony\_bots <sub>`Music`</sub> |
+| [Save to PikPak](https://tgbox.cc/en/detail/pikpak_bot/) | 25.4K | Fast 🚀and safely 🔒collect files from Telegram with up to 10TB Private Cloud. Full support… |
 | [VirusTotal](https://tgbox.cc/en/detail/virustotal_av_bot/) | 23.4K | Send me a file and I will analyze it for viruses using over 70 different antiviruses.… |
-| [iDeploy](https://tgbox.cc/en/detail/ipadlbot/) | 23.3K | Hi! We are glad to see you in our bot! Stay tuned on @ipaDL\_news. Buy a developer… |
+| [iDeploy](https://tgbox.cc/en/detail/ipadlbot/) | 22.8K | Hi! We are glad to see you in our bot! Stay tuned on @ipaDL\_news. Buy a developer… |
 | [Send to Kindle 📚](https://tgbox.cc/en/detail/send2kindlebot/) | 18.4K | Send to Kindle Bot @GabrielRF http://grf.xyz <sub>`E-books`</sub> |
 | [mp3 tools bot](https://tgbox.cc/en/detail/mp3_tools_bot/) | 15.4K | Questions/Вопросы: @Torturets |
 | [URL Uploader](https://tgbox.cc/en/detail/uploadbot/) | 14.9K | Quick way to upload files to telegram by url. Maximum file size allowed 500MB Daily… <sub>`Cloud Drive` `Free`</sub> |
@@ -1086,6 +1030,54 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 [All files & storage on TGbox →](https://tgbox.cc/en/bot/files/)
 
+<a id="bot-games"></a>
+
+### Games & Fun
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [Quiz Bot](https://tgbox.cc/en/detail/quizbot/) ✔️ | 1.6M | Create a quiz with several multiple choice questions and test your friends. <sub>`Free` `Official`</sub> |
+| [Gamee](https://tgbox.cc/en/detail/gamee/) ✔️ | 264.6K | 🎮 The biggest gaming platform on Telegram! 🔥 Join the community 👉 @gameechannel Perks,… <sub>`Free`</sub> |
+| [GameBot](https://tgbox.cc/en/detail/gamebot/) ✔️ | 221.9K | I'm a demo bot for the Telegram Gaming Platform. I can get you a few fun sample games to… <sub>`Free` `Official`</sub> |
+| [GameFactoryBot](https://tgbox.cc/en/detail/gamefactorybot/) | 127.2K | This bot creates online games that you can share and play with your friends. |
+| [Tic Tac Toe Bot](https://tgbox.cc/en/detail/xobot/) | 121.5K | Tic-Tac-Toe bot with singleplayer, multiplayer, 15 languages support and stats! @rombots |
+| [Werewolf Moderator \[☮\]](https://tgbox.cc/en/detail/werewolfbot/) | 56.5K | Werewolf Moderator bot - http://www.tgwerewolf.com for information Source:… <sub>`Open Source`</sub> |
+| [UNO Bot](https://tgbox.cc/en/detail/unobot/) | 46.4K | Play the UNO card game via inline commands <sub>`Free` `Open Source`</sub> |
+| [Draughts](https://tgbox.cc/en/detail/goplaybot/) | 35.4K | Draughts bot |
+| [Minroob Game مینروب](https://tgbox.cc/en/detail/minroobot/) | 28.4K | 💣Play the multiplayer version of the classic Minesweeper game on Telegram! 🛠Support:… |
+| [Doodle Gator — Draw & Guess charades…](https://tgbox.cc/en/detail/doodlegatorbot/) | 25.3K | 🎨 Draw and guess quick sketches right in your Telegram group! En: @DoodleGator Ru:… |
+| [Alpaca Voice Changer](https://tgbox.cc/en/detail/voice_changer_bot/) | 25K | I can change the voice in your voice messages! |
+| [Chess Now](https://tgbox.cc/en/detail/chessnowbot/) | 24.8K | Engage in thrilling chess matches with friends, colleagues, or fellow group members… |
+| [Bus Uncle](https://tgbox.cc/en/detail/sgbusunclebot/) | 14.7K | I tell you bus arrival time and how to go anywhere in Singapore |
+| [BlackWerewolf](https://tgbox.cc/en/detail/blackwerewolfbot/) | 14.3K | The second @blackwwrobot See @BlackWolfAnnouncements for information and updates. For… |
+| [The 2 Chairs](https://tgbox.cc/en/detail/the2chairs_bot/) | 12.8K | Subscribe: @the2chairs, @the2chairs\_ru Contact: @mr\_shields Feedback:… |
+
+[All games & fun on TGbox →](https://tgbox.cc/en/bot/games/)
+
+<a id="bot-giveaway"></a>
+
+### Giveaways
+
+| Name | Monthly users | About |
+| --- | ---: | --- |
+| [LuckyStar · Bot](https://tgbox.cc/en/detail/myluckystar8_bot/) | 46.8K | Telegram giveaways, red packets & group tools · @LuckyStar9988 · @MyLuckyStar6 ·… |
+| [Sub&Invite](https://tgbox.cc/en/detail/subinvitebot/) | 27.7K | 🚀 Create a competition with invitations and tasks! 🇷🇺 @subinvite\_ru 🇬🇧 @subinvite\_en 🧑‍💻… |
+| [LuckyDrawMaster](https://tgbox.cc/en/detail/luckydrawmasterbot/) | 11K | 🎉 Free, Fair, and Fun Draw Tool 🚀 Boost Your Channel\\Group Growth Rapidly |
+| [Telegram 抽奖助手](https://tgbox.cc/en/detail/cnlottery_bot/) | — | Easy and fair Telegram Group Lottery Tools. Lottery campaign navigation @Lottery\_home… <sub>`Free` `Freebies`</sub> |
+| [Telegram 抽奖助手](https://tgbox.cc/en/detail/cnlottery123_bot/) | — | Easy to use, fair and fair Telegram Group Lottery Tools. Lottery Campaign Navigation… |
+| [Giveaway Draw Random Winner Picker Bot…](https://tgbox.cc/en/detail/giveawaydrawprobot/) | — | Run verifiable giveaways and random winner draws for Telegram channels and groups. Built… |
+| [GiveawaysBot 🎰](https://tgbox.cc/en/detail/giveaways_bot/) | — | Hi, i'm GiveawaysBot and i'm here to create and manage giveaways on Telegram. |
+| [抽奖助手](https://tgbox.cc/en/detail/lotteryhelperbot/) | — | TG Bot's Father's Special Lottery Robot <sub>`Free` `Freebies`</sub> |
+| [抽奖机器人 · MiniHub](https://tgbox.cc/en/detail/minihubdrawbot/) | — | Chinese community lottery robot group, channel lottery, one-click registration, timely… |
+| [Cnlottery V2【公测中】](https://tgbox.cc/en/detail/newcnlotterybot/) | — | Easy and fair Telegram Group Lottery Tools. Lottery campaign navigation @Lottery\_home… |
+| [Raffora](https://tgbox.cc/en/detail/rafforabot/) | — | 🎁 Telegram çekilişleri ve kanal yönetimi. 📣 Çoklu kanala otomatik reklam, duyuru ve… <sub>`Free` `Freebies`</sub> |
+| [TeleGiveaways \| TG Premium & Stars…](https://tgbox.cc/en/detail/telegiveawaysappbot/) | — | 🎁 Discover Telegram Premium & Stars giveaways. Your next chance to win is just a tap… |
+| [Lottery Bot V2](https://tgbox.cc/en/detail/tglotterybot/) | — | Telegram 中文公平抽奖机器人 <sub>`Free` `Freebies`</sub> |
+| [抽奖助手](https://tgbox.cc/en/detail/tglotteryv2bot/) | — | Easy and fair Telegram Group Lottery Tools. Telegram Lottery Campaign Navigation… <sub>`Freebies`</sub> |
+| [抽奖机器人](https://tgbox.cc/en/detail/xiaocailotterybot/) | — | A bot that supports users, anonymous channels, and anonymous group administrators with… <sub>`Free` `Freebies`</sub> |
+
+[All giveaways on TGbox →](https://tgbox.cc/en/bot/giveaway/)
+
 <a id="bot-group-admin"></a>
 
 ### Group Admin
@@ -1093,19 +1085,19 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | Name | Monthly users | About |
 | --- | ---: | --- |
 | [Group Help](https://tgbox.cc/en/detail/grouphelpbot/) | 2.7M | 🤖 This is the most complete Bot to help you manage your groups easily and safely! ➡️ Add… <sub>`Free`</sub> |
-| [Rose](https://tgbox.cc/en/detail/missrose_bot/) | 2.2M | Powerful group mod bot. Updates: @RoseNews. Get your own: @RoseClone\_bot… <sub>`Free`</sub> |
-| [阿福](https://tgbox.cc/en/detail/afoolgroupbot/) | 896.7K | Visual groups and channel management: cluster authentication, 2D anti-code ads, automatic… <sub>`Free`</sub> |
+| [Rose](https://tgbox.cc/en/detail/missrose_bot/) | 2.1M | Powerful group mod bot. Updates: @RoseNews. Get your own: @RoseClone\_bot… <sub>`Free`</sub> |
+| [Afool · 阿福](https://tgbox.cc/en/detail/afoolgroupbot/) | 907.4K | Visual group & channel bot: join captcha, QR spam filter, points. @aFoolGroupHelp \|… <sub>`Free`</sub> |
 | [nmBot](https://tgbox.cc/en/detail/nmnmfunbot/) | 775.4K | nmBot boots chats by wonderful dramas. Send /lang to switch languages nmBot Channel… <sub>`Free`</sub> |
 | [ChatKeeperBot](https://tgbox.cc/en/detail/chatkeeperbot/) | 739.8K | Just do my work ✅ More than 500,000 Admins trust me with their groups |
 | [🤖群管机器人](https://tgbox.cc/en/detail/hao12bot/) | 670.1K | Help channel: @MyBots Discussion group: @GroupTG Navigation channel: @LunTan 🎁 Lottery… |
 | [Combot](https://tgbox.cc/en/detail/combot/) | 634.1K | Moderation, analytics, anti-spam, and content management for Telegram groups and… |
-| [MBot](https://tgbox.cc/en/detail/mbot/) | 401.1K | Make channel & group management smarter! Advertising channels » @MyBots Feedback sharing… |
-| [方丈机器人](https://tgbox.cc/en/detail/fangzhang_bot/) | 236.8K | The functions implemented by the robot are: new entry group verification, new entry group… |
-| [Shieldy](https://tgbox.cc/en/detail/shieldy_bot/) | 219.7K | Shieldy fights Telegram spam. By using, you agree to Terms of Use bit.ly/4tpqkp4 &… <sub>`Free` `Open Source`</sub> |
+| [MBot](https://tgbox.cc/en/detail/mbot/) | 391.6K | Make channel & group management smarter! Advertising channels » @MyBots Feedback sharing… |
+| [方丈机器人](https://tgbox.cc/en/detail/fangzhang_bot/) | 252.5K | The functions implemented by the robot are: new entry group verification, new entry group… |
+| [Shieldy](https://tgbox.cc/en/detail/shieldy_bot/) | 199.3K | Shieldy fights Telegram spam. By using, you agree to Terms of Use bit.ly/4tpqkp4 &… <sub>`Free` `Open Source`</sub> |
 | [Psst](https://tgbox.cc/en/detail/psstrobot/) | 180.7K | A smol smol whisper bot \| @GamingKaizoku \| @KaizokuBots |
 | [MetaCat Bot](https://tgbox.cc/en/detail/mtzcat_bot/) | 178.2K | MetaCat, the first mini-app on CSC. |
-| [KinhRoBot](https://tgbox.cc/en/detail/kinhrobot/) | 164.2K | Millisecond response speed (TG's fastest robot) 2 with ultra-rich cluster capabilities 4… |
-| [Auto Approve Accept User Pending Bot](https://tgbox.cc/en/detail/acceptuserrobot/) | 156.6K | Объявления/Ads: @im\_piro |
+| [KinhRoBot](https://tgbox.cc/en/detail/kinhrobot/) | 162K | Millisecond response speed (TG's fastest robot) 2 with ultra-rich cluster capabilities 4… |
+| [Auto Approve Accept User Pending Bot](https://tgbox.cc/en/detail/acceptuserrobot/) | 150.7K | Объявления/Ads: @im\_piro |
 | [SangMata](https://tgbox.cc/en/detail/sangmata_bot/) | 138.8K | Bot that can track name and username changes and notify it in your group. Add me now to… |
 
 [All group admin on TGbox →](https://tgbox.cc/en/bot/group-admin/)
@@ -1123,13 +1115,13 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [VK Music Bot](https://tgbox.cc/en/detail/vkmusic_bot/) | 2.1M | Find and get any music <sub>`Free` `Music`</sub> |
 | [Instant Saver - Repost For Instagram](https://tgbox.cc/en/detail/instasavegrambot/) | 813.2K | Download images, videos and texts from Instagram. Бот позволяет сохранять фото, видео и… |
 | [⚡️Downloader Instagram, TikTok,…](https://tgbox.cc/en/detail/instagramersbot/) | 351.1K | The bot downloads text, videos, and music 📩 Ads: @let\_adm ❗️Terms of Use → @UserAgrees |
-| [Vk Music Bot](https://tgbox.cc/en/detail/vkmbot_musikbot/) | 264K | Content can be removed at the request of the copyright holder News @vkmusicbotnews… <sub>`Free` `Music`</sub> |
+| [Vk Music Bot](https://tgbox.cc/en/detail/vkmbot_musikbot/) | 260.8K | Content can be removed at the request of the copyright holder News @vkmusicbotnews… <sub>`Free` `Music`</sub> |
 | [Song Fast Bot \| Rasmiy 🎵](https://tgbox.cc/en/detail/songfastbot/) | 259.6K | Instagram, TikTok ' Youtube dan video + siz izlagan musiqani tez va oson yuklab beruvchi… <sub>`Music`</sub> |
-| [Download IT \| YouTube, Instagram,…](https://tgbox.cc/en/detail/download_it_bot/) | 256.3K | 📥 Download IT Bot: download almost any media to your mobile or computer. <sub>`Free`</sub> |
+| [Download IT \| YouTube, Instagram,…](https://tgbox.cc/en/detail/download_it_bot/) | 259.6K | 📥 Download IT Bot: download almost any media to your mobile or computer. <sub>`Free`</sub> |
 | [No Watermark TikTok Downloader](https://tgbox.cc/en/detail/ttgrab_bot/) | 246.5K | 🤖Download videos from TikTok without a watermark. Supports: 📹Video, 🖼Images, 🔈Audio… |
-| [Twitter (X) Media Downloader دانلود از…](https://tgbox.cc/en/detail/twittervid_bot/) | 196.1K | Twitter (X) Media Downloader Support \| Ads \| پشتیبانی \| تبلیغات: @jbotssupport کانال \|… <sub>`Free`</sub> |
+| [Twitter (X) Media Downloader دانلود از…](https://tgbox.cc/en/detail/twittervid_bot/) | 198.2K | Twitter (X) Media Downloader Support \| Ads \| پشتیبانی \| تبلیغات: @jbotssupport کانال \|… <sub>`Free`</sub> |
 | [Música gratis descargar](https://tgbox.cc/en/detail/musica503_bot/) | 166.1K |  |
-| [KDMusic bot \| Скачать музыку 🎄](https://tgbox.cc/en/detail/kdmusic_bot/) | 153.5K | Bot for searching and downloading music 🎵 Support: @kdm\_user Music telegram channel:… <sub>`Music`</sub> |
+| [KDMusic bot \| Music Search 🎄](https://tgbox.cc/en/detail/kdmusic_bot/) | 153.5K | Bot for searching and downloading music 🎵 Support: @kdm\_user Music telegram channel:… <sub>`Music`</sub> |
 | [music editor](https://tgbox.cc/en/detail/musiceditor_tgbot/) | 133.6K | Music tag editor Support - @musiceditor\_group <sub>`Music`</sub> |
 
 [All media download on TGbox →](https://tgbox.cc/en/bot/media/)
@@ -1166,13 +1158,13 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | --- | ---: | --- |
 | [快搜🔍资源搜索@kuai](https://tgbox.cc/en/detail/kuai/) | 7M | Find cool stuff all in one bot! Robot: @kuai @kuaiaa Channel: @kuaisoupd Group: @kuaisouqz <sub>`Free`</sub> |
 | [Yandex Image Search](https://tgbox.cc/en/detail/pic/) | 4.6M | <sub>`Free` `Official`</sub> |
-| [SOSO搜搜](https://tgbox.cc/en/detail/soso/) | 2.8M | Telegram Chinese Search and Growth Platform: Search groups, channels and content, manage… <sub>`Free`</sub> |
+| [SOSO搜搜](https://tgbox.cc/en/detail/soso/) | 2.9M | Telegram Chinese Search and Growth Platform: Search groups, channels and content, manage… <sub>`Free`</sub> |
 | [🔍 神马搜索 @smss](https://tgbox.cc/en/detail/smss/) | 2.2M | Official channel:@smss\_pindao Discussions:@smss\_taolun Full-featured essential search… <sub>`Free`</sub> |
 | [Foursquare](https://tgbox.cc/en/detail/foursquare/) | 2M | This bot can help you find restaurants and other places nearby and send their addresses… <sub>`Free` `Official`</sub> |
-| [海搜🔍资源搜索@haisou](https://tgbox.cc/en/detail/haisou/) | 1.8M | Search: @haisou1 Find public Telegram channels and groups by keyword. <sub>`Free`</sub> |
+| [海搜🔍资源搜索@haisou](https://tgbox.cc/en/detail/haisou/) | 1.9M | Search: @haisou1 Find public Telegram channels and groups by keyword. <sub>`Free`</sub> |
+| [极搜🔍中文搜索@JISO](https://tgbox.cc/en/detail/jiso/) | 1.2M | Extreme Search JISO helps you find interesting groups, channels, videos, music, movies,… <sub>`Free`</sub> |
 | [新必搜 xbso 🔍 中文搜索](https://tgbox.cc/en/detail/xbso1/) | 1.2M | Search @xbso is an intelligent search robot. Send me keywords to help you find… |
-| [极搜🔍中文搜索@JISO](https://tgbox.cc/en/detail/jiso/) | 1.1M | Extreme Search JISO helps you find interesting groups, channels, videos, music, movies,… <sub>`Free`</sub> |
-| [Super 🔍](https://tgbox.cc/en/detail/super/) | 977.1K | Search groups, channels, videos and Mini App Bot to find everything worth exploring in… <sub>`Free`</sub> |
+| [Super 🔍](https://tgbox.cc/en/detail/super/) | 961K | Search groups, channels, videos and Mini App Bot to find everything worth exploring in… <sub>`Free`</sub> |
 | [🔍超级索引 @CJSY](https://tgbox.cc/en/detail/cjsy/) | 865.8K | Super index @CJSY Super powerful search engine, fast search, source search, lead the… <sub>`Free`</sub> |
 | [中文索引](https://tgbox.cc/en/detail/teletop123bot/) | 421.8K | Help you find the groups, channels and bots you are interested in! Welcome to add… |
 | [Searchee Bot](https://tgbox.cc/en/detail/searcheebot/) | 236.7K | Your guide in the world of Telegram channels. Find any channel in Telegram. ads:… <sub>`Free`</sub> |
@@ -1193,8 +1185,8 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [fStik — Stickers & Emoji](https://tgbox.cc/en/detail/fstikbot/) | 556.5K | Create stickers and emoji from photos, videos, GIFs. Sticker catalog and search. 🇺🇦 |
 | [Sticker Downloader](https://tgbox.cc/en/detail/stickerdownloadbot/) | 33.6K | Download any telegram sticker in jpg, png & Webp formats, or whole sticker pack in zip… <sub>`Free`</sub> |
 | [EmojiTitleBot \| Text from Emojis](https://tgbox.cc/en/detail/emojititlebot/) | 26.5K |  |
-| [Telegram Stickers to WhatsApp Transfer](https://tgbox.cc/en/detail/tgtowabot/) | 25.2K | I can transfer Telegram stickers to WhatsApp |
-| [Reaction & Comments](https://tgbox.cc/en/detail/reacombot/) | 17.5K | I will add reactions to your posts on the channel along with native comments Support:… |
+| [Telegram Stickers to WhatsApp Transfer](https://tgbox.cc/en/detail/tgtowabot/) | 24.2K | I can transfer Telegram stickers to WhatsApp |
+| [Reaction & Comments](https://tgbox.cc/en/detail/reacombot/) | 17.7K | I will add reactions to your posts on the channel along with native comments Support:… |
 | [Literally Me](https://tgbox.cc/en/detail/literalmebot/) | 17.3K | Send a photo — get stickers with your face in them Channel: @literal\_ly Support:… |
 | [Video to Gif Converter](https://tgbox.cc/en/detail/videotogifconverterbot/) | 14.2K | This bot lets you convert your videos into GIFs and more! Contact us:… |
 | [Stickers Bot](https://tgbox.cc/en/detail/sticbot/) | 14K | This bot can help you create a sticker pack. News and support: @BotBase |
@@ -1206,28 +1198,29 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 [All stickers & emoji on TGbox →](https://tgbox.cc/en/bot/stickers/)
 
-<a id="bot-giveaway"></a>
+<a id="bot-tools"></a>
 
-### Giveaways
+### Utilities
 
 | Name | Monthly users | About |
 | --- | ---: | --- |
-| [LuckyStar · Bot](https://tgbox.cc/en/detail/myluckystar8_bot/) | 46.8K | Telegram giveaways, red packets & group tools · @LuckyStar9988 · @MyLuckyStar6 ·… |
-| [Sub&Invite](https://tgbox.cc/en/detail/subinvitebot/) | 19.8K | 🚀 Create a competition with invitations and tasks! 🇷🇺 @subinvite\_ru 🇬🇧 @subinvite\_en 🧑‍💻… |
-| [LuckyDrawMaster](https://tgbox.cc/en/detail/luckydrawmasterbot/) | 12K | 🎉 Free, Fair, and Fun Draw Tool 🚀 Boost Your Channel\\Group Growth Rapidly |
-| [Telegram 抽奖助手](https://tgbox.cc/en/detail/cnlottery_bot/) | — | Easy and fair Telegram Group Lottery Tools. Lottery campaign navigation @Lottery\_home… <sub>`Free` `Freebies`</sub> |
-| [Telegram 抽奖助手](https://tgbox.cc/en/detail/cnlottery123_bot/) | — | Easy to use, fair and fair Telegram Group Lottery Tools. Lottery Campaign Navigation… |
-| [Giveaway Draw Random Winner Picker Bot…](https://tgbox.cc/en/detail/giveawaydrawprobot/) | — | Run verifiable giveaways and random winner draws for Telegram channels and groups. Built… |
-| [GiveawaysBot 🎰](https://tgbox.cc/en/detail/giveaways_bot/) | — | Hi, i'm GiveawaysBot and i'm here to create and manage giveaways on Telegram. |
-| [抽奖助手](https://tgbox.cc/en/detail/lotteryhelperbot/) | — | TG Bot's Father's Special Lottery Robot <sub>`Free` `Freebies`</sub> |
-| [抽奖机器人 · MiniHub](https://tgbox.cc/en/detail/minihubdrawbot/) | — | Chinese community lottery robot group, channel lottery, one-click registration, timely… |
-| [Cnlottery V2【公测中】](https://tgbox.cc/en/detail/newcnlotterybot/) | — | Easy and fair Telegram Group Lottery Tools. Lottery campaign navigation @Lottery\_home… |
-| [Raffora](https://tgbox.cc/en/detail/rafforabot/) | — | 🎁 Telegram çekilişleri ve kanal yönetimi. 📣 Çoklu kanala otomatik reklam, duyuru ve… <sub>`Free` `Freebies`</sub> |
-| [Lottery Bot V2](https://tgbox.cc/en/detail/tglotterybot/) | — | Telegram 中文公平抽奖机器人 <sub>`Free` `Freebies`</sub> |
-| [抽奖助手](https://tgbox.cc/en/detail/tglotteryv2bot/) | — | Easy and fair Telegram Group Lottery Tools. Telegram Lottery Campaign Navigation… <sub>`Freebies`</sub> |
-| [抽奖机器人](https://tgbox.cc/en/detail/xiaocailotterybot/) | — | A bot that supports users, anonymous channels, and anonymous group administrators with… <sub>`Free` `Freebies`</sub> |
+| [Spam Info Bot](https://tgbox.cc/en/detail/spambot/) ✔️ | 35.1M | The official Spam Info Bot by Telegram. Helps users with limited accounts regain the full… <sub>`Free` `Official` `Security`</sub> |
+| [Premium Bot](https://tgbox.cc/en/detail/premiumbot/) ✔️ | 8.6M | This bot lets you subscribe to Telegram Premium or buy subscription gifts for loved ones… <sub>`Official`</sub> |
+| [BotFather](https://tgbox.cc/en/detail/botfather/) ✔️ | 7.9M | BotFather is the one bot to rule them all. Use it to create new bot accounts and manage… <sub>`Free` `Official` `Programming`</sub> |
+| [User Info • Get ID • IDbot](https://tgbox.cc/en/detail/userinfobot/) | 613.6K | 🔍 Shows the user’s basic information @dostoyno by g.media <sub>`Free`</sub> |
+| [VoteBot](https://tgbox.cc/en/detail/vote/) | 144.8K | This bot will help you create polls and share them with friends. <sub>`Free` `Official`</sub> |
+| [Temp Mail ✉️ Official Bot](https://tgbox.cc/en/detail/tempmail_org_bot/) | 94.4K | The Official TempMail Bot. From creators of the Legendary and Top\#1 temporary email… |
+| [Fake Mail](https://tgbox.cc/en/detail/fakemailbot/) | 86.2K | Create hundreds of email address and receive unlimited mails everything just under… <sub>`Free`</sub> |
+| [IDbot • Userinfo](https://tgbox.cc/en/detail/id_bot/) | 74.1K | 🔍 Shows basic information about the user and the real registration date |
+| [Telegraph](https://tgbox.cc/en/detail/telegraph/) ✔️ | 72.1K | This bot can help you log in on Telegra.ph, manage your articles, and get page view… <sub>`Free` `Official`</sub> |
+| [Nicegram Hub: Search bot 🔎 Open to get…](https://tgbox.cc/en/detail/nicehubsearchbot/) | 64K | Find any Telegram channel easily! Open the bot and get your link ⚡️ |
+| [Previews](https://tgbox.cc/en/detail/previews/) ✔️ | 60.4K | Use this bot to leave feedback about webpage previews generated for Telegram's Instant… <sub>`Official`</sub> |
+| [Verify Bot](https://tgbox.cc/en/detail/verifybot/) ✔️ | 49.6K | This bot can help you verify a Telegram channel, public group or bot. <sub>`Official` `Security`</sub> |
+| [IDBot • Get ID • UserInfo • Узнать ID](https://tgbox.cc/en/detail/username_to_id_bot/) | 47.4K | Bot to get user, group and channel ids <sub>`Free`</sub> |
+| [Webpage Bot](https://tgbox.cc/en/detail/webpagebot/) | 47.4K | <sub>`Free`</sub> |
+| [Echo Maker \| Bot Maker](https://tgbox.cc/en/detail/mkfrbot/) | 40.4K | Create a Telegram bot without code. 40 free templates, free hosting, and an admin panel… |
 
-[All giveaways on TGbox →](https://tgbox.cc/en/bot/giveaway/)
+[All utilities on TGbox →](https://tgbox.cc/en/bot/tools/)
 
 <a id="bot-messaging"></a>
 
@@ -1240,7 +1233,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 | [Random Chatss bot](https://tgbox.cc/en/detail/randomchatssbot/) | 26.3K | 👋Hey With this bot you can chat with random people from all over the world based on your… |
 | [IncogNote — anonymous messages](https://tgbox.cc/en/detail/incognotebot/) | 21K | 🇺🇦 A safe way to exchange anonymous messages via the link Updates: @IncogNoteEN <sub>`Exchanges`</sub> |
 | [AnonimeChatBot](https://tgbox.cc/en/detail/anonimechatbot/) | 17.8K | Join us today and chat with more than 200.000 users anonymously! |
-| [RandomMeetBot](https://tgbox.cc/en/detail/randommeetbot/) | 14.5K | Anonymous 1-on-1 chats with real people. Meet someone new in seconds. Support:… |
+| [RandomMeetBot](https://tgbox.cc/en/detail/randommeetbot/) | 14.9K | Anonymous 1-on-1 chats with real people. Meet someone new in seconds. Support:… |
 | [OGChat Bot](https://tgbox.cc/en/detail/ogchatbot/) | 10.5K | Anonymous chat with random people! You can also share text, photos and videos. |
 | [Anonymous Inbox Q&A Messages Link Bot…](https://tgbox.cc/en/detail/anoninboxprobot/) | — | Get anonymous messages and honest questions with one personal link via /link. Built by… |
 | [Anonymous Messages Group Confessions…](https://tgbox.cc/en/detail/anonsayprobot/) | — | Post anonymous messages in your Telegram group with /anon while admins keep moderation… |
@@ -1258,7 +1251,7 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Monthly users | About |
 | --- | ---: | --- |
-| [Telemetrio](https://tgbox.cc/en/detail/telemetr_io_bot/) | 172.9K | The bot creates a New Year's greeting card with Telegram channel stats for 2023 and… |
+| [Telemetrio](https://tgbox.cc/en/detail/telemetr_io_bot/) | 185.1K | The bot creates a New Year's greeting card with Telegram channel stats for 2023 and… |
 | [TGStat Bot](https://tgbox.cc/en/detail/tgstat_bot/) | 88.7K | Пришлю статистику любого Telegram-канала, чата, публикации. |
 | [AlphaForge 🌌 \| AI Quant](https://tgbox.cc/en/detail/alphaforgeai_bot/) | — | <sub>`AI Agents` `Finance` `Free`</sub> |
 | [Channel Stats](https://tgbox.cc/en/detail/channelstatsbot/) | — |  |
@@ -1279,15 +1272,16 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Monthly users | About |
 | --- | ---: | --- |
-| [Trojan on Solana](https://tgbox.cc/en/detail/solana_trojanbot/) ✔️ | 94.3K | The Fastest and Most Advanced On-Chain Trading Bot built to put you in full control. <sub>`Quant Trading` `Solana`</sub> |
-| [Blum Trading Bot](https://tgbox.cc/en/detail/blumcryptotradingbot/) | 26.9K | Blum Trading Bot, part of Blum ecosystem, built for lightning-fast on-chain… <sub>`Exchanges` `Official` `On-chain Data`</sub> |
+| [Trojan on Solana](https://tgbox.cc/en/detail/solana_trojanbot/) ✔️ | 91.3K | The Fastest and Most Advanced On-Chain Trading Bot built to put you in full control. <sub>`Quant Trading` `Solana`</sub> |
+| [Blum Trading Bot](https://tgbox.cc/en/detail/blumcryptotradingbot/) | 23.3K | Blum Trading Bot, part of Blum ecosystem, built for lightning-fast on-chain… <sub>`Exchanges` `Official` `On-chain Data`</sub> |
 | [pepeboost\_sol\_bot](https://tgbox.cc/en/detail/pepeboost_sol_bot/) | 20.2K | 💰 Cashback up to 30%, with copy trading, auto sell, and limit orders support Follow us:… <sub>`Quant Trading` `Solana`</sub> |
 | [Maestro Pro](https://tgbox.cc/en/detail/maestrosniperbot/) | 18.9K | Support @MaestroSupport CMO @MaestroMarketer Outreaches @Kimo\_Maestro Follow us!… <sub>`Quant Trading`</sub> |
-| [BONKbot](https://tgbox.cc/en/detail/bonkbot_bot/) | 12.8K | BONKbot is the fastest and simplest way to trade on Solana. No compromises. <sub>`Quant Trading` `Solana`</sub> |
-| [TAPNOR加密货币量化交易📶bot](https://tgbox.cc/en/detail/jasonbtccryptobot/) | 11.7K | TAPNOR QUANT Cryptocurrency Quantitative Robot, Precise Contract Cash Strategy Release,… <sub>`Airdrops` `Exchanges` `On-chain Data`</sub> |
+| [BONKbot](https://tgbox.cc/en/detail/bonkbot_bot/) | 13K | BONKbot is the fastest and simplest way to trade on Solana. No compromises. <sub>`Quant Trading` `Solana`</sub> |
 | [Banana Gun Sniper Bot](https://tgbox.cc/en/detail/bananagunsniper_bot/) | — | https://bananagun.io https://docs.bananagun.io https://bananagun.io/telegram… <sub>`Quant Trading`</sub> |
 | [ChartUp - Solana Volume Bot (Migrated)](https://tgbox.cc/en/detail/chartup_bot/) | — | The only volume bot your SOL tokens will ever need. Migrated to: @chartupsol\_bot. <sub>`On-chain Data` `Solana`</sub> |
 | [GMGN Sniper Bot - Solana](https://tgbox.cc/en/detail/gmgn_sol_bot/) | — | Backup Bots备用Bot: @US\_GMGNBOT \| @GMGN\_sol02\_bot \| @GMGN\_sol03\_bot \|@GMGN\_sol04\_bot \|… <sub>`Quant Trading` `Solana`</sub> |
+| [GramFI Polymarket Bot](https://tgbox.cc/en/detail/gramfi_polymarket_bot/) | — | Copy Polymarket's best traders in Telegram. Start with $100 of demo money <sub>`On-chain Data`</sub> |
+| [TAPNOR加密货币量化交易📶bot](https://tgbox.cc/en/detail/jasonbtccryptobot/) | — | TAPNOR QUANT Cryptocurrency Quantitative Robot, Precise Contract Cash Strategy Release,… <sub>`Airdrops` `Exchanges` `On-chain Data`</sub> |
 | [Unibot V2 - Elite Dex Trading Bot](https://tgbox.cc/en/detail/unibotsniper_bot/) | — | Elevate your trading with Unibot. <sub>`Quant Trading`</sub> |
 | [YeepBot](https://tgbox.cc/en/detail/yeepdefi_bot/) | — | Fast Solana trading in Telegram. Buy, sell, swap, scan tokens and set alerts. Yeep in.… <sub>`Finance` `Linux` `On-chain Data`</sub> |
 
@@ -1299,8 +1293,8 @@ A curated, auto-updated list of 658 public Telegram channels, groups and bots �
 
 | Name | Monthly users | About |
 | --- | ---: | --- |
-| [Yandex Translate](https://tgbox.cc/en/detail/ytranslatebot/) | 46.4K | I can translate your messeges to any language. You can talk to new people from all around… <sub>`Free`</sub> |
-| [Translator](https://tgbox.cc/en/detail/tgtranslatorbot/) | 25.7K | @tgtrns \| Translates messages in group chats. Support: @Dubzer 🦈 <sub>`Free`</sub> |
+| [Yandex Translate](https://tgbox.cc/en/detail/ytranslatebot/) | 46.9K | I can translate your messeges to any language. You can talk to new people from all around… <sub>`Free`</sub> |
+| [Translator](https://tgbox.cc/en/detail/tgtranslatorbot/) | 25.3K | @tgtrns \| Translates messages in group chats. Support: @Dubzer 🦈 <sub>`Free`</sub> |
 | [Language Translation Bot](https://tgbox.cc/en/detail/am_translationbot/) | — | I'm Language Translator Bot. I'll Translate any language to any language |
 | [Babelgram](https://tgbox.cc/en/detail/babelgrambot/) | — | This bot can autotranslate your messages in any group chat or use it inline to translate… |
 | [BingDict - AI Translator](https://tgbox.cc/en/detail/bingdict_bot/) | — | ❤️ Automatic Chinese to English AI translation robot (started in 2018) attention channel:… <sub>`Free`</sub> |
